@@ -13,8 +13,7 @@ between them:
 
 `report` and `pick` read the same gen_*.jsonl files through the same loader,
 so the ranking a reader sees in the table is the ranking `pick` applies. The
-dose schedule is cosine, always (2026-09-03); files from the retired constant
-schedule (no `_cos` in the tag) are ignored by both, and counted once.
+dose schedule is cosine; a file without `_cos` in its tag is ignored by both.
 
 Nothing here recomputes a label or touches the test split: `pick` reads the
 dev-row scan, and `best` is what runs the pick on test.
@@ -352,7 +351,7 @@ def load_configs(root: str, kind: str) -> List[Dict]:
 def summarise(cfg: Dict, dose_per_alpha: Optional[float]) -> Dict:
     rows = cfg["rows"]
     # the one convention: correct / ALL addressed rows; a truncated row counts
-    # by its label (2026-09-01 -- graded on partial text, formatter OR on top).
+    # by its label  (graded on partial text, formatter OR on top).
     # Files written since 2026-08-29 hold every addressed row (skipped ones as
     # incorrect records); the summary's `n` covers older whole-split files.
     n = max(len(rows), summary_n(cfg["path"]))

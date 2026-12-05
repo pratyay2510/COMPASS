@@ -46,16 +46,8 @@ GROUND_TRUTH_COLUMNS = [
 BALANCED_COLUMN = "balanced"
 
 # Prompt mode (as accepted by common.make_chat_prompt) -> short tag used in
-# collection directory names. Collectable today: "standard" (the baseline)
-# and "cot" (the vendor CoT reference ceiling, 2026-08-25 -- NOTE the old
-# 2026-08-20 grid also had a `cot` mode; no `_cot` tree from it survives on
-# disk, so the tag is unambiguous). The remaining legacy entries stay so tools
-# reading an EXISTING collection's stored args.json can still resolve its
-# directory tag (_qa, _qabrief, _reg, and the gemma FR baselines'
-# _standarddirect trees, whose builder was removed on 2026-09-03).
-MODE_TAG = {"standard": "standard", "cot": "cot",
-            "standard-direct": "standarddirect", "direct": "reg",
-            "qa": "qa", "qa_brief": "qabrief"}
+# collection directory names.
+MODE_TAG = {"standard": "standard"}
 
 
 def mode_tag(prompt_mode: str) -> str:

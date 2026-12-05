@@ -1,205 +1,102 @@
 #!/bin/bash
 # =============================================================================
-# Reasoning-elicitation steering, end to end.
+# COMPASS, end to end, for one (model, dataset).
 #
 #   export MODEL_ID=... MODEL_TAG=... DATASET=...
 #   ./run_compass.sh all              1. fitting pool -> target -> head ranking -> band/alpha grid
 #   ./run_compass.sh automate-scan    2. scan the grid on the dev rows -> the pick (band, alpha)
-#   ./run_compass.sh best             3. test baseline, then steer it at the pick
+#   ./run_compass.sh best             3. standard-prompt baseline on test, then steer it at the pick
 #      (MATH: TRANSFER_DATASET=math500 ./run_compass.sh transfer)
 #
-#   ./run_compass.sh <stage>          smoke collect format scanrows target elicit
-#                                      plan scan report pick best transfer cot
+#   ./run_compass.sh <stage>          smoke collect format scanrows target elicit plan
+#                                      scan report pick best transfer vectors
 #                                      automate-scan automate-all automate-transfer
 #   DRY_RUN=1 ./run_compass.sh all    print the commands, run nothing
 #   ... --nohup                        detach, log under logs/
 #
-# THIS SCRIPT IS THE WHOLE PIPELINE AND NOTHING ELSE: the train collection, the
-# outcome-based head selection + com direction, the dev-row scan, the test
-# baseline collection, best/transfer on the full test split, and the CoT
-# reference collection. Published baselines (ITI, Fractional Reasoning) are a
-# separate, import-free package at ../baselines/; the ablations at the promoted
-# operating point live in ablations.sh.
+# To reproduce a paper number from the released vectors without fitting
+# anything, use ./reproduce.sh instead.
 #
-# WHAT THIS REPLACES. The retired probe suite followed ITI's recipe: fit 1024
-# logistic probes on labelled activations, take the top-K by validation
-# accuracy, steer them. That criterion failed twice on llama/gsm8k. Inside layers 20-27 its
-# top-8 produced no more helped rows than eight RANDOM heads (136 vs 141). Two
-# draws of one collection picked top-8 sets overlapping in 3 of 8 and differing
-# by 7.5 pp of effect, because 1024 heads spread over a range narrower than one
-# standard error of the accuracy estimate. And three of the eight heads it chose
-# ranked 1010th, 1012th and 1016th of 1024 on the criterion below -- their
-# injection pushes AWAY from reasoning.
-#
-# THE PIPELINE HERE.
+# THE STAGES
 #
 #   smoke    a few dozen rows at a generous token cap, then the cap table: what
-#            would a smaller --max_new_tokens have cost in correct answers?
-#            Run this BEFORE collect; collect is the expensive step.
-#   collect  generate under the baseline prompt, keeping per-head activations.
-#            The only GPU-heavy step before the sweeps, and the only one that
-#            needs the grader -- for measuring the baseline, not for choosing.
-#   scanrows the rows band and alpha are tuned on: SCAN_ROWS of the SCAN_SPLIT
-#            collection (MATH: `calibration`), or, without one, a stratified
-#            hold-out of the fitting pool that the com fit then excludes.
-#            (The per-head logistic probes and their 50/50 balance draw were
-#            removed on 2026-08-28: nothing downstream used them -- com is a
-#            difference of class means and needs neither.)
-#   target   what token do the rows the model got RIGHT open with, minus the
-#            rows it got WRONG, both under the one baseline prompt (the outcome
-#            contrast)? One prefill pass per sampled row, no generation. On
-#            llama/gsm8k this is "promote ' To', suppress ' $'" -- and the
-#            steered generations do begin "To find the total cost...". Under
-#            1 minute.
-#   elicit   score every head by how far its injected vector moves the logits
-#            toward that target, through its own W_O and the unembedding. Weight
-#            math plus one pass over the cached activations. CPU, minutes.
-#   plan     target + elicit + the grid: verify the target is worth steering
-#            toward (total variation floor), find the ELBOW of the elicitation
-#            mass profile, emit the nested bands from it, and print the exact
-#            scan command per band with alphas matched on DOSE. This is the
-#            whole chain up to the GPU scan, and it is model- and
-#            dataset-agnostic: no layer index or alpha is ever typed in.
-#   scan     steer the top-K of each candidate band across an alpha ladder, on
-#            the dev rows. Every config sees the identical problems and none of
+#            would a smaller --max_new_tokens cost in correct answers? Optional;
+#            run it before `collect`, which is the expensive step.
+#   collect  generate under the standard prompt over the fitting pool, keeping
+#            every attention head's activation at the last prompt token.
+#   format   put the pool's labels under the fit-label policy (FIT_LABELS).
+#   target   the first-token contrast: what token do the rows the model got
+#            right open with, minus the rows it got wrong? One prompt-only
+#            pass per sampled row, no generation.
+#   elicit   the correctness direction of every head, and the score of every
+#            head: how far its steering vector moves the logits toward the
+#            target, through its own output projection and the unembedding.
+#            CPU, minutes.
+#   plan     target + elicit + the grid: check the target is worth steering
+#            toward (MIN_TV), find the elbow of the per-layer score profile,
+#            emit the nested layer bands from it, and the alphas of each band
+#            matched on dose.
+#   scan     steer the top-K heads of each band across its alpha ladder on the
+#            dev rows. Every config sees the identical problems and none of
 #            them is in the test split.
-#   report   the scan table: accuracy, dose, and the label-free a* criterion.
-#   best     collect the unsteered baseline on the FULL test split, then steer
-#            it at the scan's pick (or BEST_BAND / BEST_ALPHA). Not part of
-#            `all`, and deliberately: it is the only run that touches test.
-#   transfer the same, with this run's heads + com direction on ANOTHER
-#            dataset's full test split (MATH -> MATH-500; GSM8K -> GSM-Plus).
-#   cot      the vendor CoT prompt on the full test split (PROMPT_MODE=cot):
-#            the reference ceiling; collect-only, nothing is fitted on it.
+#   report   the scan table: accuracy and dose per (band, alpha).
+#   pick     the operating point alone: "<band> <alpha>".
+#   best     collect the standard-prompt baseline on the full test split, then
+#            steer it at the scan's pick (or BEST_BAND / BEST_ALPHA). Not part
+#            of `all`: it is the only run that touches test.
+#   transfer the same, with this run's heads and directions on another
+#            dataset's full test split (MATH -> MATH-500, GSM8K -> GSM-Plus).
+#   vectors  write this fit's steering vectors to one file and compare them
+#            with the released ones under vectors/.
 #
-# BAND AND ALPHA ARE SUGGESTED, NOT CHOSEN. `plan` derives the grid and prints
-# the commands; you run them and pick the winner from `report`. Nothing between
-# `plan` and `best` is automatic, and `best` is the only stage that touches the
-# test split.
-#
-# WHY A BAND AT ALL. The elicit score is a direct-path measure: it credits a
-# head as if nothing downstream touched its output. layer_transmission measured
-# how false that is -- at layer 28 an injection drags 1.6 units of unintended
-# change to the output per unit injected, at layer 31 only 0.09. So the score is
-# trustworthy late and optimistic early, and `scan` finds where the line falls.
-#
-# ALPHA is a hyperparameter, chosen by `scan`. Two label-free signals bracket it
-# in the report: `<=5w` (problems still answering directly -- elicitation left on
-# the table) and `loop` (degenerate repetition -- pushed off-manifold). Their sum
-# was minimised one grid step from the true accuracy optimum on llama/gsm8k.
-# The ladder is walked upward and a band stops at the first dip below its
-# peak (SCAN_EARLY_STOP): the rungs past the peak are the costliest and only
-# ever confirm the fall.
+# Every stage resumes per row, so a killed run is re-run with the same command.
 # =============================================================================
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
 # ---------------------------------------------------------------- MODEL / DATA
-# NO DEFAULTS, deliberately. These three decide which experiment's directory
-# tree every stage reads and writes, so a default is not a convenience -- it is
-# a silent redirection. A shell that had lost these variables used to resolve to
-# llama/math, find that run's finished artifacts and print "skip elicit (done)"
-# while the intended run had nothing done at all. Unset is now an error.
+# No defaults, deliberately: these three decide which directory tree every
+# stage reads and writes, so an unset variable is an error, not a redirection.
 : "${MODEL_ID:?set MODEL_ID (e.g. Qwen/Qwen3-4B)}"
 : "${MODEL_TAG:?set MODEL_TAG, the directory slug (e.g. qwen3_4b)}"
-: "${DATASET:?set DATASET (math | gsm8k | gsm_plus | math500 | harp | svamp)}"
+: "${DATASET:?set DATASET (math | gsm8k | svamp; evaluation-only: math500 | gsm_plus | harp)}"
 SUBJECT=${SUBJECT:-all}
-PROMPT_MODE=${PROMPT_MODE:-standard}   # 'standard' is the ONE prompt (per model family).
-                                       # Legacy tags (qa | qa_brief | cot) remain valid only
-                                       # for addressing collections that already exist on disk.
-# THE GRADER (2026-09-01). `formatter` below no longer means "the formatter
-# verdict REPLACES the label". It means the OR:
+PROMPT_MODE=standard                   # the one prompt per model family (src/core/common.py)
+
+# GRADING (src/core/grading.py). A row is correct if the deterministic grader
+# accepts the raw generation OR its LLM restatement as \boxed{...}; the
+# restatement is asked only for rows the deterministic pass marks wrong, so it
+# can promote a row and never demote one.
 #
-#     correct = single-pass grader  OR  formatter verdict
-#
-# and the formatter is only asked about rows the frozen grader marked wrong.
-# One rule for every model; a formatter that fails as a generation can now only
-# fail to add, never subtract. It is the only final label src.core.grading
-# writes (single-pass OR formatter).
-#
-# Why: the formatter is a second generation and can fail as one. On
-# gemma-4/MATH it re-derived the problem instead of restating it and never
-# reached the box on 59% of rows, regrading a correct 64.4% down to 41.8%.
-# Under the OR that cell reads 75.4%. On llama/qwen3 the rule moves the
-# headline cells by at most a point (it lifts baselines slightly more than
-# steered rows), so nothing about those results turns on it.
-#
-# Per-model differences live in the PROMPT, not the grader: gemma has no
-# grading.GRADERS entry (it uses the frozen llama grader like everyone else) and
-# only overrides the math formatting prompt, via
-# grading.FORMATTING_PROMPT_OVERRIDES.
-#
-# TWO GRADING POLICIES, deliberately separate (2026-08-24, late).
-#
-# FIT_LABELS   which labels the FITTING POOL carries when the
-#              outcome target / com are computed -- and therefore what the
-#              com direction MEANS.
-#     singlepass  the frozen family grader's labels. The `format` stage
-#                 REVERTS any earlier formatter relabel (correct <-
-#                 correct_singlepass). llama's policy: fitting on formatter
-#                 labels rotated com off the reasoning axis (cos ~0.6 on the
-#                 steered heads) and the math500 gain vanished; single-pass
-#                 labels are the ones the +9.4 was fitted on.
-#     formatter   the `format` stage relabels the pool with the LLM answer
-#                 formatter (src.core.grading) before target/elicit -- under the OR
-#                 above, so a pool label can only move incorrect -> correct.
-#              Scans (selection on the fitting pool) grade their steered rows
-#              by the SAME instrument as the pool, so a scan never compares
-#              two gradings.
-# EVAL_GRADING how the headline numbers are graded: `best` / `transfer`
-#              steered rows AND the transfer baseline they are read against.
-#     formatter   (default) baseline relabeled and steered rows re-graded
-#                 under the OR -- one instrument, both sides. Both sides must
-#                 actually be relabeled: a formatter-graded steered arm read
-#                 against a single-pass baseline is a cross-instrument delta,
-#                 which is how gemma/svamp came to report +3.6 for what is
-#                 -0.7 under one rule.
-#     singlepass  the frozen grader on both sides.
-#
-# Defaults by family, until the policy is made universal: llama fits on
-# single-pass labels; every other family keeps the formatter-label fit its
-# running streams were launched under (the qwen3 stream is NOT to be touched
-# mid-run). Only datasets with a formatting prompt (math | math500 | harp |
-# gsm8k | gsm_plus | svamp, the gsm pair added 2026-08-25, svamp 2026-08-27
-# -- format_supported())
-# have a formatter at all; elsewhere both policies reduce to single-pass.
+# FIT_LABELS   the labels the fitting pool carries when the direction and the
+#              head ranking are fitted.
+#     singlepass  the deterministic grader's labels.
+#     formatter   the pool relabeled under the OR above (the `format` stage).
+# EVAL_GRADING how `best` / `transfer` are graded, baseline and steered alike.
+#     formatter   (default) the OR above, on both sides.
+#     singlepass  the deterministic grader on both sides.
 EVAL_GRADING=${EVAL_GRADING:-formatter}
-# FIT_LABELS defaults once TRAIN_SPLIT is known (below): a calib pool is
-# DEFINED on single-pass labels, so it is fitted on them for every family.
-# MATH (2026-08-28, renamed 2026-08-30): the fitting pool is a fixed calib split -- 1,600 rows
-# of MATH train, 800 correct + 800 incorrect, chosen so the outcome target is
-# well separated (frozen manifests data/math_<split>.json; nothing in the repo redefines them) -- for
-# EVERY model, and band/alpha are tuned on 300 rows of `calibration` (MATH
-# test minus MATH-500, SCAN_SPLIT below). MATH `train` and the 4,500-row
-# `calibration` are no longer fitting pools; the fit artifacts carry _fitcalib
-# so the older trees stay addressable but are never resumed into.
-#
-# 2026-08-30: the pool is named for the family whose openers chose it --
-# `llamacalib` (the split formerly called `calib` / `tvcal`, identical rows)
-# or `qwencalib` -- and GSM8K has both too (data/<dataset>_<split>.json,
-# common.CALIB_SPLITS). The fit artifacts carry _fit<split>, so the two
-# pools and the plain train fit never resume into one another.
+
+# THE FITTING POOL, by model family: data/<dataset>_<family>calib.json.
+#   MATH, GSM8K  the manifest is the pool: exactly its rows are collected and
+#                fitted on. Band and alpha are scanned on rows outside it (MATH:
+#                `calibration` = MATH test minus MATH-500; GSM8K: train rows not
+#                in the pool).
+#   SVAMP        the whole train split is collected; the manifest names the
+#                rows of it the direction is fitted on (`rows`) and the rows
+#                band and alpha are scanned on (`dev_rows`).
 is_calib_split() { case "$1" in llamacalib|qwencalib|gemmacalib) return 0 ;; *) return 1 ;; esac; }
 if [ "$DATASET" = math ]; then
-  # The pool is fixed. A stale `export SPLITS=train` from another dataset's
-  # session once resumed qwen3's retired train_standard (768 rows, "6732
-  # remaining") instead of collecting calib -- so on MATH any other value is
-  # an error, not a redirection. MATH_SPLITS_OVERRIDE=1 lifts it for a
-  # deliberate one-off (collecting `test` for a reference ceiling, or the
-  # full `train` a new calib split is defined from).
+  # On MATH the pool is fixed; any other split is an error (a stale export from
+  # another dataset's session) unless MATH_SPLITS_OVERRIDE=1 says it is meant.
   for v in SPLITS TRAIN_SPLIT; do
     if [ -n "${!v:-}" ] && ! is_calib_split "${!v}" && [ -z "${MATH_SPLITS_OVERRIDE:-}" ]; then
-      echo "$v=${!v} on DATASET=math: the MATH fitting pool is a fixed calib split (llamacalib | qwencalib)." >&2
+      echo "$v=${!v} on DATASET=math: the MATH fitting pool is a fixed split (llamacalib | qwencalib | gemmacalib)." >&2
       echo "Unset $v (it is probably exported from an earlier session), or set MATH_SPLITS_OVERRIDE=1 on purpose." >&2
       exit 1
     fi
   done
 fi
-# THE FITTING POOL, by family (2026-09-08). On MATH and GSM8K it is the fixed
-# calib split chosen on THIS family's openers (data/<dataset>_<family>calib.json,
-# the promoted cells' pools); SVAMP fits on its train split. `all` collects the
-# pool only -- the test baseline is collected by `best`, right before it is
-# steered -- so SPLITS defaults to the pool alone.
 case "$MODEL_ID" in
   *[Ll]lama*) FAMILY_CALIB=llamacalib ;;
   *[Qq]wen*)  FAMILY_CALIB=qwencalib ;;
@@ -210,12 +107,14 @@ case "$DATASET" in
   math|gsm8k) TRAIN_SPLIT=${TRAIN_SPLIT:-$FAMILY_CALIB} ;;
   *)          TRAIN_SPLIT=${TRAIN_SPLIT:-train} ;;
 esac
+# `all` collects the pool only; the test baseline is collected by `best`.
 SPLITS=${SPLITS:-$TRAIN_SPLIT}
+# A pool that is a subset of a whole collected split (SVAMP).
+POOL_MANIFEST=data/${DATASET}_${FAMILY_CALIB}.json
+{ [ "$TRAIN_SPLIT" = train ] && [ -f "$POOL_MANIFEST" ]; } || POOL_MANIFEST=
 MATH_FIT_TAG=$(is_calib_split "$TRAIN_SPLIT" && echo "$TRAIN_SPLIT" || echo "")
-# A calib pool is fitted on single-pass labels (it is defined on them, and a
-# formatter relabel would move its rows between classes). A plain train pool
-# keeps the per-family default the cells were run under: llama single-pass,
-# qwen3 / gemma-4 formatter.
+# Fit labels: single-pass on a calib split; on a train-split pool, single-pass
+# for llama and formatter for the other families.
 if is_calib_split "$TRAIN_SPLIT"; then FIT_LABELS=${FIT_LABELS:-singlepass}
 else case "$MODEL_ID" in
   *[Ll]lama*) FIT_LABELS=${FIT_LABELS:-singlepass} ;;
@@ -225,101 +124,56 @@ case "$FIT_LABELS$EVAL_GRADING" in
   singlepasssinglepass|singlepassformatter|formattersinglepass|formatterformatter) ;;
   *) echo "FIT_LABELS=$FIT_LABELS / EVAL_GRADING=$EVAL_GRADING must each be singlepass | formatter" >&2; exit 1 ;;
 esac
-# WHICH COLLECTED SPLIT IS THE FITTING POOL. Everything that chooses -- the
-# scan hold-out, the elicitation target, the
-# com directions, the scan -- reads $TRAIN_DIR, and $TRAIN_DIR is this split.
-# It is a variable because the fitting pool is not always literally "train"
-# (MATH: `llamacalib` / `qwencalib`, above). Must name a split that $SPLITS actually collected.
 NUM_SAMPLES=${NUM_SAMPLES:-0}          # 0 = the entire split
-SMOKE_NUM=${SMOKE_NUM:-60}             # rows for the `smoke` calibration run
+SMOKE_NUM=${SMOKE_NUM:-60}             # rows for the `smoke` run
 SMOKE_MAX_NEW_TOKENS=${SMOKE_MAX_NEW_TOKENS:-2048}
 
 # ---------------------------------------------------------------- SELECTION
 K=${K:-8}
-# K NAMES ITS OWN TREES. The steered files are named by heads tag and alpha
-# (gen_HE30-31_alpha16_com.jsonl), not by K, and heads.sh / plan.sh hold one
-# selection each -- so a K=4 run into the K=8 directories would overwrite the
-# recorded selection and RESUME into the K=8 generations as if they were its
-# own. Every K-dependent artifact (selection tree, scan, best, transfer
-# outputs) therefore carries _k<K> for any K other than 8, the value every
-# existing tree was made under. The target and the probe fit (hence the dev
-# slice the scan runs on) do not depend on K and are shared, so scans at
-# different K are compared on the identical rows.
+# Every K-dependent artifact (the ranking, the scan, best and transfer trees)
+# carries _k<K> for any K other than 8, so runs at different K never share a file.
 K_SUFFIX=${K_SUFFIX-$([ "$K" = 8 ] && echo "" || echo "_k$K")}
-# Candidate bands for `scan`, as LAYER INDICES OF THIS MODEL.
-#
-# There is no model-independent default here and there must not be one: 28-31 is
-# the last four layers of a 32-layer llama and does not exist on a 28-layer qwen.
-# A fixed default was silently applied across models once already and produced a
-# head set led by L0H0 that looked like a result. So the default is DERIVED from
-# this model's depth (the last 2/3/4/6 layers), and any explicit BANDS is
-# validated against it before a single stage runs.
-#
-# The bands are deliberately nested: they vary only the floor, which is the one
-# question the scan can answer -- how far back the direct-path score stays
-# trustworthy. Add an unrestricted band as a control only if it selects
-# DIFFERENT heads; where the top scores already cluster late it does not, and
-# the elicit stage's heads.sh will show that.
-#
-# auto (the default) derives them from THIS model's elicitation-mass profile:
-# find the elbow -- the lowest layer whose mass, and every layer above it, holds
-# ELBOW_FRAC of the peak -- and emit elbow-last, (elbow+1)-last, ... last-last.
-# See src/steering/operating_point.py (plan). An explicit list is still accepted and is
+# Candidate layer bands for the scan, as layer indices of this model. auto (the
+# default) derives them from the model's own per-layer score profile: find the
+# elbow -- the lowest layer whose score mass, and that of every layer above it,
+# holds ELBOW_FRAC of the peak -- and emit elbow-last, (elbow+1)-last, ...,
+# last-last (src/steering/operating_point.py). The bands are nested: they vary
+# only the floor, which is the one question the scan answers -- how far back
+# the direct-path score stays trustworthy. An explicit list (lo-hi ...) is
 # validated against the model's depth.
 BANDS=${BANDS:-auto}
 ELBOW_FRAC=${ELBOW_FRAC:-0.35}
 # The alpha range the dose ladder is built from, on the widest band. Every other
-# band gets the alphas that land it on the SAME doses.
+# band gets the alphas that land it on the same doses.
 ANCHOR_ALPHAS=${ANCHOR_ALPHAS:-"8 32"}
 N_ALPHA=${N_ALPHA:-5}
 # The target is the first-token contrast between correct and incorrect rows.
 # If the two classes open alike there is nothing to steer toward and every
-# ranking below is noise, so this is a hard gate, not a warning.
+# ranking below is noise, so this floor on its total variation is a hard gate.
 MIN_TV=${MIN_TV:-0.2}
 TARGET_N_PROMPTS=${TARGET_N_PROMPTS:-256}
 TARGET_AGG=${TARGET_AGG:-argmax}       # argmax = the token greedy decoding would emit
-# THE INJECTED VECTOR IS COM, ONLY: ITI's mass-mean direction, mean(correct) -
-# mean(incorrect), ranked (elicit) and injected (scan / best / transfer) at
-# each selected head. There is no other direction in this pipeline; com was
-# always slug-free, so every existing path keeps its name. Any DIRECTION other
-# than com is refused.
-if [ -n "${DIRECTION:-${DIRECTION_MODE:-}}" ] && [ "${DIRECTION:-$DIRECTION_MODE}" != com ]; then
-  echo "DIRECTION=${DIRECTION:-$DIRECTION_MODE} is not supported: the injected vector is com only. Unset it." >&2
-  exit 1
-fi
-DIRECTION=com
 
 # ---------------------------------------------------------------- STEERING
 ALPHAS=${ALPHAS:-"8 12 16 20 26"}
-# EARLY STOP ON THE LADDER (2026-08-27). Every scan so far has had one shape:
-# accuracy climbs with alpha, peaks, then falls off a cliff (qwen3/MATH E34-35:
-# 76.3 79.3 79.3 80.0 71.7; E35-35 ends at 46.0). The rungs past the peak
-# are the most expensive ones -- the highest doses, the longest and loopiest
-# generations -- and they only ever confirm the fall. So the scan runs a
-# band's alphas in ASCENDING order, one at a time, and stops the band the
-# first time an alpha's accuracy comes in below the best seen so far (by
-# more than SCAN_DIP_TOL, a fraction: 0.01 = one point). Ties and
-# plateaus continue; the first rung can never stop. Which alphas were not
-# run is recorded in the band's early_stop.txt, so a missing rung is a
-# decision, not a crash. SCAN_EARLY_STOP=0 restores the whole ladder.
-# THE DOSE SCHEDULE over a generation is cosine, always (2026-09-03; the
-# constant Eq. 2 schedule was removed): Fractional Reasoning's own ramp (their
-# utils/llm_layers.py:9-12,34, the code baselines/fr.py runs),
-# alpha * max(0.5*(cos(pi*step/50)+1), 0.5), where step counts decode passes
-# per layer and the prefill resets it -- full dose for the first tokens, then
-# a permanent HALF dose. Every config tag carries `_cos`; files without it are
-# pre-2026-08-29 constant rungs, which report/pick ignore.
+# The scan walks a band's alphas in ascending order and stops the band the
+# first time an alpha's accuracy comes in below the best seen so far (by more
+# than SCAN_DIP_TOL, a fraction: 0.01 = one point). Accuracy climbs with alpha,
+# peaks, then falls, and the rungs past the peak are the costliest. Which
+# alphas were not run is recorded in the band's early_stop.txt.
+# SCAN_EARLY_STOP=0 runs the whole ladder.
+#
+# The dose over a generation follows a cosine schedule (src/steering/
+# steering_driver.py): alpha * max(0.5*(cos(pi*step/50)+1), 0.5) -- full dose
+# for the first tokens, then a permanent half dose.
 SCAN_EARLY_STOP=${SCAN_EARLY_STOP:-1}
 SCAN_DIP_TOL=${SCAN_DIP_TOL:-0}
 SCAN_ROWS=${SCAN_ROWS:-300}            # rows the scan runs on; see `scanrows` / SCAN_SPLIT
 BEST_BAND=${BEST_BAND:-}               # `best` takes the scan's pick unless both are set
 BEST_ALPHA=${BEST_ALPHA:-}
-# Measured, not guessed: on llama/gsm8k the longest of ~1290 non-degenerate
-# generations was 370 tokens, so 512 clips nothing and kills runaway loops 4x
-# sooner than 2048. MATH solutions are longer -- raise it after reading `collect`.
-# Recorded BEFORE the defaults land: `transfer` runs on eval-only benchmarks
-# whose solutions run long (MATH-500, HARP), so it defaults both caps to
-# 2048 -- but only when the user did not set them explicitly.
+# Token caps: MAX_NEW_TOKENS for the pool and the baseline,
+# STEER_MAX_NEW_TOKENS for steered rows. Recorded before the defaults land:
+# `transfer` defaults both to 2048 when they were not set explicitly.
 MNT_WAS_SET=${MAX_NEW_TOKENS+x}
 STEER_MNT_WAS_SET=${STEER_MAX_NEW_TOKENS+x}
 STEER_MAX_NEW_TOKENS=${STEER_MAX_NEW_TOKENS:-1024}
@@ -337,13 +191,7 @@ eval "$(python3 data/paths.py --sh)"
 : "${EMBED_ROOT:?set EMBED_ROOT in data/paths.py}"
 
 # ---------------------------------------------------------------- PATHS
-case "$PROMPT_MODE" in
-  direct) echo "PROMPT_MODE=direct is deprecated; use qa" >&2; exit 1 ;;
-  standard) MODE_TAG=standard ;;
-  cot) MODE_TAG=cot ;;                          # vendor CoT reference ceiling (`cot` stage)
-  qa) MODE_TAG=qa ;;  qa_brief) MODE_TAG=qabrief ;;
-  *) echo "unknown PROMPT_MODE=$PROMPT_MODE (standard | qa | qa_brief | cot)" >&2; exit 1 ;;
-esac
+MODE_TAG=standard
 # One name -> one tree slug, used for $DATASET here and for $TRANSFER_DATASET
 # inside stage_transfer. The eval-only benchmarks (no train split, or
 # train==test) are fine for `smoke` and `transfer`; a full `collect` on them
@@ -361,31 +209,9 @@ DATA_SLUG=$(data_slug "$DATASET") || exit 1
 ROOT=$EMBED_ROOT/zs_${MODEL_TAG}${DATA_SLUG}_${SUBJECT}
 TRAIN_DIR=$ROOT/${TRAIN_SPLIT}_${MODE_TAG}
 TEST_DIR=$ROOT/test_${MODE_TAG}
-# The target is direction-independent, so it lives in the unsuffixed directory
-# and is computed once. Everything downstream of it depends on DIRECTION and is
-# kept in a separate tree, so a probe run never overwrites a com run's heads.
-#
-# HEAD SELECTION IS THE OUTCOME CONTRAST, ONLY (2026-08-28). The token-space
-# target u is p(first token | correct rows) - p(first token | incorrect rows),
-# both under the one baseline prompt -- no reasoning prompt anywhere in the
-# construction (src.steering.elicitation_target). The former `elicit`
-# procedure (a cot-vs-qa prompt-pair contrast) was REMOVED: with the single
-# per-family prompt its two sides were the same prompt and its target
-# identically zero, and it ran two redundant forward passes to find that out.
-# Every selection artifact keeps the outcome_* tree names it always had.
-if [ -n "${HEAD_SELECTION:-}" ] && [ "$HEAD_SELECTION" != outcome ]; then
-  echo "HEAD_SELECTION=$HEAD_SELECTION was removed on 2026-08-28: head selection is the outcome contrast only. Unset it." >&2
-  exit 1
-fi
-HEAD_SELECTION=outcome
 SEL_STEM=outcome; SEL_SUFFIX=_outcome
-# FIT NAMESPACE. The fit artifacts below (probes, target, heads, scans, best,
-# transfer outputs) are keyed by prompt mode + selection + direction, NOT by
-# which split they were fitted on. Two fits of the same root -- e.g. MATH
-# `calibration` and MATH `train` -- would therefore overwrite and
-# resume-collide. FIT_TAG=<slug> suffixes every fit artifact with _fit<slug>
-# so fits coexist; empty keeps every existing path. MATH defaults to `llamacalib`
-# (the fitting pool), so its trees are outcome_standard_fitllamacalib etc.
+# The fit artifacts of a calib-split pool carry _fit<split>, so fits on
+# different pools of one root never share a path.
 FIT_TAG=${FIT_TAG-$MATH_FIT_TAG}
 FIT_SUFFIX=${FIT_TAG:+_fit$FIT_TAG}
 TARGET_DIR=$ROOT/${SEL_STEM}_${MODE_TAG}${FIT_SUFFIX}
@@ -425,24 +251,12 @@ if [ "$BANDS" != auto ]; then
     fi
   done
 fi
-# The rows band and alpha are tuned on: held out of the probe fit, and disjoint
-# from the test split by construction (they are TRAIN rows).
-# SCAN_SPLIT (2026-08-28) names a SEPARATE collected split as the scan set
-# instead of a dev slice of the fitting pool, so the whole pool is fitted on
-# and band/alpha are tuned on rows outside it. MATH defaults to
-# `calibration` (MATH test minus MATH-500, disjoint from the eval set):
-# run_plan_grid collects SCAN_ROWS of it (the first rows of the seeded
-# shuffle) before the first scan if the split is not on disk, and `scanrows`
-# writes scan_rows.csv into it from its untruncated rows. Without a
-# SCAN_SPLIT the scan rows are a stratified hold-out of the fitting pool
-# ($TARGET_DIR/scan_rows.csv, carved before `elicit`, which then EXCLUDES
-# them from the com fit).
-#
-# A CALIB POOL IS FITTED WHOLE (2026-08-30): on GSM8K a llamacalib/qwencalib
-# pool scans on `train` rows OUTSIDE the 1,600 -- the rest of the (already
-# collected) train split -- so the pool is never thinned to 1,300. `scanrows`
-# excludes the pool's rows from the draw, and the csv is fit-specific
-# (scan_rows_fit<split>.csv) because the excluded rows differ per pool.
+# THE DEV ROWS band and alpha are scanned on, disjoint from the test split.
+#   MATH   SCAN_ROWS rows of `calibration` (MATH test minus MATH-500).
+#   GSM8K  SCAN_ROWS train rows outside the pool.
+#   SVAMP  the pool manifest's dev_rows (train rows outside the fit rows).
+# Without a manifest or a SCAN_SPLIT they are a stratified hold-out of the
+# pool, which `elicit` then leaves out of the fit.
 if [ -z "${SCAN_SPLIT+x}" ]; then
   if [ "$DATASET" = math ]; then SCAN_SPLIT=calibration
   elif is_calib_split "$TRAIN_SPLIT"; then SCAN_SPLIT=train
@@ -459,9 +273,7 @@ else
   SCAN_DIR=$TRAIN_DIR
   SCAN_ROWS_CSV=$TARGET_DIR/scan_rows.csv
 fi
-# steering_driver builds its intervention vectors from a directions.npz. `elicit`
-# writes one holding the com directions under the key --direction looks up.
-# The file is a vector store, not a probe report.
+# The direction of every head, written by `elicit`.
 DIRECTIONS_NPZ=$ELICIT_DIR/directions.npz
 # Deliberately OUTSIDE $ROOT: a partial collection sitting at $TEST_DIR would
 # make `collect` skip itself and the real run would silently inherit 60 rows.
@@ -484,7 +296,7 @@ PY="python3 -u"
 
 # The collection records which model wrote it. If that disagrees with MODEL_ID,
 # MODEL_TAG is pointing at another experiment's tree -- stop, rather than fit
-# probes on one model's activations and steer a different model with them.
+# on one model's activations and steer a different model with them.
 check_root() {
   local args_json=$TRAIN_DIR/args.json owner
   [ -f "$args_json" ] || return 0        # nothing collected here yet
@@ -520,9 +332,8 @@ header_has() {
 # Is every split of $SPLITS fully collected? "Done" is the collector's own
 # resume rule -- a (subject, idx) key counts only when its CSV row AND its
 # hidden .npy both exist -- compared against the loader's row count for that
-# split. Existence of the CSV is NOT completion: a single-split run creates
-# the file at row one, and an existence gate once skipped a 30%-collected
-# pool straight into format/balance. Costs a dataset load (CPU, seconds),
+# split. Existence of the CSV is not completion: a run creates the file at
+# row one. Costs a dataset load (CPU, seconds),
 # never a model load. Never skips under DRY_RUN, so the dry run always shows
 # the collect command it would run.
 collect_complete() {
@@ -556,14 +367,10 @@ sys.exit(0 if complete else 1)
 PYEOF
 }
 
-# A smoke tree RESUMES per row and the collector never looks at the prompt, so
-# after a prompt edit a re-smoke into the old tree silently reports the OLD
-# prompt's generations (this bit on 2026-08-27: llama's standard prompt lost
-# "without explanations" and every llama smoke on disk still carried it).
-# Rebuild the first stored row's prompt with the CURRENT builder and refuse on
-# any difference. Tokenizer only -- CPU, seconds. Legacy modes the builder no
-# longer knows (qa, qa_brief) count as a mismatch. Under DRY_RUN it reports
-# and continues, so a dry run still shows the commands.
+# A smoke tree resumes per row and the collector never looks at the prompt, so
+# after a prompt edit a re-smoke into the old tree would report the old
+# prompt's generations. Rebuild the first stored row's prompt with the current
+# builder and refuse on any difference. Tokenizer only -- CPU, seconds.
 check_smoke_prompt() {
   [ -f "$SMOKE_DIR/records.jsonl" ] || return 0
   $PY - "$SMOKE_DIR" "$MODEL_ID" "${DRY_RUN:-}" <<'PYEOF'
@@ -576,10 +383,8 @@ args = json.load(open(f"{d}/args.json", encoding="utf-8"))
 with open(f"{d}/records.jsonl", encoding="utf-8") as f:
     first = f.readline().strip()
 if not first:
-    # A run that died before its first row leaves an EMPTY records.jsonl
-    # (observed 2026-08-31: gemma-4's heterogeneous head widths failed every
-    # batch). Nothing was collected under any prompt, so there is nothing to
-    # compare -- resuming is a fresh start.
+    # A run that died before its first row leaves an empty records.jsonl:
+    # nothing to compare, resuming is a fresh start.
     print(f"[smoke-guard] {d}/records.jsonl is empty (no rows collected); "
           "nothing to compare, starting fresh")
     sys.exit(0)
@@ -612,18 +417,11 @@ sys.exit(0 if dry else 1)
 PYEOF
 }
 
-# THE FITTING POOL MUST CARRY SINGLE-PASS LABELS WHEN IT IS FITTED ON
-# (2026-08-27, paramount). Every selection artifact -- the balanced draw, the
-# per-head probes, the outcome target, the com directions and the head
-# ranking -- reads the pool's `correct` column as-is. Under
-# FIT_LABELS=singlepass that column must be the frozen grader's, untouched by
-# the LLM answer formatter: a formatter relabel that is live on the pool
-# (`correct_singlepass` present and differing from `correct`) rotated com off
-# the reasoning axis once already (llama, 2026-08-24). `format` reverts such a
-# relabel, but nothing stopped a fitting stage from running before it did --
-# so every fitting stage now refuses, rather than fit on the wrong labels.
-# FIT_LABELS=formatter is the documented opposite policy (qwen) and is not
-# checked here. CPU, seconds; skipped when nothing is collected yet.
+# Under FIT_LABELS=singlepass the pool's `correct` column must be the
+# deterministic grader's. A formatter relabel that is live on the pool
+# (`correct_singlepass` present and differing from `correct`) would change
+# what the direction means, so every fitting stage refuses until `format` has
+# reverted it. CPU, seconds; skipped when nothing is collected yet.
 check_fit_labels() {
   [ "$FIT_LABELS" = singlepass ] || return 0
   [ -f "$TRAIN_DIR/ground_truth.csv" ] || return 0
@@ -640,9 +438,7 @@ with open(path, newline="", encoding="utf-8") as f:
 if changed:
     raise SystemExit(
         f"\n[fit-labels] {path}\n  carries a LIVE LLM-formatter relabel: {changed} row(s) have "
-        "correct != correct_singlepass, but FIT_LABELS=singlepass.\n  Fitting (target / "
-        "elicit) on formatter labels would select heads and a com\n  "
-        "direction for the wrong quantity. Put the pool back first:\n"
+        "correct != correct_singlepass, but FIT_LABELS=singlepass.\n  Put the pool back first:\n"
         "    ./run_compass.sh format        # reverts correct <- correct_singlepass")
 print(f"[fit-labels] {path}: formatter relabel present but fully reverted; single-pass labels in force")
 PYEOF
@@ -665,14 +461,9 @@ stage_smoke() {
     --max_prompt_tokens "$MAX_PROMPT_TOKENS" --batch_size "$BATCH_SIZE" \
     --dtype "$DTYPE" --seed "$SEED" "$@"
   run $PY -m src.utils.diagnostics.check_collection "$SMOKE_DIR"
-  # THE LOGIT-LENS CHECK, on every dataset and BEFORE the formatter: one
-  # prompt-only forward per smoke row at the last prompt token gives
-  # p(first token | correct) and p(first token | incorrect) under the stored
-  # single-pass labels; their difference is delta_p, the outcome target that
-  # `target` builds the head ranking from, and its
-  # total variation is judged against the same MIN_TV floor check_target
-  # enforces later. Runs first so the verdict is on the labels the llama
-  # fitting policy (FIT_LABELS=singlepass) uses, untouched by any relabel.
+  # The first-token contrast on the smoke rows: p(first token | correct) minus
+  # p(first token | incorrect), and its total variation against MIN_TV -- the
+  # same quantity `target` later builds the head ranking from.
   banner "smoke: first-token outcome contrast (logit lens, delta_p vs MIN_TV=$MIN_TV)"
   run $PY -m src.utils.diagnostics.first_token_delta "$SMOKE_DIR" \
     --batch_size "$BATCH_SIZE" --dtype "$DTYPE" \
@@ -691,8 +482,6 @@ stage_smoke() {
   echo
   echo "Pick the smallest cap that keeps ~100% of correct answers, then:"
   echo "  MAX_NEW_TOKENS=<cap> ./run_compass.sh collect --nohup"
-  echo "Also read the accuracy line: if the qa prompt already elicits reasoning on"
-  echo "this dataset there is little left to elicit, and the target will be small."
 }
 
 stage_collect() {
@@ -706,39 +495,12 @@ stage_collect() {
     --dtype "$DTYPE" --seed "$SEED" "$@"
 }
 
-# The CoT REFERENCE CEILING (2026-08-25): the vendor's chain-of-thought eval
-# prompt (common.COT_PROMPT_BUILDERS) on the full test split, so every
-# steering delta can be read as "how much of the CoT ceiling was recovered".
-# Collect-only: nothing is fitted on test_cot. Needs PROMPT_MODE=cot so the
-# tree resolves to $ROOT/test_cot (the mode is part of every path); refuses
-# to run under any other mode rather than overwrite a baseline tree. The
-# generation cap defaults to 2048 (HARP's own eval setting) unless
-# MAX_NEW_TOKENS was set explicitly. On datasets with a formatting prompt the
-# LLM answer formatter is run in REPORT mode afterwards (labels untouched),
-# so the ceiling is also available under the EVAL_GRADING=formatter
-# instrument the headline numbers use.
-stage_cot() {
-  [ "$PROMPT_MODE" = cot ] || {
-    echo "the cot stage needs PROMPT_MODE=cot (got $PROMPT_MODE): it collects \$ROOT/test_cot" >&2
-    exit 1; }
-  SPLITS=test
-  [ -n "$MNT_WAS_SET" ] || MAX_NEW_TOKENS=2048
-  banner "cot reference: $DATASET/test x cot (max_new_tokens=$MAX_NEW_TOKENS) -> $ROOT/test_cot"
-  stage collect "$@"
-  run $PY -m src.utils.diagnostics.check_collection "$ROOT/test_cot"
-  if format_supported "$DATASET"; then
-    banner "cot reference: LLM answer formatter (report only)"
-    run $PY -m src.core.grading --collection "$ROOT/test_cot" \
-      --batch_size "$BATCH_SIZE" --dtype "$DTYPE"
-  fi
-}
-
 # Does this dataset have an LLM formatting prompt? Mirrors
 # src.core.grading FORMATTING_PROMPTS (+ aliases).
 format_supported() { case "$1" in math|math500|harp|gsm8k|gsm_plus|svamp) return 0 ;; *) return 1 ;; esac; }
 
 # Relabel the fitting pool with the LLM answer formatter. Runs between
-# collect and plan so every downstream chooser -- the outcome target, com --
+# collect and plan so the target and the direction
 # reads formatter-graded correctness. Resumable: rows already formatted cost
 # nothing, and an idempotent re-apply is a no-op.
 stage_format() {
@@ -747,10 +509,7 @@ stage_format() {
   case "$FIT_LABELS" in
     formatter)
       banner "format: LLM formatter relabels $TRAIN_DIR (fit labels = formatter verdicts)"
-      # FORCE=1 forwards --force: needed when the collection already carries
-      # a balanced* column from an earlier fit, since the apply guard
-      # otherwise refuses to change labels under a live draw. FORCE=1 also
-      # makes `balance` redraw afterwards, which is exactly the pairing.
+      # FORCE=1 forwards --force: re-run the formatter instead of resuming.
       run $PY -m src.core.grading --collection "$TRAIN_DIR" \
         --batch_size "$BATCH_SIZE" --dtype "$DTYPE" ${FORCE:+--force} ;;
     singlepass)
@@ -779,6 +538,16 @@ stage_scanrows() {
     echo "no $SCAN_DIR/ground_truth.csv -- collect the scan split first:" >&2
     echo "  SPLITS=$SCAN_SPLIT NUM_SAMPLES=$SCAN_ROWS ./run_compass.sh collect" >&2; return 1; }
   mkdir -p "$(dirname "$SCAN_ROWS_CSV")"
+  if [ -n "$POOL_MANIFEST" ] && [ -z "$SCAN_SPLIT" ]; then
+    $PY - "$POOL_MANIFEST" "$SCAN_ROWS_CSV" <<'PYEOF'
+import json, sys
+from src.core import io
+rows = json.load(open(sys.argv[1], encoding="utf-8"))["dev_rows"]
+io.write_csv(sys.argv[2], [{"subject": s, "idx": i} for s, i in rows], ["subject", "idx"])
+print(f"scan rows: {len(rows)} dev rows of {sys.argv[1]} -> {sys.argv[2]}")
+PYEOF
+    return 0
+  fi
   # Rows of the fitting pool are never scan rows: a no-op when the scan split
   # is disjoint from the pool (MATH calibration vs a train pool), the whole
   # point when the pool is a subset of the scan split (GSM8K calib vs train).
@@ -894,17 +663,12 @@ stage_automate_all() {
 # automate-all, but the chosen config is evaluated on TRANSFER_DATASET instead
 # of on this dataset's own test split.
 #
-# WHY IT EXISTS. `best` steers $TEST_DIR -- this dataset's `test`. That is the
-# right target only when `test` is disjoint from everything the selection was
-# fitted on. It is NOT when the eval set is a SUBSET of test: fitting on MATH
-# `calibration` and then reporting `best` on MATH `test` would report the
-# headline number on 5000 rows of which 500 are the intended eval set and 4500
-# are the fitting pool itself. This stage sends the same chosen config to
-# `transfer` instead, which collects an unsteered baseline on the transfer set,
-# PRINTS it, and steers only those rows.
+# `best` steers this dataset's own `test`, which is the right target only
+# when `test` is disjoint from everything the selection was fitted and
+# scanned on. On MATH the dev rows are MATH test rows, so the chosen config is
+# sent to `transfer` (MATH-500) instead.
 #
-#   TRANSFER_DATASET=math500 TRAIN_SPLIT=calibration SPLITS=calibration \
-#     ./run_compass.sh automate-transfer
+#   TRANSFER_DATASET=math500 ./run_compass.sh automate-transfer
 #
 # Unlike automate-all, this promotes ONE (band, alpha) rather than the winning
 # band's whole ladder: the transfer set is evaluated in full, so each extra
@@ -957,15 +721,16 @@ stage_elicit() {
   [ -n "${DRY_RUN:-}" ] || [ -f "$TARGET_NPZ" ] || {
     echo "no $TARGET_NPZ — run target first" >&2; return 1; }
   run mkdir -p "$ELICIT_DIR"
-  # com (mean(correct) - mean(incorrect) per head) is computed here, over
-  # every labelled row of the pool. Without a SCAN_SPLIT the scan rows are a
-  # hold-out of this very pool, so they are carved first and excluded from
-  # the fit; with one they live in another split and nothing is excluded.
+  # The direction (mean(correct) - mean(incorrect) per head) is computed
+  # here. With a pool manifest it is fitted on the manifest's rows; otherwise
+  # on every labelled row of the pool, minus the dev rows when those are a
+  # hold-out of the pool itself.
   local exclude=()
   if [ -z "$SCAN_SPLIT" ]; then
     stage_scanrows || return 1
     exclude=(--exclude_rows_file "$SCAN_ROWS_CSV")
   fi
+  [ -z "$POOL_MANIFEST" ] || exclude=(--fit_rows_file "$POOL_MANIFEST")
   run $PY -m src.steering.head_ranker \
     --exp1_train_collection "$TRAIN_DIR" --exp4_train_collection "$TRAIN_DIR" \
     "${exclude[@]}" \
@@ -989,16 +754,15 @@ sweep() {
   local band=$1 heads=$2 alphas=$3 rows_csv=$4 out=$5 mnt=$6 collection=$7 kind=${8:-eval}
   run mkdir -p "$out"
   banner "steer band $band  alpha={$alphas}  rows=${rows_csv:-full split} -> $out"
-  run $PY -m src.steering.steering_driver --mode sweep \
+  run $PY -m src.steering.steering_driver \
     --model_name "$MODEL_ID" --dtype "$DTYPE" \
     --exp1_train_collection "$TRAIN_DIR" --exp1_test_collection "$collection" \
     --probe_report "$ELICIT_DIR" --out_dir "$out" \
-    --heads $heads --heads_tag "$band" --K "$K" \
-    --alpha $alphas --direction com \
+    --heads $heads --heads_tag "$band" \
+    --alpha $alphas \
     ${rows_csv:+--row_ids_file "$rows_csv"} \
     --subset 0 --seed "$SEED" --batch_size "$BATCH_SIZE" \
-    --max_new_tokens "$mnt" --max_prompt_tokens "$MAX_PROMPT_TOKENS" \
-    --steer_steps all
+    --max_new_tokens "$mnt" --max_prompt_tokens "$MAX_PROMPT_TOKENS"
   # ONE grading instrument per purpose. steering_driver grades the steered rows
   # inline with the frozen single-pass grader. Whether a sweep is then
   # re-graded through the LLM formatter (and APPLIED: gen_*.jsonl `correct`
@@ -1018,7 +782,7 @@ sweep() {
     eval) [ "$EVAL_GRADING" = formatter ] && regrade=1 ;;
     *) echo "sweep: unknown kind '$kind' (scan | eval)" >&2; return 1 ;;
   esac
-  # Only THIS call's configs (2026-09-08). The grading CLI takes every
+  # Only THIS call's configs. The grading CLI takes every
   # gen_*.jsonl under --gen_dir by default, so a best/transfer re-run into a
   # directory already holding a ladder re-walked every rung: each a resumed
   # no-op (verdicts on disk) or a few newly-gradable rows, but a full report
@@ -1048,8 +812,7 @@ path, alpha, n_rows = sys.argv[1], float(sys.argv[2]), int(sys.argv[3])
 for row in csv.DictReader(open(path)):
     if row.get("random_heads") not in ("", "0", "False", None):
         continue
-    # a pre-2026-08-29 constant rung at this alpha is a different intervention
-    # (rows written before the column existed are constant): cosine only.
+    # cosine-schedule rows only
     if (row.get("schedule") or "constant") != "cosine":
         continue
     if int(float(row["n"])) != n_rows or abs(float(row["alpha"]) - alpha) > 1e-6:
@@ -1284,6 +1047,18 @@ stage_transfer() {
   echo "inspect with: python3 -m src.utils.diagnostics.check_collection $out"
 }
 
+# This fit's steering vectors (theta and sigma per head) as one file, and how
+# they compare with the released file for this model and dataset.
+stage_vectors() {
+  [ -n "${DRY_RUN:-}" ] || [ -f "$DIRECTIONS_NPZ" ] || {
+    echo "no $DIRECTIONS_NPZ — run ./run_compass.sh all first" >&2; return 1; }
+  run $PY -m src.steering.vectors export --collection "$TRAIN_DIR" \
+    --fit "$ELICIT_DIR" --out "$ELICIT_DIR/vectors.npz"
+  local released=vectors/$MODEL_TAG/$DATASET.npz
+  [ -f "$released" ] || { echo "(no released vectors at $released to compare with)"; return 0; }
+  run $PY -m src.steering.vectors compare "$ELICIT_DIR/vectors.npz" "$released"
+}
+
 stage_report() {
   run $PY -m src.steering.operating_point report \
     --scan_root "$SCAN_ROOT" --best_root "$BEST_ROOT" --heads_file "$HEADS_FILE" \
@@ -1298,10 +1073,6 @@ stage() {
     collect) collect_complete \
                && { echo "skip collect (every split fully on disk)"; return 0; }
              stage_collect "$@"; stamp collect ;;
-    balance|probes)
-             echo "the $name stage was removed on 2026-08-28: the per-head probe fit and its" >&2
-             echo "50/50 draw fed nothing downstream. com is computed inside elicit; the scan" >&2
-             echo "rows come from scanrows (SCAN_SPLIT, or a hold-out of the pool)." >&2; return 1 ;;
     scanrows) stage_scanrows ;;
              # No done_if gate on these two. Their skip check lives in the
              # python, keyed on the IDENTITY of the inputs (resume_stamp): the
@@ -1327,9 +1098,8 @@ stage() {
              # put the fitting pool's labels under the FIT_LABELS policy
              # (singlepass: revert any formatter relabel; formatter: apply)
     format)  stage_format "$@" ;;
-             # the vendor CoT prompt on the full test split: the reference
-             # ceiling every steering delta is read against (PROMPT_MODE=cot)
-    cot)     stage_cot "$@" ;;
+             # this fit's steering vectors as one file, compared with the released ones
+    vectors) stage_vectors ;;
     all)     stage collect; stage format; stage plan ;;
              # plan -> all scans sequentially -> report, and STOP. The
              # selection (heads.sh, plan.sh) and the dev-row scan are on disk;
@@ -1349,7 +1119,7 @@ stage() {
              # selection was fitted on (MATH calibration -> MATH-500)
     automate-transfer) stage_automate_transfer ;;
     *) echo "unknown stage: $name" >&2
-       echo "one of: smoke collect format scanrows target elicit plan scan report pick best transfer cot all automate-scan automate-all automate-transfer" >&2
+       echo "one of: smoke collect format scanrows target elicit plan scan report pick best transfer vectors all automate-scan automate-all automate-transfer" >&2
        exit 1 ;;
   esac
 }
@@ -1357,7 +1127,7 @@ stage() {
 STAGE=${1:-}
 [ -n "$STAGE" ] || {
   echo "usage: ./run_compass.sh <stage> [--nohup]" >&2
-  echo "  stage: smoke collect format scanrows plan scan report best transfer cot all" >&2
+  echo "  stage: smoke collect format scanrows plan scan report pick best transfer vectors all" >&2
   echo "         automate-scan automate-all automate-transfer" >&2
   echo "         (plan = target + elicit + the band/alpha grid; also: target elicit)" >&2
   exit 1; }

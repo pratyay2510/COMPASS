@@ -8,7 +8,7 @@
 # (Its location goes into data/paths.py as VENV_GEMMA4.)
 #
 # WHY IT EXISTS. Same reason requirements-qwen3.txt exists, one generation
-# later: transformers 4.57.6 (the RS-venv pin every qwen3 number was measured
+# later: transformers 4.57.6 (the pin every qwen3 number was measured
 # under) does not register the `gemma4_unified` architecture — loading
 # google/gemma-4-12B-it raises "does not recognize this architecture"; the
 # checkpoint was saved under transformers 5.10.0.dev0. Rather than upgrade the
@@ -28,9 +28,9 @@
 -r requirements-base.txt
 
 # ---- the transformers-5.x model stack --------------------------------------
-# The RS-venv pins (hub 0.36 / tokenizers 0.22) are IMPOSSIBLE here:
+# The qwen3 environment's pins (hub 0.36 / tokenizers 0.22) are impossible here:
 # transformers 5.16 requires huggingface-hub>=1.5,<2.0, so the whole stack
-# moves together. Versions below are what pip resolved on 2026-08-31.
+# moves together. Versions below are what pip resolved.
 transformers==5.16.1         # first family pin on the 5.x line; gemma4_unified
 tokenizers==0.23.1
 huggingface_hub==1.29.0

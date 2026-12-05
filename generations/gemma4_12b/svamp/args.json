@@ -1,0 +1,12 @@
+{
+  "model_name": "google/gemma-4-12B-it",
+  "dataset": "svamp",
+  "subject": "all",
+  "split": "test",
+  "prompt_mode": "standard",
+  "max_new_tokens": 512,
+  "max_prompt_tokens": 2048,
+  "dtype": "bf16",
+  "batch_size": 32,
+  "seed": 42
+}

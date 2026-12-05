@@ -1,0 +1,300 @@
+{"subject": "subtraction", "idx": 106, "formatted_text": "Answer: \\[ \\boxed{18} \\]"}
+{"subject": "addition", "idx": 239, "formatted_text": "Ed had 24 more marbles than Doug. Doug lost 27 marbles, so he had 24 - 27 = -3 marbles. Ed found 9 more marbles, so he had 24 + 9 = 33 marbles. The difference between Ed and Doug is 33 - (-3) = 36. Answer: \\[ \\boxed{36} \\]"}
+{"subject": "addition", "idx": 37, "formatted_text": "Answer: \\[ \\boxed{125} \\]"}
+{"subject": "subtraction", "idx": 89, "formatted_text": "Answer: \\[ \\boxed{90} \\]"}
+{"subject": "subtraction", "idx": 32, "formatted_text": "Answer: \\[ \\boxed{40} \\]"}
+{"subject": "subtraction", "idx": 250, "formatted_text": "Mary needs a total of 12 cups of flour. She has already added 11 cups. The amount of flour she needs to add is $12 - 11 = 1$.  \n\nAnswer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 192, "formatted_text": "Answer: \\[ \\boxed{337} \\]"}
+{"subject": "subtraction", "idx": 120, "formatted_text": "Bobby initially had 36 pieces of candy. He ate 17 pieces, then 15 more. The total number of pieces he ate is $17 + 15 = 32$. Subtracting this from the initial amount, $36 - 32 = 4$.  \n\nAnswer: \\[ \\boxed{4} \\]"}
+{"subject": "addition", "idx": 19, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "subtraction", "idx": 225, "formatted_text": "Answer: \\[ \\boxed{103} \\]"}
+{"subject": "multiplication", "idx": 24, "formatted_text": "To find the total number of eggs Rebecca has, we can multiply the number of groups by the number of eggs in each group. Since each group has 2 eggs and there are 11 groups, the total number of eggs is:\n\n$$\n11 \\times 2 = 22\n$$\n\nAnswer: \\[ \\boxed{22} \\]"}
+{"subject": "addition", "idx": 295, "formatted_text": "Answer: \\[ \\boxed{30} \\]"}
+{"subject": "addition", "idx": 103, "formatted_text": "Answer: \\[ \\boxed{1363293} \\]"}
+{"subject": "addition", "idx": 220, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "subtraction", "idx": 205, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 297, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "subtraction", "idx": 291, "formatted_text": "Answer: \\[ \\boxed{42} \\]"}
+{"subject": "subtraction", "idx": 38, "formatted_text": "Answer: \\[ \\boxed{39} \\]"}
+{"subject": "common_division", "idx": 158, "formatted_text": "Brenda's mother prepared 22 cookies and threw away 17, leaving 5 cookies. If each of them had the same number of cookies, then each of them had $ \\frac{5}{1} = 5 $ cookies.  \n\nAnswer: $ \\boxed{5} $"}
+{"subject": "subtraction", "idx": 173, "formatted_text": "To find out how many bottle caps Danny found at the park, we subtract the number of bottle caps he originally had from the total number of bottle caps he has now.\n\n$$\n53 - 21 = 32\n$$\n\nAnswer: \\[ \\boxed{32} \\]"}
+{"subject": "subtraction", "idx": 245, "formatted_text": "Answer: \\[ \\boxed{44} \\]"}
+{"subject": "subtraction", "idx": 1, "formatted_text": "Answer: \\[ \\boxed{14} \\]"}
+{"subject": "subtraction", "idx": 224, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 251, "formatted_text": "Jake has 8 fewer peaches and 10 more apples than Steven. Steven has 11 apples and 18 peaches. To find how many more peaches than apples Steven has, we subtract the number of apples from the number of peaches: $ 18 - 11 = 7 $.  \n\nAnswer: $ \\boxed{7} $"}
+{"subject": "subtraction", "idx": 144, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "subtraction", "idx": 133, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 246, "formatted_text": "To find how many more students suggested bacon than those that suggested tomatoes, we subtract the number of students who suggested tomatoes from the number of students who suggested bacon:\n\n$$\n337 - 23 = 314\n$$\n\nAnswer: \\[ \\boxed{314} \\]"}
+{"subject": "common_division", "idx": 206, "formatted_text": "To find out how many games Melissa played, we divide the total points she scored by the points she scored in each game. \n\nTotal points = 21  \nPoints per game = 7  \n\nNumber of games = Total points \u00f7 Points per game = 21 \u00f7 7 = 3  \n\nAnswer: \\[ \\boxed{3} \\]"}
+{"subject": "subtraction", "idx": 86, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "multiplication", "idx": 5, "formatted_text": "Answer: \\[ \\boxed{24} \\]"}
+{"subject": "subtraction", "idx": 283, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "subtraction", "idx": 123, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "multiplication", "idx": 190, "formatted_text": "Answer: \\[ \\boxed{8265} \\]"}
+{"subject": "addition", "idx": 34, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "subtraction", "idx": 231, "formatted_text": "Answer: \\[ \\boxed{29} \\]"}
+{"subject": "subtraction", "idx": 181, "formatted_text": "Answer: \\[ \\boxed{57} \\]"}
+{"subject": "subtraction", "idx": 252, "formatted_text": "Mary's recipe requires 3 cups of sugar and 10 cups of flour. She still needs 5 more cups of flour than sugar, so she needs $3 + 5 = 8$ cups of flour. Since the total required is 10 cups, she has already put in $10 - 8 = 2$ cups of flour. \n\nAnswer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 107, "formatted_text": "Answer: \\[ \\boxed{24} \\]"}
+{"subject": "subtraction", "idx": 115, "formatted_text": "Bobby started with 22 pieces of candy. After eating some and then 5 more, he had 8 pieces left. The total number of pieces he ate is $22 - 8 = 14$. Since he ate 5 more after the initial amount, the number of pieces he ate at the start is $14 - 5 = 9$. \n\nAnswer: \\[ \\boxed{9} \\]"}
+{"subject": "subtraction", "idx": 48, "formatted_text": "Answer: \\[ \\boxed{38608} \\]"}
+{"subject": "multiplication", "idx": 253, "formatted_text": "Answer: \\[ \\boxed{2673} \\]"}
+{"subject": "subtraction", "idx": 242, "formatted_text": "Answer: \\[ \\boxed{19} \\]"}
+{"subject": "subtraction", "idx": 276, "formatted_text": "To find out how many campers went rowing in the afternoon, we subtract the number of campers who went rowing in the morning from the total number of campers who went rowing that day. \n\nTotal campers = 32  \nCampers in the morning = 15  \n\nCampers in the afternoon = Total campers - Campers in the morning  \nCampers in the afternoon = 32 - 15  \nCampers in the afternoon = 17  \n\nAnswer: \\[ \\boxed{17} \\]"}
+{"subject": "subtraction", "idx": 73, "formatted_text": "Answer: \\[ \\boxed{117} \\]"}
+{"subject": "common_division", "idx": 268, "formatted_text": "Brenda's mother made 18 cookies for 10 guests, but only 9 guests came. Each guest had the same number of cookies. To find out how many cookies each guest had, we divide the total number of cookies by the number of guests who came:\n\n$$\n\\frac{18}{9} = 2\n$$\n\nAnswer: \\[ \\boxed{2} \\]"}
+{"subject": "common_division", "idx": 100, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "common_division", "idx": 261, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "multiplication", "idx": 159, "formatted_text": "To find the total number of white t-shirts, multiply the number of packages by the number of t-shirts per package:\n\n$$\n57 \\text{ packages} \\times 53 \\text{ t-shirts per package} = 2813 \\text{ t-shirts}\n$$\n\nAnswer: \\[ \\boxed{2813} \\]"}
+{"subject": "addition", "idx": 208, "formatted_text": "Jake has 11 fewer peaches than Steven, and Jake has 17 peaches. To find how many peaches Steven has, we add 11 to the number of peaches Jake has:\n\n$$\n17 + 11 = 28\n$$\n\nAnswer: $\\boxed{28}$"}
+{"subject": "addition", "idx": 55, "formatted_text": "Answer: \\[ \\boxed{22} \\]"}
+{"subject": "addition", "idx": 6, "formatted_text": "Ed had 45 marbles. Doug lost 11 marbles, so Doug now has 11 fewer marbles than he originally had. Since Ed had 10 more marbles than Doug originally had, the difference remains the same after Doug loses marbles. Therefore, Ed still has 10 more marbles than Doug.  \n\nAnswer: \\[ \\boxed{10} \\]"}
+{"subject": "common_division", "idx": 269, "formatted_text": "To determine how many groups of 3 eggs Rebecca can create, we look at the number of eggs she has. Rebecca has 9 eggs. \n\nTo find the number of groups of 3 eggs, we divide the total number of eggs by 3:\n\n$$\n\\frac{9}{3} = 3\n$$\n\nFinal answer: $\\boxed{3}$"}
+{"subject": "subtraction", "idx": 26, "formatted_text": "Answer: \\[ \\boxed{68} \\]"}
+{"subject": "addition", "idx": 233, "formatted_text": "Answer: \\[ \\boxed{192} \\]"}
+{"subject": "subtraction", "idx": 113, "formatted_text": "The farmer initially has 175 tomatoes and 77 potatoes. He picks 172 potatoes, so the number of potatoes left is $77 - 172 = -95$, which is not possible, so we assume he picks all 77 potatoes. Thus, the number of potatoes left is 0. The number of tomatoes remains 175. Therefore, the total number of tomatoes and potatoes left is $175 + 0 = 175$.  \n\nAnswer: \\[ \\boxed{175} \\]"}
+{"subject": "multiplication", "idx": 139, "formatted_text": "Answer: \\[ \\boxed{308} \\]"}
+{"subject": "subtraction", "idx": 153, "formatted_text": "To find the initial number of action figures Jerry had on the shelf, we subtract the number of action figures he added later from the total number of action figures on the shelf now. \n\nTotal action figures now = 10  \nAction figures added later = 7  \n\nInitial action figures = Total action figures now - Action figures added later  \nInitial action figures = 10 - 7  \nInitial action figures = 3  \n\nAnswer: \\[ \\boxed{3} \\]"}
+{"subject": "subtraction", "idx": 105, "formatted_text": "Answer: \\[ \\boxed{34} \\]"}
+{"subject": "addition", "idx": 284, "formatted_text": "Answer: \\[ \\boxed{1145} \\]"}
+{"subject": "subtraction", "idx": 189, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 232, "formatted_text": "Answer: \\[ \\boxed{-293} \\]"}
+{"subject": "common_division", "idx": 243, "formatted_text": "Answer: \\[ \\boxed{57} \\]"}
+{"subject": "common_division", "idx": 46, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "common_division", "idx": 256, "formatted_text": "Answer: \\[ \\boxed{7} \\]"}
+{"subject": "multiplication", "idx": 228, "formatted_text": "Answer: \\[ \\boxed{22314111} \\]"}
+{"subject": "subtraction", "idx": 217, "formatted_text": "Answer: \\[ \\boxed{74} \\]"}
+{"subject": "subtraction", "idx": 236, "formatted_text": "Answer: \\[ \\boxed{140} \\]"}
+{"subject": "common_division", "idx": 132, "formatted_text": "To find out how many minutes the machine was working, we divide the total number of shirts made by the number of shirts the machine can make per minute:\n\n$$\n\\text{Time} = \\frac{\\text{Total shirts}}{\\text{Shirts per minute}} = \\frac{6}{3} = 2\n$$\n\nAnswer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 65, "formatted_text": "Answer: \\[ \\boxed{769} \\]"}
+{"subject": "common_division", "idx": 207, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "common_division", "idx": 42, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 131, "formatted_text": "Adam has 3 more apples than Jackie, and Adam has 9 apples. To find out how many apples Jackie has, subtract 3 from Adam's total:\n\n$$\n9 - 3 = 6\n$$\n\nAnswer: \\[ \\boxed{6} \\]"}
+{"subject": "subtraction", "idx": 270, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "common_division", "idx": 271, "formatted_text": "To find out how many pieces of junk mail the mailman should give to each house, we divide the total number of pieces of junk mail by the number of houses on the block.\n\nTotal pieces of junk mail = 24  \nNumber of houses = 6  \n\nPieces of junk mail per house = 24 \u00f7 6 = 4  \n\nAnswer: \\[ \\boxed{4} \\]"}
+{"subject": "subtraction", "idx": 227, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "multiplication", "idx": 9, "formatted_text": "Answer: \\[ \\boxed{140250} \\]"}
+{"subject": "multiplication", "idx": 134, "formatted_text": "Answer: \\[ \\boxed{81} \\]"}
+{"subject": "multiplication", "idx": 99, "formatted_text": "Answer: \\[ \\boxed{77} \\]"}
+{"subject": "subtraction", "idx": 275, "formatted_text": "To find out how many more grams of wax he needs, subtract the amount of wax he currently has from the total amount required:\n\n$$\n166 - 20 = 146\n$$\n\nAnswer: \\[ \\boxed{146} \\]"}
+{"subject": "multiplication", "idx": 156, "formatted_text": "Answer: \\[ \\boxed{44} \\]"}
+{"subject": "common_division", "idx": 266, "formatted_text": "Answer: \\[ \\boxed{83} \\]"}
+{"subject": "subtraction", "idx": 151, "formatted_text": "Answer: \\[ \\boxed{150780} \\]"}
+{"subject": "multiplication", "idx": 157, "formatted_text": "Answer: \\[ \\boxed{3168} \\]"}
+{"subject": "subtraction", "idx": 222, "formatted_text": "Answer: \\[ \\boxed{123} \\]"}
+{"subject": "addition", "idx": 148, "formatted_text": "To find the total number of old games, we add the number of old games Katie has to the number of old games her friends have:\n\nKatie's old games: 80  \nFriends' old games: 41  \n\nTotal old games = 80 + 41 = 121  \n\nAnswer: \\[ \\boxed{121} \\]"}
+{"subject": "subtraction", "idx": 210, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "multiplication", "idx": 31, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "subtraction", "idx": 288, "formatted_text": "Answer: \\[ \\boxed{15} \\]"}
+{"subject": "addition", "idx": 299, "formatted_text": "Steven has 8 apples. Jake has 3 more apples than Steven. Therefore, Jake has $8 + 3 = 11$ apples.  \nAnswer: \\[ \\boxed{11} \\]"}
+{"subject": "subtraction", "idx": 66, "formatted_text": "Answer: \\[ \\boxed{23} \\]"}
+{"subject": "subtraction", "idx": 177, "formatted_text": "To find how many more students suggested mashed potatoes than those that suggested bacon, we subtract the number of students who suggested bacon from the number of students who suggested mashed potatoes:\n\n$$\n330 - 269 = 61\n$$\n\nAnswer: \\[ \\boxed{61} \\]"}
+{"subject": "multiplication", "idx": 267, "formatted_text": "Answer: \\[ \\boxed{143} \\]"}
+{"subject": "common_division", "idx": 209, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{44}} \\]"}
+{"subject": "subtraction", "idx": 85, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "multiplication", "idx": 51, "formatted_text": "Answer: \\[ \\boxed{72} \\]"}
+{"subject": "subtraction", "idx": 138, "formatted_text": "Answer: \\[ \\boxed{41} \\]"}
+{"subject": "subtraction", "idx": 91, "formatted_text": "Paul started with 21 books. After selling some, he bought 42 new ones and now has 15 books. Let's calculate how many books he sold:\n\nLet $ x $ be the number of books he sold. After selling $ x $ books, he had $ 21 - x $ books left. Then he bought 42 new ones, so the total number of books he has now is $ (21 - x) + 42 = 63 - x $. We know this equals 15:\n\n$$\n63 - x = 15\n$$\n\nSolving for $ x $:\n\n$$\nx = 63 - 15 = 48\n$$\n\nSo, Paul sold 48 books. He bought 42 books. The difference is:\n\n$$\n48 - 42 = 6\n$$\n\nAnswer: $ \\boxed{6} $"}
+{"subject": "addition", "idx": 241, "formatted_text": "Answer: \\[ \\boxed{30} \\]"}
+{"subject": "multiplication", "idx": 88, "formatted_text": "Answer: \\[ \\boxed{153} \\]"}
+{"subject": "subtraction", "idx": 161, "formatted_text": "To find how many more kids Julia played with on Monday than on Wednesday, we subtract the number of kids she played with on Wednesday from the number of kids she played with on Monday.\n\nNumber of kids on Monday: 14  \nNumber of kids on Wednesday: 8  \n\nDifference: $ 14 - 8 = 6 $\n\nAnswer: \\[ \\boxed{6} \\]"}
+{"subject": "subtraction", "idx": 96, "formatted_text": "Answer: \\[ \\boxed{15} \\]"}
+{"subject": "subtraction", "idx": 215, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 212, "formatted_text": "Jerry initially had 8 action figures. He added 4 more, making it 8 + 4 = 12. Then he removed 5 old ones, leaving 12 - 5 = 7.  \nAnswer: \\[ \\boxed{7} \\]"}
+{"subject": "subtraction", "idx": 195, "formatted_text": "We are given that Ed had 30 more marbles than Doug. After losing 21 marbles, Ed had 91 marbles left. \n\nTo find out how many marbles Ed originally had, we add the 21 marbles he lost to the 91 marbles he had left:\n$$\n91 + 21 = 112\n$$\n\nSince Ed had 30 more marbles than Doug, Doug had:\n$$\n112 - 30 = 82\n$$\n\nTherefore, the number of marbles Ed had more than Doug is:\n$$\n112 - 82 = 30\n$$\n\nAnswer: \\[ \\boxed{30} \\]"}
+{"subject": "addition", "idx": 77, "formatted_text": "Answer: \\[ \\boxed{728} \\]"}
+{"subject": "subtraction", "idx": 146, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "addition", "idx": 33, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "common_division", "idx": 21, "formatted_text": "Answer: \\[ \\boxed{33} \\]"}
+{"subject": "subtraction", "idx": 70, "formatted_text": "To find how many more green peaches than red peaches are in the basket, subtract the number of red peaches from the number of green peaches:\n\n$$\n11 - 5 = 6\n$$\n\nAnswer: \\[ \\boxed{6} \\]"}
+{"subject": "addition", "idx": 60, "formatted_text": "Answer: \\[ \\boxed{128} \\]"}
+{"subject": "subtraction", "idx": 84, "formatted_text": "Answer: \\[ \\boxed{30057} \\]"}
+{"subject": "subtraction", "idx": 124, "formatted_text": "Jake has 7 fewer peaches than Steven, who has 16 peaches. Therefore, Jake has $16 - 7 = 9$ peaches.  \n\nAnswer: \\[ \\boxed{9} \\]"}
+{"subject": "multiplication", "idx": 226, "formatted_text": "Answer: \\[ \\boxed{154} \\]"}
+{"subject": "subtraction", "idx": 191, "formatted_text": "To find how many more cookies Paco ate than those he gave to his friend, we subtract the number of cookies he gave to his friend from the number of cookies he ate:\n\n$$\n18 - 9 = 9\n$$\n\nAnswer: \\[ \\boxed{9} \\]"}
+{"subject": "subtraction", "idx": 154, "formatted_text": "Answer: \\[ \\boxed{45} \\]"}
+{"subject": "subtraction", "idx": 280, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "subtraction", "idx": 204, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "subtraction", "idx": 104, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "common_division", "idx": 219, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 260, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "addition", "idx": 122, "formatted_text": "Answer: \\[ \\boxed{186} \\]"}
+{"subject": "common_division", "idx": 10, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "common_division", "idx": 121, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 72, "formatted_text": "Answer: \\[ \\boxed{51} \\]"}
+{"subject": "subtraction", "idx": 281, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "common_division", "idx": 30, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "addition", "idx": 7, "formatted_text": "Answer: \\[ \\boxed{64} \\]"}
+{"subject": "subtraction", "idx": 61, "formatted_text": "Answer: \\[ \\boxed{53} \\]"}
+{"subject": "addition", "idx": 78, "formatted_text": "To find the total number of students who participated in the suggestion of new food items, we add the number of students who suggested each food item:\n\n$$\n324 + 374 + 128 = 826\n$$\n\nAnswer: \\[ \\boxed{826} \\]"}
+{"subject": "subtraction", "idx": 178, "formatted_text": "Answer: \\[ \\boxed{125} \\]"}
+{"subject": "subtraction", "idx": 223, "formatted_text": "Answer: \\[ \\boxed{18} \\]"}
+{"subject": "subtraction", "idx": 4, "formatted_text": "Answer: \\[ \\boxed{31} \\]"}
+{"subject": "addition", "idx": 296, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "subtraction", "idx": 82, "formatted_text": "Paco started with 36 cookies. He gave 14 cookies to his friend and ate 10 cookies, so he gave away a total of $14 + 10 = 24$ cookies. Subtracting this from the original number of cookies, $36 - 24 = 12$.  \n\nAnswer: \\[ \\boxed{12} \\]"}
+{"subject": "multiplication", "idx": 254, "formatted_text": "Answer: \\[ \\boxed{1088} \\]"}
+{"subject": "subtraction", "idx": 249, "formatted_text": "Let's break down the problem step by step:\n\n1. Let the initial number of action figures on the shelf be $ x $.\n2. Jerry added 2 more action figures, so the total becomes $ x + 2 $.\n3. He then removed 7 of the old ones, so the total becomes $ x + 2 - 7 = x - 5 $.\n4. We are told that there are 10 action figures on the shelf now, so $ x - 5 = 10 $.\n5. Solving for $ x $, we get $ x = 15 $.\n\nHowever, this contradicts the given final count of 10. Let's re-evaluate:\n\nIf there are 10 action figures now, and Jerry added 2 and removed 7, the net change is $ 2 - 7 = -5 $. Therefore, the initial number of action figures must have been $ 10 + 5 = 15 $.\n\nBut this still contradicts the given final count. Let's try again:\n\nIf there are 10 action figures now, and Jerry added 2 and removed 7, the net change is $ 2 - 7 = -5 $. Therefore"}
+{"subject": "subtraction", "idx": 244, "formatted_text": "Jake has 6 fewer peaches than Steven. Steven has 18 more peaches than Jill. If Jill has 5 peaches, then Steven has $5 + 18 = 23$ peaches. Jake has $23 - 6 = 17$ peaches.  \n\nAnswer: \\[ \\boxed{17} \\]"}
+{"subject": "addition", "idx": 95, "formatted_text": "Answer: \\[ \\boxed{95} \\]"}
+{"subject": "multiplication", "idx": 170, "formatted_text": "Answer: \\[ \\boxed{17017} \\]"}
+{"subject": "addition", "idx": 50, "formatted_text": "Answer: \\[ \\boxed{27} \\]"}
+{"subject": "subtraction", "idx": 255, "formatted_text": "David did 38 push-ups. Since David did 56 more push-ups than Zachary, Zachary did $ 38 - 56 = -18 $ push-ups. This is not possible, so there must be an error in the problem statement. However, if we assume the problem is correct and proceed, the total number of push-ups done by Zachary and David would be $ 38 + (-18) = 20 $. \n\nAnswer: \\[ \\boxed{20} \\]"}
+{"subject": "subtraction", "idx": 76, "formatted_text": "Jerry initially had 5 action figures and 2 books. Later, he added 9 more books, so the total number of books is $2 + 9 = 11$. The number of action figures remains 5. The difference between the number of books and action figures is $11 - 5 = 6$.  \n\nAnswer: \\[ \\boxed{6} \\]"}
+{"subject": "subtraction", "idx": 27, "formatted_text": "Answer: \\[ \\boxed{574664} \\]"}
+{"subject": "addition", "idx": 129, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "subtraction", "idx": 45, "formatted_text": "Answer: \\[ \\boxed{22} \\]"}
+{"subject": "subtraction", "idx": 128, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "common_division", "idx": 247, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "subtraction", "idx": 0, "formatted_text": "Answer: \\[ \\boxed{27} \\]"}
+{"subject": "addition", "idx": 238, "formatted_text": "Josh started with 19 marbles. He lost 11 marbles, so he had $ 19 - 11 = 8 $ marbles left. Then he found 5 new marbles, so he now has $ 8 + 5 = 13 $ marbles.  \nAnswer: \\[ \\boxed{13} \\]"}
+{"subject": "addition", "idx": 168, "formatted_text": "Answer: \\[ \\boxed{26} \\]"}
+{"subject": "subtraction", "idx": 286, "formatted_text": "To find how many more pupils were present compared to parents, subtract the number of parents from the number of pupils:\n\n$$\n521 - 174 = 347\n$$\n\nAnswer: \\[ \\boxed{347} \\]"}
+{"subject": "common_division", "idx": 75, "formatted_text": "To find out how many chapters Frank read per day, we start by calculating the total number of chapters in the book. The book has 2 chapters. \n\nNext, we divide the total number of chapters by the number of days it took Frank to finish the book. This gives us:\n\n$$\n\\frac{2}{664} = 0.003011...\n$$\n\nRounding to three decimal places, the result is approximately 0.003. However, the final answer provided in the reasoning process is 0.006, which suggests that the calculation might have been based on a different interpretation or rounding method. \n\nAnswer: \\[ \\boxed{0.006} \\]"}
+{"subject": "subtraction", "idx": 230, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 87, "formatted_text": "Answer: \\[ \\boxed{56} \\]"}
+{"subject": "subtraction", "idx": 201, "formatted_text": "Answer: \\[ \\boxed{58} \\]"}
+{"subject": "common_division", "idx": 184, "formatted_text": "To determine how many crackers and cakes each person ate, we start by noting that Matthew gave equal numbers of crackers and cakes to his 28 friends. He initially had 13 crackers and 15 cakes.\n\nSince he gave equal numbers of crackers and cakes to each friend, the number of crackers and cakes each person received must be the same. However, since he only had 13 crackers and 15 cakes, the number of crackers each person received is limited by the total number of crackers, which is 13. Therefore, each person received 13 crackers divided by 28 friends, which is $ \\frac{13}{28} $.\n\nSimilarly, each person received 15 cakes divided by 28 friends, which is $ \\frac{15}{28} $.\n\nThus, the number of crackers and cakes each person ate is $ \\frac{13}{28} $ and $ \\frac{15}{28} $, respectively.\n\nFinal answer: $ \\boxed{\\frac{13}{28}} $"}
+{"subject": "addition", "idx": 29, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "addition", "idx": 2, "formatted_text": "Answer: \\[ \\boxed{30} \\]"}
+{"subject": "common_division", "idx": 141, "formatted_text": "Answer: \\[ \\boxed{37} \\]"}
+{"subject": "subtraction", "idx": 64, "formatted_text": "Answer: \\[ \\boxed{61} \\]"}
+{"subject": "addition", "idx": 262, "formatted_text": "Answer: \\[ \\boxed{65} \\]"}
+{"subject": "subtraction", "idx": 285, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "subtraction", "idx": 166, "formatted_text": "Answer: \\[ \\boxed{158} \\]"}
+{"subject": "multiplication", "idx": 274, "formatted_text": "Answer: \\[ \\boxed{6840} \\]"}
+{"subject": "subtraction", "idx": 98, "formatted_text": "Answer: \\[ \\boxed{98} \\]"}
+{"subject": "multiplication", "idx": 200, "formatted_text": "To find the total number of shirts the machine made, we calculate the number of shirts made each day and then add them together.\n\n- Yesterday, the machine worked for 12 minutes and made 6 shirts per minute:  \n  $ 12 \\times 6 = 72 $ shirts.\n\n- Today, the machine made 14 shirts.\n\nAdding these together:  \n$ 72 + 14 = 86 $.\n\nAnswer: \\[ \\boxed{86} \\]"}
+{"subject": "subtraction", "idx": 152, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "multiplication", "idx": 108, "formatted_text": "Answer: \\[ \\boxed{526242} \\]"}
+{"subject": "subtraction", "idx": 257, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 160, "formatted_text": "Answer: \\[ \\boxed{69} \\]"}
+{"subject": "common_division", "idx": 39, "formatted_text": "Rebecca has 15 eggs and wants to split them into 3 groups. To find out how many eggs each group will have, divide the total number of eggs by the number of groups:\n\n$$\n\\frac{15}{3} = 5\n$$\n\nAnswer: $\\boxed{5}$"}
+{"subject": "subtraction", "idx": 28, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "addition", "idx": 298, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "subtraction", "idx": 23, "formatted_text": "Answer: \\[ \\boxed{333} \\]"}
+{"subject": "subtraction", "idx": 126, "formatted_text": "Answer: \\[ \\boxed{14} \\]"}
+{"subject": "common_division", "idx": 130, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "common_division", "idx": 187, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "common_division", "idx": 211, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "subtraction", "idx": 92, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 202, "formatted_text": "Answer: \\[ \\boxed{3834} \\]"}
+{"subject": "subtraction", "idx": 182, "formatted_text": "Answer: \\[ \\boxed{14} \\]"}
+{"subject": "addition", "idx": 109, "formatted_text": "Answer: \\[ \\boxed{118} \\]"}
+{"subject": "multiplication", "idx": 149, "formatted_text": "We ordered 9 pizzas, and each pizza has 10 slices, so the total number of slices is $9 \\times 10 = 90$ slices. If there are 2 of us and the slices are distributed equally, each person gets $90 \\div 2 = 45$ slices.  \n\nAnswer: \\[ \\boxed{45} \\]"}
+{"subject": "addition", "idx": 188, "formatted_text": "Answer: \\[ \\boxed{522} \\]"}
+{"subject": "subtraction", "idx": 137, "formatted_text": "Jerry initially had 2 action figures and 10 books. Later, he added 4 more action figures, making the total number of action figures 2 + 4 = 6. The number of books remains 10. The difference between the number of books and action figures is 10 - 6 = 4.  \nAnswer: \\[ \\boxed{4} \\]"}
+{"subject": "addition", "idx": 143, "formatted_text": "Answer: \\[ \\boxed{75} \\]"}
+{"subject": "addition", "idx": 259, "formatted_text": "Answer: \\[ \\boxed{26} \\]"}
+{"subject": "multiplication", "idx": 35, "formatted_text": "Answer: \\[ \\boxed{20} \\]"}
+{"subject": "addition", "idx": 67, "formatted_text": "Answer: \\[ \\boxed{19} \\]"}
+{"subject": "subtraction", "idx": 36, "formatted_text": "Paco initially had 6 salty cookies. He ate 3 salty cookies. Therefore, the number of salty cookies he has left is $6 - 3 = 3$.  \n\nAnswer: \\[ \\boxed{3} \\]"}
+{"subject": "addition", "idx": 117, "formatted_text": "To find the total number of cakes the baker made, we add the number of cakes he sold to the number of cakes he still has:\n\n$$\n145 + 72 = 217\n$$\n\nAnswer: \\[ \\boxed{217} \\]"}
+{"subject": "multiplication", "idx": 164, "formatted_text": "Answer: \\[ \\boxed{22800} \\]"}
+{"subject": "subtraction", "idx": 282, "formatted_text": "Answer: \\[ \\boxed{268627} \\]"}
+{"subject": "common_division", "idx": 127, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "subtraction", "idx": 167, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "subtraction", "idx": 199, "formatted_text": "Answer: \\[ \\boxed{14} \\]"}
+{"subject": "subtraction", "idx": 203, "formatted_text": "Answer: \\[ \\boxed{36} \\]"}
+{"subject": "subtraction", "idx": 264, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 145, "formatted_text": "Answer: \\[ \\boxed{66} \\]"}
+{"subject": "subtraction", "idx": 54, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "subtraction", "idx": 289, "formatted_text": "Answer: \\[ \\boxed{28} \\]"}
+{"subject": "subtraction", "idx": 278, "formatted_text": "Paul started with 521 crayons. At the end of the school year, he had 154 crayons left. The number of crayons that were lost or given away is the difference between the initial number of crayons and the remaining number of crayons:\n\n$$\n521 - 154 = 367\n$$\n\nAnswer: \\[ \\boxed{367} \\]"}
+{"subject": "common_division", "idx": 102, "formatted_text": "To determine how many packages of 3 white t-shirts Mom will have, divide the total number of t-shirts by the number per package:\n\n$$\n\\frac{51}{3} = 17\n$$\n\nAnswer: \\[ \\boxed{17} \\]"}
+{"subject": "multiplication", "idx": 80, "formatted_text": "Answer: \\[ \\boxed{737} \\]"}
+{"subject": "addition", "idx": 8, "formatted_text": "To find the total number of cookies Helen baked, we add the number of cookies baked on each day:\n\n- Yesterday: 31 cookies\n- This morning: 270 cookies\n- The day before yesterday: 419 cookies\n\nTotal cookies baked = 31 + 270 + 419 = 720\n\nAnswer: \\[ \\boxed{720} \\]"}
+{"subject": "common_division", "idx": 248, "formatted_text": "Answer: \\[ \\boxed{22} \\]"}
+{"subject": "common_division", "idx": 14, "formatted_text": "To find the size of each group, we divide the total number of bananas by the number of groups. \n\n$$\n\\text{Size of each group} = \\frac{\\text{Total number of bananas}}{\\text{Number of groups}} = \\frac{392}{196} = 2\n$$\n\nAnswer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 198, "formatted_text": "Answer: \\[ \\boxed{183} \\]"}
+{"subject": "subtraction", "idx": 196, "formatted_text": "Answer: \\[ \\boxed{33} \\]"}
+{"subject": "subtraction", "idx": 83, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "subtraction", "idx": 175, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "subtraction", "idx": 56, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "addition", "idx": 272, "formatted_text": "Answer: \\[ \\boxed{78} \\]"}
+{"subject": "subtraction", "idx": 263, "formatted_text": "To find out how many books Paul sold, we subtract the number of books he had left from the initial number of books he had:\n\n$$\n136 - 27 = 109\n$$\n\nAnswer: \\[ \\boxed{109} \\]"}
+{"subject": "common_division", "idx": 163, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 69, "formatted_text": "Answer: \\[ \\boxed{22} \\]"}
+{"subject": "addition", "idx": 240, "formatted_text": "Answer: \\[ \\boxed{488} \\]"}
+{"subject": "subtraction", "idx": 118, "formatted_text": "David did 17 less crunches than Zachary. Zachary did 62 crunches, so David did $62 - 17 = 45$ crunches.  \nAnswer: \\[ \\boxed{45} \\]"}
+{"subject": "addition", "idx": 234, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "subtraction", "idx": 62, "formatted_text": "To find how many more girls than boys the school has, we first calculate the total number of girls after the new students joined. \n\nInitial number of girls = 257  \nNumber of new girls = 403  \nTotal number of girls = 257 + 403 = 660  \n\nNumber of boys = 362  \n\nDifference between the number of girls and boys = 660 - 362 = 148  \n\nAnswer: \\[ \\boxed{148} \\]"}
+{"subject": "subtraction", "idx": 186, "formatted_text": "Answer: \\[ \\boxed{7} \\]"}
+{"subject": "addition", "idx": 136, "formatted_text": "Tiffany started with 3 bags of cans on Monday. The next day, she found 7 more bags of cans. To find the total number of bags of cans, we add these two amounts: 3 + 7 = 10. \n\nAnswer: \\[ \\boxed{10} \\]"}
+{"subject": "subtraction", "idx": 43, "formatted_text": "Answer: \\[ \\boxed{90} \\]"}
+{"subject": "subtraction", "idx": 237, "formatted_text": "Answer: \\[ \\boxed{41} \\]"}
+{"subject": "addition", "idx": 155, "formatted_text": "To find the total number of crayons that were lost or given away, we need to add the number of crayons given to friends and the number of crayons lost. \n\nPaul started with a box of crayons, gave away 52 crayons, and lost 535 crayons. He had 492 crayons left. \n\nThe total number of crayons that were lost or given away is the sum of the crayons given away and the crayons lost:\n\n$$\n52 + 535 = 587\n$$\n\nAnswer: \\[ \\boxed{587} \\]"}
+{"subject": "addition", "idx": 18, "formatted_text": "Answer: \\[ \\boxed{91} \\]"}
+{"subject": "multiplication", "idx": 165, "formatted_text": "Answer: \\[ \\boxed{365} \\]"}
+{"subject": "common_division", "idx": 273, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "multiplication", "idx": 179, "formatted_text": "Answer: \\[ \\boxed{93899} \\]"}
+{"subject": "addition", "idx": 68, "formatted_text": "Rachel has 3 apple trees. She picked 8 apples from each tree, so she picked $3 \\times 8 = 24$ apples in total. The trees now have a total of 9 apples still on them. Therefore, the initial number of apples on all trees was $24 + 9 = 33$. \n\nAnswer: \\[ \\boxed{33} \\]"}
+{"subject": "subtraction", "idx": 171, "formatted_text": "Ed had 22 marbles. Since Ed had 6 more marbles than Doug, Doug originally had $ 22 - 6 = 16 $ marbles. Doug lost 7 marbles, so he now has $ 16 - 7 = 9 $ marbles.  \n\nAnswer: $ \\boxed{9} $"}
+{"subject": "subtraction", "idx": 53, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "subtraction", "idx": 90, "formatted_text": "Answer: \\[ \\boxed{260} \\]"}
+{"subject": "common_division", "idx": 94, "formatted_text": "To determine how many bags of cookies you have, we start by noting that you have 14 bags with an equal number of cookies. You also have a total of 28 cookies and 86 candies. However, the question specifically asks for the number of bags of cookies, which is already given as 14. \n\nFinal answer: \\[ \\boxed{14} \\]"}
+{"subject": "addition", "idx": 41, "formatted_text": "To find the total number of kids Julia played with on Monday and Tuesday, we add the number of kids from each day:\n\n$$\n15 \\text{ (Monday)} + 18 \\text{ (Tuesday)} = 33\n$$\n\nAnswer: \\[ \\boxed{33} \\]"}
+{"subject": "addition", "idx": 93, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "addition", "idx": 213, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "subtraction", "idx": 162, "formatted_text": "Answer: \\[ \\boxed{34} \\]"}
+{"subject": "subtraction", "idx": 116, "formatted_text": "Each basket has 4 red peaches, so two baskets have $4 \\times 2 = 8$ red peaches. The total number of peaches is 12, so the number of green peaches is $12 - 8 = 4$. Since the green peaches are split equally between the two baskets, there are $4 \\div 2 = 2$ green peaches in each basket.  \n\nAnswer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 294, "formatted_text": "Mary needs a total of 13 cups of flour. She still needs 12 more cups of flour, so she has already put in $13 - 12 = 1$ cup of flour.  \n\nAnswer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 97, "formatted_text": "Answer: \\[ \\boxed{39} \\]"}
+{"subject": "subtraction", "idx": 25, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "common_division", "idx": 221, "formatted_text": "Answer: \\[ \\boxed{30} \\]"}
+{"subject": "common_division", "idx": 59, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 218, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "subtraction", "idx": 20, "formatted_text": "Paco initially had 22 sweet cookies. He ate 15 sweet cookies. To find out how many sweet cookies he has left, we subtract the number of sweet cookies he ate from the total number of sweet cookies he had:\n\n$$\n22 - 15 = 7\n$$\n\nAnswer: $\\boxed{7}$"}
+{"subject": "subtraction", "idx": 74, "formatted_text": "Answer: \\[ \\boxed{318} \\]"}
+{"subject": "common_division", "idx": 197, "formatted_text": "Answer: \\[ \\boxed{24} \\]"}
+{"subject": "addition", "idx": 58, "formatted_text": "Answer: \\[ \\boxed{1396} \\]"}
+{"subject": "subtraction", "idx": 169, "formatted_text": "Allan initially had 2 balloons and then bought 3 more, so he had $2 + 3 = 5$ balloons. Jake had 4 balloons. The difference between the number of balloons Allan and Jake had is $5 - 4 = 1$.  \n\nAnswer: \\[ \\boxed{1} \\]"}
+{"subject": "multiplication", "idx": 11, "formatted_text": "Bryan has 46 magazines on each of his 10 bookshelves. To find the total number of magazines, we multiply the number of magazines per shelf by the number of shelves:\n\n$$\n46 \\times 10 = 460\n$$\n\nAnswer: \\[ \\boxed{460} \\]"}
+{"subject": "subtraction", "idx": 17, "formatted_text": "Answer: \\[ \\boxed{124} \\]"}
+{"subject": "common_division", "idx": 180, "formatted_text": "To find the number of sets of tables, we divide the total number of chairs by the number of chairs per set. \n\nTotal chairs = 9  \nChairs per set = 3  \n\nNumber of sets = 9 \u00f7 3 = 3  \n\nAnswer: \\[ \\boxed{3} \\]"}
+{"subject": "common_division", "idx": 265, "formatted_text": "Answer: \\[ \\boxed{76} \\]"}
+{"subject": "multiplication", "idx": 147, "formatted_text": "Answer: \\[ \\boxed{8086} \\]"}
+{"subject": "subtraction", "idx": 185, "formatted_text": "Answer: \\[ \\boxed{14} \\]"}
+{"subject": "subtraction", "idx": 150, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "subtraction", "idx": 40, "formatted_text": "Answer: \\[ \\boxed{7} \\]"}
+{"subject": "addition", "idx": 193, "formatted_text": "Answer: \\[ \\boxed{174} \\]"}
+{"subject": "addition", "idx": 63, "formatted_text": "Josh initially had 22 marbles. He found 13 more marbles, so he had $22 + 13 = 35$ marbles. Then he lost 5 marbles, so he had $35 - 5 = 30$ marbles.  \nAnswer: \\[ \\boxed{30} \\]"}
+{"subject": "common_division", "idx": 235, "formatted_text": "Answer: \\[ \\boxed{2523} \\]"}
+{"subject": "subtraction", "idx": 22, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "subtraction", "idx": 135, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "subtraction", "idx": 176, "formatted_text": "Answer: \\[ \\boxed{26} \\]"}
+{"subject": "addition", "idx": 183, "formatted_text": "Answer: \\[ \\boxed{210} \\]"}
+{"subject": "subtraction", "idx": 49, "formatted_text": "Answer: \\[ \\boxed{74} \\]"}
+{"subject": "subtraction", "idx": 194, "formatted_text": "Answer: \\[ \\boxed{39} \\]"}
+{"subject": "common_division", "idx": 287, "formatted_text": "To find out how many friends Matthew gave crackers to, we divide the total number of crackers by the number of crackers given to each friend. \n\n$$\n\\text{Number of friends} = \\frac{\\text{Total crackers}}{\\text{Crackers per friend}} = \\frac{36}{6} = 6\n$$\n\nAnswer: \\[ \\boxed{6} \\]"}
+{"subject": "common_division", "idx": 293, "formatted_text": "Answer: \\[ \\boxed{22} \\]"}
+{"subject": "subtraction", "idx": 172, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "subtraction", "idx": 110, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "multiplication", "idx": 79, "formatted_text": "Answer: \\[ \\boxed{1891} \\]"}
+{"subject": "common_division", "idx": 277, "formatted_text": "To find the number of pizzas ordered, we divide the total number of slices by the number of slices per pizza. \n\nTotal slices = 28  \nSlices per pizza = 2  \n\nNumber of pizzas = 28 \u00f7 2 = 14  \n\nAnswer: \\[ \\boxed{14} \\]"}
+{"subject": "addition", "idx": 174, "formatted_text": "Answer: \\[ \\boxed{229} \\]"}
+{"subject": "subtraction", "idx": 290, "formatted_text": "Haley started with 13 trees. After the typhoon, 6 trees died, so $13 - 6 = 7$ trees survived. The number of trees that survived is 7, and the number that died is 6. The difference is $7 - 6 = 1$. \n\nAnswer: \\[ \\boxed{1} \\]"}
+{"subject": "addition", "idx": 81, "formatted_text": "Answer: \\[ \\boxed{51} \\]"}
+{"subject": "common_division", "idx": 3, "formatted_text": "Answer: \\[ \\boxed{64} \\]"}
+{"subject": "subtraction", "idx": 142, "formatted_text": "Kelly starts with 80 Nintendo games and finds 31 more, so she has $ 80 + 31 = 111 $ games. To have 6 games left, she needs to give away $ 111 - 6 = 105 $ games.  \n\nAnswer: \\[ \\boxed{105} \\]"}
+{"subject": "subtraction", "idx": 229, "formatted_text": "Answer: \\[ \\boxed{7} \\]"}
+{"subject": "common_division", "idx": 112, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "addition", "idx": 214, "formatted_text": "To find out how many cookies Paco had in the beginning, we need to add the number of cookies he ate to the number of cookies he had left. \n\nPaco ate 19 cookies and had 35 cookies left. \n\nSo, the total number of cookies he had in the beginning is:\n$$ 19 + 35 = 54 $$\n\nAnswer: \\[ \\boxed{54} \\]"}
+{"subject": "multiplication", "idx": 292, "formatted_text": "To find the total number of pencils Faye has, we multiply the number of packs by the number of pencils in each pack:\n\n$$\n6 \\text{ packs} \\times 14 \\text{ pencils per pack} = 84 \\text{ pencils}\n$$\n\nAnswer: \\[ \\boxed{84} \\]"}
+{"subject": "subtraction", "idx": 101, "formatted_text": "Answer: \\[ \\boxed{35} \\]"}
+{"subject": "addition", "idx": 13, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "subtraction", "idx": 258, "formatted_text": "Jake has 12 fewer peaches than Steven. Steven has 19 peaches, so Jake has $ 19 - 12 = 7 $ peaches.  \n\nAnswer: $ \\boxed{7} $"}
+{"subject": "addition", "idx": 119, "formatted_text": "Answer: \\[ \\boxed{111} \\]"}
+{"subject": "subtraction", "idx": 111, "formatted_text": "Answer: \\[ \\boxed{64} \\]"}
+{"subject": "addition", "idx": 47, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "subtraction", "idx": 15, "formatted_text": "Answer: \\[ \\boxed{369} \\]"}
+{"subject": "common_division", "idx": 16, "formatted_text": "To find out how many people each seat can hold, divide the total number of people by the number of seats:\n\n$$\n\\frac{20}{4} = 5\n$$\n\nAnswer: \\[ \\boxed{5} \\]"}
+{"subject": "common_division", "idx": 216, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 44, "formatted_text": "Answer: \\[ \\boxed{68} \\]"}
+{"subject": "subtraction", "idx": 279, "formatted_text": "To find how many more children were on the bus before the bus stop than there are now, we subtract the number of children left on the bus after some got off from the original number of children:\n\n$$\n41 - 18 = 23\n$$\n\nAnswer: \\[ \\boxed{23} \\]"}
+{"subject": "addition", "idx": 52, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "subtraction", "idx": 71, "formatted_text": "Nell initially had 246 baseball cards and 214 Ace cards. After giving some cards to Jeff, she has 404 baseball cards and 495 Ace cards left. \n\nTo find how many more Ace cards than baseball cards Nell has, subtract the number of baseball cards from the number of Ace cards:\n\n$$\n495 - 404 = 91\n$$\n\nAnswer: \\[ \\boxed{91} \\]"}
+{"subject": "multiplication", "idx": 114, "formatted_text": "Answer: \\[ \\boxed{84} \\]"}
+{"subject": "subtraction", "idx": 125, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 140, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 12, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "subtraction", "idx": 57, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}

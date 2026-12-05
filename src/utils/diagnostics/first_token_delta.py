@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """First-token outcome contrast on a smoke collection -- the logit-lens check.
 
-The outcome target (`elicitation_target --head_selection outcome`, what the
-head ranking is built from) is
+The outcome target (src/steering/elicitation_target.py, what the head ranking
+is built from) is
 
     delta_p = p(first token | correct rows) - p(first token | incorrect rows)
 
@@ -24,8 +24,7 @@ Total variation = sum|delta_p| / 2 (0 = the two classes open identically,
 1 = disjoint). It is compared against MIN_TV, the same floor `check_target`
 enforces later; here it is a verdict line, not an exit, because the smoke is
 informational. Labels are the collection's stored `correct` (single-pass,
-the family grader) -- run this BEFORE any formatter relabel so the number is
-the one the llama fitting policy (FIT_LABELS=singlepass) will see.
+the family grader).
 
 Outputs, in the collection dir:
   first_token_delta.npz   delta_p / p_reason(=correct) / p_direct(=incorrect)

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="COMPASS: Correctness-Mapped Per-head Attribution for Steering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1b2b"/>
+      <stop offset="1" stop-color="#14324a"/>
+    </linearGradient>
+    <linearGradient id="north" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a5b"/>
+      <stop offset="1" stop-color="#e2543a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb37a" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffb37a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+
+  <!-- one dot per attention head: the late layer band is lit, the steered heads glow -->
+  <g>
+    <circle cx="950" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="980" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1010" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1040" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1070" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1100" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1130" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1160" cy="40" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="950" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="980" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1010" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1040" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1070" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1100" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1130" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1160" cy="70" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="950" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="980" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1010" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1040" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1070" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1100" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1130" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1160" cy="100" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="950" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="980" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1010" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1040" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1070" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1100" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1130" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1160" cy="130" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="950" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="980" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1010" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1040" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1070" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1100" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1130" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1160" cy="160" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="950" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="980" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1010" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1040" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1070" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1100" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1130" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1160" cy="190" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="950" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="980" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1010" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1040" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1070" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1100" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1130" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="1160" cy="220" r="3" fill="#5d7f9c" opacity="0.4"/><circle cx="950" cy="250" r="3" fill="#9fc3df" opacity="0.8"/><circle cx="1010" cy="250" r="3" fill="#9fc3df" opacity="0.8"/><circle cx="1070" cy="250" r="3" fill="#9fc3df" opacity="0.8"/><circle cx="1100" cy="250" r="3" fill="#9fc3df" opacity="0.8"/><circle cx="1160" cy="250" r="3" fill="#9fc3df" opacity="0.8"/><circle cx="980" cy="280" r="3" fill="#9fc3df" opacity="0.8"/><circle cx="1040" cy="280" r="3" fill="#9fc3df" opacity="0.8"/><circle cx="1130" cy="280" r="3" fill="#9fc3df" opacity="0.8"/>
+    <circle cx="950" cy="280" r="15" fill="url(#glow)"/><circle cx="950" cy="280" r="5" fill="#ff8a5b"/><circle cx="980" cy="250" r="15" fill="url(#glow)"/><circle cx="980" cy="250" r="5" fill="#ff8a5b"/><circle cx="1010" cy="280" r="15" fill="url(#glow)"/><circle cx="1010" cy="280" r="5" fill="#ff8a5b"/><circle cx="1040" cy="250" r="15" fill="url(#glow)"/><circle cx="1040" cy="250" r="5" fill="#ff8a5b"/><circle cx="1070" cy="280" r="15" fill="url(#glow)"/><circle cx="1070" cy="280" r="5" fill="#ff8a5b"/><circle cx="1100" cy="280" r="15" fill="url(#glow)"/><circle cx="1100" cy="280" r="5" fill="#ff8a5b"/><circle cx="1130" cy="250" r="15" fill="url(#glow)"/><circle cx="1130" cy="250" r="5" fill="#ff8a5b"/><circle cx="1160" cy="280" r="15" fill="url(#glow)"/><circle cx="1160" cy="280" r="5" fill="#ff8a5b"/>
+  </g>
+
+  <!-- compass rose -->
+  <g transform="translate(150 160)">
+    <circle r="104" fill="none" stroke="#9fc3df" stroke-width="2" opacity="0.5"/>
+    <circle r="88" fill="#0b1b2b" stroke="#e8f1f8" stroke-width="3"/>
+    <g stroke="#e8f1f8" stroke-width="3" stroke-linecap="round">
+      <line x1="0" y1="-88" x2="0" y2="-74"/><line x1="0" y1="74" x2="0" y2="88"/>
+      <line x1="-88" y1="0" x2="-74" y2="0"/><line x1="74" y1="0" x2="88" y2="0"/>
+    </g>
+    <g stroke="#9fc3df" stroke-width="2" stroke-linecap="round" opacity="0.8">
+      <line x1="62.2" y1="-62.2" x2="54.4" y2="-54.4"/><line x1="-62.2" y1="-62.2" x2="-54.4" y2="-54.4"/>
+      <line x1="62.2" y1="62.2" x2="54.4" y2="54.4"/><line x1="-62.2" y1="62.2" x2="-54.4" y2="54.4"/>
+    </g>
+    <g transform="rotate(38)">
+      <polygon points="0,-66 15,0 -15,0" fill="url(#north)"/>
+      <polygon points="0,66 15,0 -15,0" fill="#e8f1f8"/>
+    </g>
+    <circle r="7" fill="#0b1b2b" stroke="#e8f1f8" stroke-width="3"/>
+  </g>
+
+  <!-- title -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="300" y="150" font-size="84" font-weight="800" fill="#ffffff">COMPASS</text>
+    <text x="304" y="198" font-size="24" fill="#cfe2f1"><tspan fill="#ff8a5b" font-weight="700">Co</tspan>rrectness-<tspan fill="#ff8a5b" font-weight="700">M</tspan>apped<tspan dx="7" fill="#ff8a5b" font-weight="700">P</tspan>er-head<tspan dx="7" fill="#ff8a5b" font-weight="700">A</tspan>ttribution<tspan dx="7">for</tspan><tspan dx="7" fill="#ff8a5b" font-weight="700">S</tspan>teering</text>
+    <text x="304" y="240" font-size="20" fill="#9fc3df">Finding where reasoning lives in language models</text>
+  </g>
+</svg>

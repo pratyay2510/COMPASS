@@ -664,7 +664,7 @@ FORMATTING_PROMPTS: Dict[str, str] = {
         'should be contained completely within the \\boxed{{}} command. '
         'Do not include any other text.'
     ),
-    # GSM8K / GSM-Plus (2026-08-25): word problems with a single numeric
+    # GSM8K / GSM-Plus: word problems with a single numeric
     # answer. The graders read \boxed{} first and normalise thousands
     # separators, $ and %, so the contract only has to keep the model from
     # boxing an intermediate quantity or a unit-laden phrase. GSM-Plus golds
@@ -686,7 +686,7 @@ FORMATTING_ALIASES = {"math500": "math", "gsm_plus": "gsm8k", "svamp": "gsm8k"}
 # Per-(family, dataset-key) overrides of the prompt above. A family lands here
 # only with a measurement behind it.
 #
-# gemma / math (2026-09-01). MEASURED on gemma-4-12B-it, math500 test (500
+# gemma / math. MEASURED on gemma-4-12B-it, math500 test (500
 # rows): the shared prompt above produced NO \boxed{} on 294/500 rows (58.8%),
 # median output 105 words where one line was asked for. It was not restating
 # the reasoning -- it was re-deriving the problem from scratch and hitting

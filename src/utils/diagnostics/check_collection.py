@@ -66,7 +66,7 @@ def report_collection(d):
     print(f"\n=== result ===\n  n={len(rows)}  accuracy={corr.mean():.4f}  "
           f"(over all rows; {trunc.sum()} truncated, graded on partial text)")
     se = (corr.mean()*(1-corr.mean())/len(rows))**.5
-    print(f"  95% CI +/- {1.96*se:.3f}   (base Llama direct on full test = 0.1401)")
+    print(f"  95% CI +/- {1.96*se:.3f}")
 
     tk = load_tokenizer(a["model_name"])
     key = {(r["subject"], r["idx"]): int(r["correct"]) for r in rows}

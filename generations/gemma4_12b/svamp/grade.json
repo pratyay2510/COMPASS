@@ -1,0 +1,14 @@
+{
+  "n": 300,
+  "n_truncated": 0,
+  "n_skipped": 0,
+  "singlepass_correct": 224,
+  "singlepass_accuracy": 74.66666666666667,
+  "formatted_rows": 0,
+  "promoted": 0,
+  "final_correct": 224,
+  "final_accuracy": 74.66666666666667,
+  "label_policy": "final",
+  "formatter_pass": "none",
+  "singlepass_incorrect_rows_without_formatter_verdict": 76
+}

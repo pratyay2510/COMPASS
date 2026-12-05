@@ -1,0 +1,500 @@
+{"subject": "number_theory", "idx": 223, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "geometry", "idx": 41, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "number_theory", "idx": 278, "formatted_text": "Answer: \\boxed{255}"}
+{"subject": "intermediate_algebra", "idx": 21, "formatted_text": "Answer: $\\boxed{3436}$"}
+{"subject": "prealgebra", "idx": 434, "formatted_text": "Answer: \\boxed{32}"}
+{"subject": "precalculus", "idx": 68, "formatted_text": "Answer: $\\boxed{46}$"}
+{"subject": "precalculus", "idx": 227, "formatted_text": "Answer: \\[ \\boxed{C} \\]"}
+{"subject": "precalculus", "idx": 151, "formatted_text": "Answer: $\\boxed{36}$"}
+{"subject": "prealgebra", "idx": 369, "formatted_text": "Answer: $\\boxed{27}$"}
+{"subject": "number_theory", "idx": 217, "formatted_text": "Answer: \\boxed{111000}"}
+{"subject": "geometry", "idx": 154, "formatted_text": "Answer: \\[ \\boxed{\\sqrt{97}} \\]"}
+{"subject": "geometry", "idx": 177, "formatted_text": "Answer: \\[ \\boxed{60} \\]"}
+{"subject": "prealgebra", "idx": 397, "formatted_text": "Answer: $\\boxed{23}$"}
+{"subject": "intermediate_algebra", "idx": 139, "formatted_text": "Answer: $\\boxed{\\sqrt{2}}$"}
+{"subject": "number_theory", "idx": 141, "formatted_text": "Answer: \\boxed{1}"}
+{"subject": "precalculus", "idx": 326, "formatted_text": "Answer: $\\boxed{0.019}$"}
+{"subject": "intermediate_algebra", "idx": 175, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "algebra", "idx": 170, "formatted_text": "Answer: $\\boxed{16}$"}
+{"subject": "algebra", "idx": 88, "formatted_text": "Answer: $\\boxed{\\frac{1}{2}}$"}
+{"subject": "intermediate_algebra", "idx": 96, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "intermediate_algebra", "idx": 439, "formatted_text": "Answer: $\\boxed{x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1}$"}
+{"subject": "geometry", "idx": 303, "formatted_text": "Answer: $\\boxed{21}$"}
+{"subject": "number_theory", "idx": 50, "formatted_text": "Answer: \\boxed{216}"}
+{"subject": "prealgebra", "idx": 199, "formatted_text": "Answer: $\\boxed{17}$"}
+{"subject": "number_theory", "idx": 297, "formatted_text": "Answer: $\\boxed{101}$"}
+{"subject": "algebra", "idx": 131, "formatted_text": "Answer: $\\boxed{8}$"}
+{"subject": "intermediate_algebra", "idx": 120, "formatted_text": "Answer: \\boxed{even}"}
+{"subject": "intermediate_algebra", "idx": 358, "formatted_text": "Answer: $\\boxed{ellipse}$"}
+{"subject": "prealgebra", "idx": 180, "formatted_text": "Answer: \\boxed{6}"}
+{"subject": "precalculus", "idx": 370, "formatted_text": "Answer: $\\boxed{-41}$"}
+{"subject": "geometry", "idx": 37, "formatted_text": "Answer: \\boxed{360}"}
+{"subject": "number_theory", "idx": 160, "formatted_text": "Answer: \\boxed{18}"}
+{"subject": "algebra", "idx": 4, "formatted_text": "Answer: \\boxed{Evelyn}"}
+{"subject": "algebra", "idx": 93, "formatted_text": "Answer: $\\boxed{33}$"}
+{"subject": "intermediate_algebra", "idx": 304, "formatted_text": "Answer: $\\boxed{\\frac{3 + \\sqrt{73}}{4}}$"}
+{"subject": "algebra", "idx": 188, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "algebra", "idx": 374, "formatted_text": "Answer: $\\boxed{8 - 4 = 4}$"}
+{"subject": "algebra", "idx": 453, "formatted_text": "Answer: \\boxed{10}"}
+{"subject": "prealgebra", "idx": 94, "formatted_text": "Answer: $\\boxed{105^{\\circ}}$"}
+{"subject": "algebra", "idx": 468, "formatted_text": "Answer: $\\boxed{8}$"}
+{"subject": "intermediate_algebra", "idx": 292, "formatted_text": "To find the value of $x_{531}+x_{753}+x_{975}$, we need to find a pattern in the sequence $x_n$. \n\nAfter calculating the first few terms of the sequence, we can see that the sequence repeats every 30 terms. The sequence starts with 211, 375, 420, 523, and then the terms are calculated using the given formula.\n\nSince the sequence repeats every 30 terms, we can find the remainder when 531, 753, and 975 are divided by 30. \n\n531 mod 30 = 21\n753 mod 30 = 3\n975 mod 30 = 15\n\nSo, $x_{531}$ is the 21st term in the sequence, $x_{753}$ is the 3rd term in the sequence, and $x_{975}$ is the 15th term in the sequence.\n\nThe 21st term in the sequence is -89, the 3rd term in the sequence is 420, and the 15th term in the sequence is -133.\n\nTherefore, $x_{531}+x_{753}+x_{975} = -89 + 420 - 133 = 198$.\n\nAnswer"}
+{"subject": "precalculus", "idx": 340, "formatted_text": "Answer: $\\boxed{56}$"}
+{"subject": "algebra", "idx": 407, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "precalculus", "idx": 408, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} 7/5 \\\\ -16/5 \\end{pmatrix}}$"}
+{"subject": "algebra", "idx": 187, "formatted_text": "Answer: \\boxed{7}"}
+{"subject": "algebra", "idx": 334, "formatted_text": "Answer: $\\boxed{-120}$"}
+{"subject": "intermediate_algebra", "idx": 213, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "number_theory", "idx": 127, "formatted_text": "Answer: $\\boxed{4210_5}$"}
+{"subject": "intermediate_algebra", "idx": 11, "formatted_text": "Answer: $\\boxed{\\frac{8}{63}}$"}
+{"subject": "number_theory", "idx": 6, "formatted_text": "Answer: \\boxed{1729}"}
+{"subject": "algebra", "idx": 442, "formatted_text": "Answer: $\\boxed{256}$"}
+{"subject": "algebra", "idx": 246, "formatted_text": "Answer: \\boxed{6}"}
+{"subject": "prealgebra", "idx": 396, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "precalculus", "idx": 425, "formatted_text": "Answer: $\\boxed{\\frac{7}{3}R^2 - \\frac{a^2}{3} - \\frac{b^2}{3} - \\frac{c^2}{3}}$"}
+{"subject": "algebra", "idx": 345, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "number_theory", "idx": 89, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "geometry", "idx": 426, "formatted_text": "Let $s$ be the side length of the square and $x$ be the side length of the equilateral triangle. Since the perimeters are equal, we have $4s=3x$. \n\nThe area of the equilateral triangle is given by $\\frac{\\sqrt{3}}{4}x^2=16\\sqrt{3}$, so $x^2=\\frac{64\\cdot4}{\\sqrt{3}}=\\frac{256}{\\sqrt{3}}$. \n\nSolving for $x$, we have $x=\\frac{16}{\\sqrt{3}}\\cdot\\sqrt{3}=\\frac{16\\sqrt{3}}{\\sqrt{3}\\cdot\\sqrt{3}}=\\frac{16\\sqrt{3}}{3}$.\n\nSince $4s=3x$, we have $s=\\frac{4x}{3}=\\frac{4\\cdot16\\sqrt{3}}{3\\cdot3}=\\frac{64\\sqrt{3}}{9}$.\n\nThe diagonal of the square is $s\\sqrt{2}$, so the diagonal is $\\frac{64\\sqrt{3}}{9}\\cdot\\sqrt{2}=\\frac{64\\sqrt"}
+{"subject": "counting_and_probability", "idx": 26, "formatted_text": "Answer: \\boxed{4320}"}
+{"subject": "algebra", "idx": 77, "formatted_text": "Since $2^8 = (2^2)^4 = 4^4$, we have $x = 4$."}
+{"subject": "intermediate_algebra", "idx": 184, "formatted_text": "Answer: $\\boxed{(\\frac{3}{2}, \\infty)}$"}
+{"subject": "prealgebra", "idx": 262, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "counting_and_probability", "idx": 207, "formatted_text": "Answer: \\boxed{56}"}
+{"subject": "prealgebra", "idx": 182, "formatted_text": "Answer: \\boxed{3504}"}
+{"subject": "precalculus", "idx": 95, "formatted_text": "Answer: $\\boxed{-4}$"}
+{"subject": "geometry", "idx": 100, "formatted_text": "Answer:  \\[ \\boxed{110} \\]"}
+{"subject": "precalculus", "idx": 419, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} 20 \\\\ 11 \\\\ -10 \\end{pmatrix}}$"}
+{"subject": "intermediate_algebra", "idx": 394, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "counting_and_probability", "idx": 155, "formatted_text": "Answer: $\\boxed{\\frac{1}{2}}$"}
+{"subject": "intermediate_algebra", "idx": 230, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "counting_and_probability", "idx": 362, "formatted_text": "Answer: $\\boxed{\\frac{1}{4}}$"}
+{"subject": "intermediate_algebra", "idx": 237, "formatted_text": "Answer: $\\boxed{8\\sqrt{6}}$"}
+{"subject": "counting_and_probability", "idx": 353, "formatted_text": "Answer: $\\boxed{480}$"}
+{"subject": "geometry", "idx": 85, "formatted_text": "The volume of water in the tank is increasing at a rate of $20\\pi$ cubic meters per hour. The volume of a cylinder is given by $V = \\pi r^2 h$, where $r$ is the radius and $h$ is the height. Since the water level is rising at a rate of 4 meters per hour, we can write $\\frac{dV}{dt} = 20\\pi$ and $\\frac{dh}{dt} = 4$. \n\nWe can use the chain rule to write $\\frac{dV}{dt} = \\frac{dV}{dh} \\cdot \\frac{dh}{dt} = \\pi r^2 \\frac{dh}{dt}$. Since $\\frac{dV}{dt} = 20\\pi$ and $\\frac{dh}{dt} = 4$, we have $20\\pi = \\pi r^2 \\cdot 4$. \n\nDividing both sides by $4\\pi$, we get $5 = r^2$. Taking the square root of both sides, we get $r = \\sqrt{5}$. \n\nAnswer: $\\boxed{\\sqrt{5}}$"}
+{"subject": "counting_and_probability", "idx": 323, "formatted_text": "Answer: $\\boxed{\\frac{1}{3}}$"}
+{"subject": "prealgebra", "idx": 171, "formatted_text": "Answer: $\\boxed{\\frac{13}{15}}$"}
+{"subject": "algebra", "idx": 393, "formatted_text": "Answer: $\\boxed{\\frac{3}{4}}$"}
+{"subject": "counting_and_probability", "idx": 153, "formatted_text": "Answer: $\\boxed{\\frac{2}{21}}$"}
+{"subject": "prealgebra", "idx": 313, "formatted_text": "Answer: \\boxed{37.7}"}
+{"subject": "algebra", "idx": 38, "formatted_text": "Answer:  \\boxed{2000}"}
+{"subject": "precalculus", "idx": 392, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "intermediate_algebra", "idx": 69, "formatted_text": "Answer: $\\boxed{-2}$"}
+{"subject": "intermediate_algebra", "idx": 106, "formatted_text": "Answer: $\\boxed{\\frac{4}{3}}$"}
+{"subject": "counting_and_probability", "idx": 348, "formatted_text": "Answer: $\\boxed{4060}$"}
+{"subject": "intermediate_algebra", "idx": 489, "formatted_text": "Answer: $\\boxed{2p + 15 - 2\\sqrt{p(15-p)}}$"}
+{"subject": "intermediate_algebra", "idx": 428, "formatted_text": "Answer: $\\boxed{81}$"}
+{"subject": "algebra", "idx": 158, "formatted_text": "Answer: \\boxed{931}"}
+{"subject": "prealgebra", "idx": 31, "formatted_text": "Answer: $\\boxed{11\\sqrt{2}}$"}
+{"subject": "prealgebra", "idx": 244, "formatted_text": "Answer: \\boxed{6}"}
+{"subject": "algebra", "idx": 8, "formatted_text": "Answer: \\boxed{\u221a58}"}
+{"subject": "geometry", "idx": 267, "formatted_text": "Answer: $\\boxed{90}$"}
+{"subject": "counting_and_probability", "idx": 485, "formatted_text": "Answer: $\\boxed{13}$"}
+{"subject": "precalculus", "idx": 233, "formatted_text": "Answer: $\\boxed{30}$"}
+{"subject": "geometry", "idx": 261, "formatted_text": "Answer:  \\boxed{90}"}
+{"subject": "intermediate_algebra", "idx": 401, "formatted_text": "Answer: $\\boxed{\\sqrt{5} + \\sqrt{3}}$"}
+{"subject": "counting_and_probability", "idx": 291, "formatted_text": "Answer: $\\boxed{63}$"}
+{"subject": "counting_and_probability", "idx": 198, "formatted_text": "Answer: \\boxed{60480}"}
+{"subject": "prealgebra", "idx": 132, "formatted_text": "Answer: \\boxed{2}"}
+{"subject": "geometry", "idx": 324, "formatted_text": "Answer: \\[ \\boxed{60} \\]"}
+{"subject": "algebra", "idx": 322, "formatted_text": "Answer: $\\boxed{-1}$"}
+{"subject": "algebra", "idx": 2, "formatted_text": "Answer: $\\boxed{\\frac{14}{3}}$"}
+{"subject": "geometry", "idx": 18, "formatted_text": "Answer: $\\boxed{28}$"}
+{"subject": "prealgebra", "idx": 488, "formatted_text": "Answer: $\\boxed{36.00}$"}
+{"subject": "geometry", "idx": 263, "formatted_text": "Answer: \\[ \\boxed{20} \\]"}
+{"subject": "intermediate_algebra", "idx": 76, "formatted_text": "Answer: $\\boxed{0}$"}
+{"subject": "prealgebra", "idx": 253, "formatted_text": "Answer: \\boxed{1/12}"}
+{"subject": "geometry", "idx": 314, "formatted_text": "Answer: $\\boxed{(3,6)}$"}
+{"subject": "precalculus", "idx": 351, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{32} \\left( -2 + \\cos \\left( \\frac{8 \\pi}{15} \\right) + 2 + 2 \\cos \\left( \\frac{4 \\pi}{15} \\right) + 4 \\cos \\left( \\frac{6 \\pi}{15} \\right) \\cos \\left( \\frac{2 \\pi}{15} \\right) \\right)} \\]"}
+{"subject": "prealgebra", "idx": 471, "formatted_text": "Answer: \\boxed{84}"}
+{"subject": "precalculus", "idx": 143, "formatted_text": "Answer: $\\boxed{3\\sqrt{5}}$"}
+{"subject": "algebra", "idx": 449, "formatted_text": "Answer: $\\boxed{47}$"}
+{"subject": "algebra", "idx": 66, "formatted_text": "Answer: $\\boxed{x^3+4x-6}$"}
+{"subject": "precalculus", "idx": 179, "formatted_text": "\\boxed{5x - 3y + 4z + 1 = 0}"}
+{"subject": "prealgebra", "idx": 133, "formatted_text": "Let's denote the measure of the smallest angle as x. Since the largest angle is twice the measure of the smallest angle, the largest angle is 2x. The sum of the interior angles of a quadrilateral is 360 degrees. We know that two of the angles are right angles, so they each measure 90 degrees. Therefore, the sum of the measures of the smallest and largest angles is 360 - 90 - 90 = 180 degrees. We can write the equation x + 2x = 180. Combining like terms, we get 3x = 180. Dividing both sides by 3, we get x = 60. Since the largest angle is 2x, the largest angle is 2(60) = 120 degrees. \n\nAnswer: \\boxed{120}"}
+{"subject": "precalculus", "idx": 144, "formatted_text": "Answer: $\\boxed{(15, -29)}$"}
+{"subject": "number_theory", "idx": 406, "formatted_text": "2004 can be broken down into 12 * 167 + 0."}
+{"subject": "number_theory", "idx": 280, "formatted_text": "Answer: $\\boxed{8}$"}
+{"subject": "counting_and_probability", "idx": 269, "formatted_text": "Answer: \\boxed{6}"}
+{"subject": "precalculus", "idx": 466, "formatted_text": "Answer: $\\boxed{\\frac{2\\pi}{3}}$"}
+{"subject": "number_theory", "idx": 208, "formatted_text": "Answer: \\boxed{1}"}
+{"subject": "intermediate_algebra", "idx": 145, "formatted_text": "Answer: \\[ \\boxed{-\\frac{1+\\sqrt{5}}{2}} \\]"}
+{"subject": "intermediate_algebra", "idx": 432, "formatted_text": "Answer: $\\boxed{-327670}$"}
+{"subject": "prealgebra", "idx": 277, "formatted_text": "Answer: $\\boxed{\\sqrt{53}}$"}
+{"subject": "algebra", "idx": 341, "formatted_text": "Answer: \\boxed{1}"}
+{"subject": "number_theory", "idx": 465, "formatted_text": "Answer: \\boxed{49}"}
+{"subject": "intermediate_algebra", "idx": 317, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "precalculus", "idx": 17, "formatted_text": "Answer: $\\boxed{0}$"}
+{"subject": "number_theory", "idx": 448, "formatted_text": "Answer: $\\boxed{210}$"}
+{"subject": "algebra", "idx": 20, "formatted_text": "Answer: $\\boxed{6 + 9i}$"}
+{"subject": "number_theory", "idx": 130, "formatted_text": "Answer: $\\boxed{17}$"}
+{"subject": "algebra", "idx": 238, "formatted_text": "Answer: $\\boxed{-4, -5, 1}$"}
+{"subject": "intermediate_algebra", "idx": 296, "formatted_text": "We can rewrite the equations as follows:\n$\\textbf{(A)}\\ (1 + r)^x = 7/3$\n$\\textbf{(B)}\\ (1 + r/10)^x = 7/3$\n$\\textbf{(C)}\\ (1 + 2r)^x = 7/3$\n$\\textbf{(D)}\\ (1 + \\sqrt {r})^x = 7/3$\n$\\textbf{(E)}\\ (1 + 1/r)^x = 7/3$\n\nSince $0 < r < 3$, we have $0 < r/10 < 3/10 < 1$, $0 < 2r < 6 < 7$, $0 < \\sqrt{r} < \\sqrt{3} < 2$, and $1 < 1/r < 3$.  Since $1 + r/10 < 1 + 2r < 1 + \\sqrt{r} < 1 + r < 1 + 1/r < 2$, we have $(1 + r/10)^x < (1 + 2r)^x < (1 + \\sqrt{r})^x < (1 + r"}
+{"subject": "intermediate_algebra", "idx": 286, "formatted_text": "Answer: \\[ \\boxed{\\frac{73}{32}} \\]"}
+{"subject": "algebra", "idx": 336, "formatted_text": "Answer: $\\boxed{64040}$"}
+{"subject": "counting_and_probability", "idx": 300, "formatted_text": "Answer: \\boxed{8}"}
+{"subject": "number_theory", "idx": 149, "formatted_text": "Answer: \\boxed{84}"}
+{"subject": "intermediate_algebra", "idx": 203, "formatted_text": "Answer: $\\boxed{-177134}$"}
+{"subject": "algebra", "idx": 387, "formatted_text": "Answer: $\\boxed{18}$"}
+{"subject": "prealgebra", "idx": 398, "formatted_text": "Answer: \\boxed{Ian}"}
+{"subject": "counting_and_probability", "idx": 190, "formatted_text": "Answer: \\boxed{13/18}"}
+{"subject": "number_theory", "idx": 201, "formatted_text": "Answer: \\boxed{52}"}
+{"subject": "algebra", "idx": 418, "formatted_text": "Answer: \\[ \\boxed{\\sqrt{20}} \\]"}
+{"subject": "precalculus", "idx": 14, "formatted_text": "Answer: $\\boxed{\\frac{70}{17}}$"}
+{"subject": "algebra", "idx": 55, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "counting_and_probability", "idx": 75, "formatted_text": "Answer: \\boxed{7/36}"}
+{"subject": "precalculus", "idx": 284, "formatted_text": "Answer:  $\\boxed{-\\frac{1}{2}, \\frac{1}{2}}$"}
+{"subject": "number_theory", "idx": 39, "formatted_text": "Answer: \\boxed{23}"}
+{"subject": "algebra", "idx": 391, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "prealgebra", "idx": 460, "formatted_text": "Answer: \\[ \\boxed{60} \\]"}
+{"subject": "geometry", "idx": 257, "formatted_text": "Answer: $\\boxed{864}$"}
+{"subject": "prealgebra", "idx": 178, "formatted_text": "Answer: $\\boxed{60}$"}
+{"subject": "algebra", "idx": 212, "formatted_text": "Answer: $\\boxed{56}$"}
+{"subject": "algebra", "idx": 472, "formatted_text": "Answer: $\\boxed{137\\frac{1}{2}}$"}
+{"subject": "precalculus", "idx": 420, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}}$"}
+{"subject": "prealgebra", "idx": 67, "formatted_text": "Answer: $\\boxed{10\\%}$"}
+{"subject": "precalculus", "idx": 99, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} 0 \\\\ -1 \\\\ -2 \\end{pmatrix}}$"}
+{"subject": "prealgebra", "idx": 476, "formatted_text": "Answer: \\boxed{200}"}
+{"subject": "prealgebra", "idx": 97, "formatted_text": "Answer: \\boxed{South}"}
+{"subject": "algebra", "idx": 196, "formatted_text": "Answer: $\\boxed{1239}$"}
+{"subject": "intermediate_algebra", "idx": 339, "formatted_text": "Answer: \\[ \\boxed{b + k} \\]"}
+{"subject": "precalculus", "idx": 288, "formatted_text": "Answer: \\[ \\boxed{7} \\]"}
+{"subject": "algebra", "idx": 318, "formatted_text": "Answer: \\[\\boxed{\\frac{11 + 9a}{20}}\\]"}
+{"subject": "number_theory", "idx": 457, "formatted_text": "Answer: \\boxed{0}"}
+{"subject": "algebra", "idx": 124, "formatted_text": "Answer: $\\boxed{\\frac{11}{2}}$"}
+{"subject": "algebra", "idx": 242, "formatted_text": "Answer: $\\boxed{32736}$"}
+{"subject": "algebra", "idx": 42, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "intermediate_algebra", "idx": 60, "formatted_text": "Answer: \\[ \\boxed{(27, 9, 1)} \\]"}
+{"subject": "geometry", "idx": 192, "formatted_text": "Answer: $\\boxed{24}$"}
+{"subject": "intermediate_algebra", "idx": 422, "formatted_text": "Answer: \\[ \\boxed{\\{-1, 1, 1\\}} \\]"}
+{"subject": "prealgebra", "idx": 266, "formatted_text": "Answer: \\boxed{33.33%}"}
+{"subject": "counting_and_probability", "idx": 254, "formatted_text": "Answer: \\boxed{56}"}
+{"subject": "prealgebra", "idx": 384, "formatted_text": "Answer: $\\boxed{15x - 80}$"}
+{"subject": "geometry", "idx": 497, "formatted_text": "Answer: $\\boxed{\\frac{8+4\\sqrt{3}}{2}}$"}
+{"subject": "counting_and_probability", "idx": 226, "formatted_text": "Answer: \\boxed{2}"}
+{"subject": "intermediate_algebra", "idx": 495, "formatted_text": "Answer: $\\boxed{(2, e + 2)}$"}
+{"subject": "algebra", "idx": 113, "formatted_text": "Answer: $\\boxed{1500}$"}
+{"subject": "intermediate_algebra", "idx": 19, "formatted_text": "Answer: $\\boxed{\\frac{-1 + \\sqrt{5}}{2}}$"}
+{"subject": "algebra", "idx": 218, "formatted_text": "Answer: $\\boxed{(-1,6)}$"}
+{"subject": "intermediate_algebra", "idx": 118, "formatted_text": "Answer: \\boxed{41}"}
+{"subject": "intermediate_algebra", "idx": 364, "formatted_text": "Answer: $\\boxed{(1,-8,-2,\\frac{43}{4})}$"}
+{"subject": "prealgebra", "idx": 385, "formatted_text": "Answer: \\boxed{23}"}
+{"subject": "algebra", "idx": 437, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "algebra", "idx": 293, "formatted_text": "Answer: $\\boxed{(\\frac{3}{5},\\frac{8}{3}]}$"}
+{"subject": "algebra", "idx": 493, "formatted_text": "Answer: $\\boxed{20}$"}
+{"subject": "prealgebra", "idx": 378, "formatted_text": "Answer: \\boxed{2}"}
+{"subject": "algebra", "idx": 241, "formatted_text": "Answer: $\\boxed{17}$"}
+{"subject": "algebra", "idx": 446, "formatted_text": "Answer: $\\boxed{8}$"}
+{"subject": "algebra", "idx": 435, "formatted_text": "Answer: $\\boxed{(-\\infty, 2) \\cup (3, \\infty)}$"}
+{"subject": "prealgebra", "idx": 27, "formatted_text": "Answer: $\\boxed{78}$"}
+{"subject": "prealgebra", "idx": 220, "formatted_text": "Answer: $\\boxed{\\frac{16}{27}}$"}
+{"subject": "algebra", "idx": 469, "formatted_text": "Answer: $\\boxed{25}$"}
+{"subject": "prealgebra", "idx": 86, "formatted_text": "Answer: \\boxed{240}"}
+{"subject": "intermediate_algebra", "idx": 361, "formatted_text": "Answer: $\\boxed{\\frac{16}{\\sqrt{3}}}$"}
+{"subject": "intermediate_algebra", "idx": 103, "formatted_text": "Answer: $\\boxed{0, 4}$"}
+{"subject": "intermediate_algebra", "idx": 481, "formatted_text": "Answer: \\[ \\boxed{\\frac{4}{(2n - 1)^{2n} \\cdot (2n + 1)^{2n}}} \\]"}
+{"subject": "intermediate_algebra", "idx": 25, "formatted_text": "1. We are given the functional equation $f(x) + f(y) = f(x + y) - xy - 1$ for all real numbers $x$ and $y.$\n2. We are also given that $f(1) = 1.$\n3. We can plug in $x = y = 1$ into the functional equation to get $f(1) + f(1) = f(2) - 1 - 1.$\n4. Simplifying, we get $2f(1) = f(2) - 2.$\n5. Since we know that $f(1) = 1,$ we can substitute this in to get $2 = f(2) - 2.$\n6. Solving for $f(2),$ we get $f(2) = 4.$\n7. We can now plug in $x = 1$ and $y = n - 1$ into the functional equation to get $f(1) + f(n - 1) = f(n) - n + 1 - 1.$\n8. Simplifying, we get $f(n - 1) = f(n) - n.$\n9"}
+{"subject": "precalculus", "idx": 307, "formatted_text": "Answer: $\\boxed{(-\\infty, -1]}$"}
+{"subject": "algebra", "idx": 167, "formatted_text": "Answer: $\\boxed{65}$"}
+{"subject": "number_theory", "idx": 450, "formatted_text": "Answer: $\\boxed{74}$"}
+{"subject": "counting_and_probability", "idx": 475, "formatted_text": "Answer: \\boxed{518}"}
+{"subject": "prealgebra", "idx": 410, "formatted_text": "Answer: \\boxed{4}"}
+{"subject": "number_theory", "idx": 221, "formatted_text": "Answer: \\boxed{40}"}
+{"subject": "precalculus", "idx": 416, "formatted_text": "Answer: $\\boxed{\\frac{13 - \\sqrt{5}}{32}}$"}
+{"subject": "prealgebra", "idx": 105, "formatted_text": "Answer: $\\boxed{29}$"}
+{"subject": "intermediate_algebra", "idx": 371, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "prealgebra", "idx": 90, "formatted_text": "Answer: $\\boxed{\\frac{3}{2}}$"}
+{"subject": "algebra", "idx": 452, "formatted_text": "Answer: $\\boxed{143}$"}
+{"subject": "counting_and_probability", "idx": 168, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "prealgebra", "idx": 240, "formatted_text": "Answer: $\\boxed{18}$"}
+{"subject": "precalculus", "idx": 402, "formatted_text": "Answer: $\\boxed{-12i + 1}$"}
+{"subject": "algebra", "idx": 48, "formatted_text": "Answer: \\boxed{3/2}"}
+{"subject": "intermediate_algebra", "idx": 104, "formatted_text": "Answer: $\\boxed{20}$"}
+{"subject": "precalculus", "idx": 206, "formatted_text": "Answer: \\[ \\boxed{\\left(\\frac{3}{2}, -13\\right)} \\]"}
+{"subject": "intermediate_algebra", "idx": 247, "formatted_text": "Answer: $\\boxed{\\frac{8}{9}}$"}
+{"subject": "prealgebra", "idx": 200, "formatted_text": "\\boxed{40}"}
+{"subject": "precalculus", "idx": 62, "formatted_text": "Answer: $\\boxed{\\frac{\\sqrt{23}}{2}}$"}
+{"subject": "number_theory", "idx": 477, "formatted_text": "Answer: \\boxed{3}"}
+{"subject": "intermediate_algebra", "idx": 147, "formatted_text": "Answer: $\\boxed{12}$"}
+{"subject": "algebra", "idx": 146, "formatted_text": "Answer: $\\boxed{\\frac{\\sqrt{3}}{3}}$"}
+{"subject": "algebra", "idx": 225, "formatted_text": "Answer: $\\boxed{115}$"}
+{"subject": "precalculus", "idx": 421, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "intermediate_algebra", "idx": 484, "formatted_text": "Answer: $\\boxed{16.37 + 1.32\\sqrt{2}}$"}
+{"subject": "prealgebra", "idx": 491, "formatted_text": "Answer: \\boxed{96}"}
+{"subject": "number_theory", "idx": 451, "formatted_text": "Answer: \\boxed{15.975}"}
+{"subject": "precalculus", "idx": 109, "formatted_text": "Answer: $\\boxed{35^\\circ}$"}
+{"subject": "number_theory", "idx": 294, "formatted_text": "Answer: \\boxed{199}"}
+{"subject": "algebra", "idx": 440, "formatted_text": "Answer: $\\boxed{14}$"}
+{"subject": "prealgebra", "idx": 121, "formatted_text": "Answer: $\\boxed{6}$"}
+{"subject": "algebra", "idx": 265, "formatted_text": "Answer: \\boxed{4005}"}
+{"subject": "geometry", "idx": 169, "formatted_text": "Answer: \\boxed{12}"}
+{"subject": "counting_and_probability", "idx": 381, "formatted_text": "Answer: $\\boxed{\\frac{1}{18}}$"}
+{"subject": "counting_and_probability", "idx": 34, "formatted_text": "Answer: $\\boxed{-\\frac{3125}{16}}$"}
+{"subject": "number_theory", "idx": 268, "formatted_text": "Answer: \\boxed{5}"}
+{"subject": "number_theory", "idx": 30, "formatted_text": "Answer: $\\boxed{52_8}$"}
+{"subject": "geometry", "idx": 400, "formatted_text": "Answer: \\[ \\boxed{\\frac{14\\sqrt{2}}{3}} \\]"}
+{"subject": "algebra", "idx": 461, "formatted_text": "Answer: $\\boxed{12}$"}
+{"subject": "algebra", "idx": 354, "formatted_text": "Answer: $\\boxed{81}$"}
+{"subject": "intermediate_algebra", "idx": 382, "formatted_text": "Answer: $\\boxed{40000}$"}
+{"subject": "number_theory", "idx": 10, "formatted_text": "Answer: \\boxed{2000}"}
+{"subject": "algebra", "idx": 173, "formatted_text": "Answer: $\\boxed{80}$"}
+{"subject": "prealgebra", "idx": 342, "formatted_text": "Answer: $\\boxed{22}$"}
+{"subject": "counting_and_probability", "idx": 115, "formatted_text": "Answer: \\boxed{12,960}"}
+{"subject": "algebra", "idx": 363, "formatted_text": "\\boxed{5}"}
+{"subject": "intermediate_algebra", "idx": 61, "formatted_text": "Answer: $\\boxed{-256}$"}
+{"subject": "algebra", "idx": 231, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "geometry", "idx": 264, "formatted_text": "Answer: \\[ \\boxed{3\\frac{2}{3}} \\]"}
+{"subject": "precalculus", "idx": 224, "formatted_text": "Answer: $\\boxed{\\frac{1}{32}}$"}
+{"subject": "intermediate_algebra", "idx": 312, "formatted_text": "Answer: \\[ \\boxed{(-\u221e, 5) \u222a (5, \u221e)} \\]"}
+{"subject": "algebra", "idx": 356, "formatted_text": "Answer: $\\boxed{(-2, -\\sqrt{3}) \\cup (\\sqrt{3}, 0) \\cup (0, \\sqrt{7})}$"}
+{"subject": "algebra", "idx": 159, "formatted_text": "Answer: $\\boxed{3.21}$"}
+{"subject": "intermediate_algebra", "idx": 102, "formatted_text": "Answer: $\\boxed{(a+5)(b+2)}$"}
+{"subject": "algebra", "idx": 310, "formatted_text": "Answer: $\\boxed{70}$"}
+{"subject": "geometry", "idx": 372, "formatted_text": "Answer: \\[ \\boxed{80} \\]"}
+{"subject": "intermediate_algebra", "idx": 344, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "prealgebra", "idx": 337, "formatted_text": "Let the three consecutive integers be $n-1$, $n$, and $n+1$.  We are given that their product is 120, so we have\n\n$$(n-1)n(n+1)=120.$$  We can factor the left-hand side as\n\n$$n^3-n=120.$$  We are also given that the product of the three integers divided by their mean is 24, so we have\n\n$$\\frac{(n-1)n(n+1)}{\\frac{(n-1)+n+(n+1)}{3}}=24.$$  We can simplify the left-hand side as\n\n$$\\frac{(n-1)n(n+1)}{\\frac{3n}{3}}=24,$$ which simplifies to\n\n$$(n-1)n(n+1)=24n.$$  We can divide both sides by $n$ to get\n\n$$(n-1)(n+1)=24.$$  We can expand the left-hand side as\n\n$$n^2-1=24.$$  We can add 1 to both sides to get\n\n$$n^2=25.$$  We can take the square root of both sides to get\n\n$$n=\\pm 5.$$"}
+{"subject": "number_theory", "idx": 365, "formatted_text": "Answer: $\\boxed{15}$"}
+{"subject": "algebra", "idx": 84, "formatted_text": "Answer: $\\boxed{-8}$"}
+{"subject": "prealgebra", "idx": 281, "formatted_text": "Answer: $\\boxed{108}$"}
+{"subject": "geometry", "idx": 243, "formatted_text": "Answer: \\boxed{3}"}
+{"subject": "prealgebra", "idx": 65, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "precalculus", "idx": 64, "formatted_text": "Answer: $\\boxed{\\frac{1}{64}}$"}
+{"subject": "number_theory", "idx": 272, "formatted_text": "Answer: $\\boxed{11330}$"}
+{"subject": "number_theory", "idx": 423, "formatted_text": "Answer: $\\boxed{1245}$"}
+{"subject": "precalculus", "idx": 248, "formatted_text": "Answer: \\[ \\boxed{\\begin{pmatrix} -1 & -2 \\\\ 9 & 13 \\end{pmatrix}} \\]"}
+{"subject": "intermediate_algebra", "idx": 43, "formatted_text": "Answer: $\\boxed{90}$"}
+{"subject": "algebra", "idx": 417, "formatted_text": "Answer: $\\boxed{-1}$"}
+{"subject": "number_theory", "idx": 375, "formatted_text": "Answer: \\boxed{25}"}
+{"subject": "geometry", "idx": 123, "formatted_text": "Answer: $\\boxed{8}$"}
+{"subject": "counting_and_probability", "idx": 29, "formatted_text": "Answer: \\boxed{225}"}
+{"subject": "algebra", "idx": 122, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "intermediate_algebra", "idx": 157, "formatted_text": "Answer: $\\boxed{-\\frac{24}{5}}$"}
+{"subject": "intermediate_algebra", "idx": 355, "formatted_text": "Answer: $\\boxed{20}$"}
+{"subject": "counting_and_probability", "idx": 330, "formatted_text": "Answer: \\boxed{1440}"}
+{"subject": "prealgebra", "idx": 9, "formatted_text": "Answer: $\\boxed{46}$"}
+{"subject": "algebra", "idx": 250, "formatted_text": "Answer: $\\boxed{13}$"}
+{"subject": "prealgebra", "idx": 165, "formatted_text": "Answer: \\boxed{4/9}"}
+{"subject": "intermediate_algebra", "idx": 306, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "precalculus", "idx": 0, "formatted_text": "Answer: $\\boxed{(3, \\frac{\\pi}{2})}$"}
+{"subject": "number_theory", "idx": 271, "formatted_text": "Answer: \\boxed{1}"}
+{"subject": "algebra", "idx": 276, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "algebra", "idx": 82, "formatted_text": "To maximize the slope of the line containing points $A$ and $B$, we need to maximize the difference in the $y$-coordinates and the difference in the $x$-coordinates of the two points. \n\nThe greatest possible difference in the $x$-coordinates is $5 - 0 = 5$, and the greatest possible difference in the $y$-coordinates is $3 - 0 = 3$. \n\nTherefore, the greatest possible value of the slope of the line containing points $A$ and $B$ is $\\frac{3}{5}$, but we can also get a greater slope if we consider the points $A$ and $B$ in the opposite corners of the squares. In this case, the greatest possible difference in the $x$-coordinates is $5 - 0 = 5$, and the greatest possible difference in the $y$-coordinates is $3 - 0 = 3$, but we can also get a greater slope if we consider the points $A$ and $B$ in the opposite corners of the squares. In this case, the greatest possible difference in the $x$-coordinates is $5 - 0 = 5$, and the greatest possible difference in the $y"}
+{"subject": "algebra", "idx": 191, "formatted_text": "Answer: $\\boxed{0}$"}
+{"subject": "algebra", "idx": 347, "formatted_text": "Answer: $\\boxed{6r^2 - 4r - 24}$"}
+{"subject": "prealgebra", "idx": 473, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "prealgebra", "idx": 399, "formatted_text": "Answer: \\boxed{326.5}"}
+{"subject": "algebra", "idx": 319, "formatted_text": "Answer: $\\boxed{-128}$"}
+{"subject": "geometry", "idx": 152, "formatted_text": "Answer: $\\boxed{16}$"}
+{"subject": "prealgebra", "idx": 54, "formatted_text": "Answer: \\[ \\boxed{0.15} \\]"}
+{"subject": "intermediate_algebra", "idx": 259, "formatted_text": "Answer: $\\boxed{22}$"}
+{"subject": "algebra", "idx": 91, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "prealgebra", "idx": 256, "formatted_text": "Answer: $\\boxed{\\frac{8}{21}}$"}
+{"subject": "prealgebra", "idx": 430, "formatted_text": "Answer: $\\boxed{4.5}$"}
+{"subject": "intermediate_algebra", "idx": 1, "formatted_text": "Answer: $\\boxed{q}$"}
+{"subject": "algebra", "idx": 459, "formatted_text": "Answer: $\\boxed{41.275}$"}
+{"subject": "intermediate_algebra", "idx": 80, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "geometry", "idx": 222, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "precalculus", "idx": 431, "formatted_text": "Answer: $\\boxed{[0, \\pi^2]}$"}
+{"subject": "intermediate_algebra", "idx": 498, "formatted_text": "Answer: $\\boxed{-\\frac{1}{8}}$"}
+{"subject": "counting_and_probability", "idx": 455, "formatted_text": "Answer: \\boxed{63}"}
+{"subject": "algebra", "idx": 328, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "counting_and_probability", "idx": 404, "formatted_text": "Answer: \\boxed{3}"}
+{"subject": "counting_and_probability", "idx": 436, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "algebra", "idx": 58, "formatted_text": "Answer: $\\boxed{9901}$"}
+{"subject": "prealgebra", "idx": 5, "formatted_text": "Answer: \\boxed{126}"}
+{"subject": "prealgebra", "idx": 283, "formatted_text": "Answer: $\\boxed{0}$"}
+{"subject": "algebra", "idx": 128, "formatted_text": "Answer: \\boxed{28}"}
+{"subject": "algebra", "idx": 270, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "geometry", "idx": 239, "formatted_text": "Answer: \\boxed{5}"}
+{"subject": "prealgebra", "idx": 405, "formatted_text": "Answer: \\boxed{60}"}
+{"subject": "intermediate_algebra", "idx": 195, "formatted_text": "Answer: $\\boxed{24}$"}
+{"subject": "number_theory", "idx": 197, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "counting_and_probability", "idx": 32, "formatted_text": "Answer: \\boxed{1440}"}
+{"subject": "algebra", "idx": 305, "formatted_text": "Answer: $\\boxed{\\frac{9}{19}}$"}
+{"subject": "number_theory", "idx": 487, "formatted_text": "Answer: \\boxed{2}"}
+{"subject": "prealgebra", "idx": 458, "formatted_text": "Answer: \\boxed{35}"}
+{"subject": "intermediate_algebra", "idx": 429, "formatted_text": "Answer: $\\boxed{125}$"}
+{"subject": "intermediate_algebra", "idx": 78, "formatted_text": "Answer: $\\boxed{(1, 1)}$"}
+{"subject": "algebra", "idx": 56, "formatted_text": "Answer: \\boxed{23}"}
+{"subject": "algebra", "idx": 24, "formatted_text": "\\boxed{10}"}
+{"subject": "precalculus", "idx": 46, "formatted_text": "Answer: $\\boxed{12}$"}
+{"subject": "algebra", "idx": 252, "formatted_text": "Answer: $\\boxed{56}$"}
+{"subject": "precalculus", "idx": 260, "formatted_text": "Answer: $\\boxed{30.5}$"}
+{"subject": "number_theory", "idx": 70, "formatted_text": "Answer: $\\boxed{40_9}$"}
+{"subject": "algebra", "idx": 386, "formatted_text": "Answer: \\boxed{13}"}
+{"subject": "algebra", "idx": 427, "formatted_text": "Answer: $\\boxed{29}$"}
+{"subject": "intermediate_algebra", "idx": 204, "formatted_text": "Answer: $\\boxed{5^5}$"}
+{"subject": "precalculus", "idx": 298, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} 6 \\\\ -77 \\\\ 108 \\end{pmatrix}}$"}
+{"subject": "counting_and_probability", "idx": 219, "formatted_text": "Answer: $\\boxed{\\frac{4}{15}}$"}
+{"subject": "geometry", "idx": 299, "formatted_text": "Answer: \\boxed{44}"}
+{"subject": "intermediate_algebra", "idx": 134, "formatted_text": "Answer: $\\boxed{14}$"}
+{"subject": "algebra", "idx": 275, "formatted_text": "Answer: $\\boxed{7}$"}
+{"subject": "intermediate_algebra", "idx": 474, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "intermediate_algebra", "idx": 126, "formatted_text": "Answer: $\\boxed{-1}$"}
+{"subject": "precalculus", "idx": 492, "formatted_text": "Answer: \\[ \\boxed{y = -2x} \\]"}
+{"subject": "prealgebra", "idx": 441, "formatted_text": "Answer: \\boxed{550}"}
+{"subject": "algebra", "idx": 73, "formatted_text": "Answer: $\\boxed{\\frac{3\\sqrt{3}}{4}}$"}
+{"subject": "intermediate_algebra", "idx": 234, "formatted_text": "Answer: $\\boxed{34}$"}
+{"subject": "prealgebra", "idx": 329, "formatted_text": "Answer: \\boxed{4}"}
+{"subject": "algebra", "idx": 202, "formatted_text": "Answer: \\boxed{\\frac{5}{8}}"}
+{"subject": "precalculus", "idx": 255, "formatted_text": "To solve the equation \\(r^2 \\cos 2 \\theta = 4\\), we can use the double angle identity for cosine: \\(\\cos 2 \\theta = 1 - 2 \\sin^2 \\theta\\). \n\nSubstituting this into the equation, we get:\n\\[r^2 (1 - 2 \\sin^2 \\theta) = 4.\\]\n\nExpanding and rearranging, we get:\n\\[r^2 = 4 + 2r^2 \\sin^2 \\theta.\\]\n\nRearranging again, we get:\n\\[2r^2 \\sin^2 \\theta = r^2 - 4.\\]\n\nDividing both sides by \\(r^2\\), we get:\n\\[2 \\sin^2 \\theta = 1 - \\frac{4}{r^2}.\\]\n\nDividing both sides by 2, we get:\n\\[\\sin^2 \\theta = \\frac{1}{2} - \\frac{2}{r^2}.\\]\n\nTaking the square root of both sides, we get:\n\\[\\sin \\theta = \\pm \\sqrt{\\frac{1}{2} - \\frac{2}{r^2}}.\\"}
+{"subject": "number_theory", "idx": 335, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "geometry", "idx": 376, "formatted_text": "Answer: \\[ \\boxed{(3,3)} \\]"}
+{"subject": "intermediate_algebra", "idx": 380, "formatted_text": "Answer: $\\boxed{(-\\infty, 0) \\cup (0, 9) \\cup (9, 36)}$"}
+{"subject": "algebra", "idx": 367, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "algebra", "idx": 290, "formatted_text": "Answer: $\\boxed{\\frac{7 \\pm 5\\sqrt{7}i}{4}}$"}
+{"subject": "intermediate_algebra", "idx": 108, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "algebra", "idx": 33, "formatted_text": "Answer: $\\boxed{\\frac{59049}{1953125}}$"}
+{"subject": "number_theory", "idx": 137, "formatted_text": "Answer: \\boxed{1021_5}"}
+{"subject": "precalculus", "idx": 205, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}}$"}
+{"subject": "algebra", "idx": 161, "formatted_text": "Answer: $\\boxed{6}$"}
+{"subject": "number_theory", "idx": 482, "formatted_text": "Answer: $\\boxed{334}$"}
+{"subject": "algebra", "idx": 117, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "precalculus", "idx": 28, "formatted_text": "Answer: $\\boxed{-2 + 7i}$"}
+{"subject": "prealgebra", "idx": 166, "formatted_text": "Answer: \\[ \\boxed{\\frac{900}{7}} \\]"}
+{"subject": "number_theory", "idx": 350, "formatted_text": "Answer: \\boxed{4}"}
+{"subject": "prealgebra", "idx": 467, "formatted_text": "Answer: $\\boxed{30}$"}
+{"subject": "intermediate_algebra", "idx": 285, "formatted_text": "Answer: $\\boxed{117}$"}
+{"subject": "precalculus", "idx": 352, "formatted_text": "Answer: $\\boxed{44}$"}
+{"subject": "geometry", "idx": 499, "formatted_text": "Answer: $\\boxed{74}$"}
+{"subject": "counting_and_probability", "idx": 138, "formatted_text": "Answer: \\boxed{\\frac{1}{5}}"}
+{"subject": "algebra", "idx": 463, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "precalculus", "idx": 236, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "intermediate_algebra", "idx": 409, "formatted_text": "Answer: $\\boxed{2\\sqrt{5}}$"}
+{"subject": "intermediate_algebra", "idx": 494, "formatted_text": "Answer: $\\boxed{\\frac{3}{4}}$"}
+{"subject": "number_theory", "idx": 438, "formatted_text": "Answer: \\boxed{4}"}
+{"subject": "prealgebra", "idx": 273, "formatted_text": "$\\boxed{1250}$"}
+{"subject": "algebra", "idx": 87, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "prealgebra", "idx": 411, "formatted_text": "\\boxed{60}"}
+{"subject": "number_theory", "idx": 311, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "intermediate_algebra", "idx": 36, "formatted_text": "Answer: $\\boxed{3.17, 5, 6.83}$"}
+{"subject": "algebra", "idx": 331, "formatted_text": "Answer: $\\boxed{\\dfrac{13}{6}}$"}
+{"subject": "counting_and_probability", "idx": 349, "formatted_text": "Answer: \\boxed{1440}"}
+{"subject": "intermediate_algebra", "idx": 470, "formatted_text": "Answer: $\\boxed{\\frac{10^9}{243}}$"}
+{"subject": "intermediate_algebra", "idx": 136, "formatted_text": "Answer: \\boxed{5}"}
+{"subject": "counting_and_probability", "idx": 343, "formatted_text": "Answer: \\boxed{54,600}"}
+{"subject": "number_theory", "idx": 107, "formatted_text": "Answer: \\boxed{9}"}
+{"subject": "algebra", "idx": 181, "formatted_text": "Answer: $\\boxed{\\frac{1}{3}}$"}
+{"subject": "geometry", "idx": 189, "formatted_text": "Answer: $\\boxed{12}$"}
+{"subject": "intermediate_algebra", "idx": 83, "formatted_text": "Answer: $\\boxed{1.512}$"}
+{"subject": "number_theory", "idx": 186, "formatted_text": "Answer: \\boxed{5}"}
+{"subject": "geometry", "idx": 325, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "intermediate_algebra", "idx": 232, "formatted_text": "Answer: $\\boxed{-\\frac{1}{2}}$"}
+{"subject": "precalculus", "idx": 454, "formatted_text": "Answer: $\\boxed{y = 2x + 3}$"}
+{"subject": "prealgebra", "idx": 447, "formatted_text": "\\boxed{9}"}
+{"subject": "intermediate_algebra", "idx": 51, "formatted_text": "Answer: $\\boxed{x^5 - x^4 + x^3 - x^2 + x - 3}$"}
+{"subject": "intermediate_algebra", "idx": 478, "formatted_text": "Answer: $\\boxed{-5040i}$"}
+{"subject": "counting_and_probability", "idx": 444, "formatted_text": "Answer: $\\boxed{\\frac{1}{4}}$"}
+{"subject": "algebra", "idx": 148, "formatted_text": "Answer: $\\boxed{11}$"}
+{"subject": "algebra", "idx": 395, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "algebra", "idx": 116, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "number_theory", "idx": 338, "formatted_text": "Answer: \\boxed{2245_6}"}
+{"subject": "algebra", "idx": 23, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "number_theory", "idx": 35, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "precalculus", "idx": 360, "formatted_text": "Answer: $\\boxed{-\\frac{7}{4}}$"}
+{"subject": "prealgebra", "idx": 98, "formatted_text": "Answer: $\\boxed{2k + 2}$"}
+{"subject": "precalculus", "idx": 295, "formatted_text": "Answer: \\boxed{37}"}
+{"subject": "algebra", "idx": 185, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "algebra", "idx": 316, "formatted_text": "Answer: \\[ \\boxed{-221} \\]"}
+{"subject": "prealgebra", "idx": 321, "formatted_text": "\\boxed{10}"}
+{"subject": "algebra", "idx": 424, "formatted_text": "Answer: $\\boxed{600}$"}
+{"subject": "intermediate_algebra", "idx": 150, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "algebra", "idx": 282, "formatted_text": "Answer: \\boxed{145}"}
+{"subject": "prealgebra", "idx": 40, "formatted_text": "Answer: $\\boxed{12}$"}
+{"subject": "intermediate_algebra", "idx": 193, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "intermediate_algebra", "idx": 63, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "geometry", "idx": 274, "formatted_text": "Answer: \\boxed{18}"}
+{"subject": "prealgebra", "idx": 235, "formatted_text": "Answer: $\\boxed{\\frac{5}{9}}$"}
+{"subject": "algebra", "idx": 373, "formatted_text": "Answer: $\\boxed{1+2i}$"}
+{"subject": "algebra", "idx": 22, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "algebra", "idx": 413, "formatted_text": "Answer: $\\boxed{5r^5}$"}
+{"subject": "prealgebra", "idx": 135, "formatted_text": "Answer: \\boxed{10}"}
+{"subject": "number_theory", "idx": 309, "formatted_text": "Answer: \\boxed{12}"}
+{"subject": "number_theory", "idx": 176, "formatted_text": "Answer: $\\boxed{0.0000672}$"}
+{"subject": "number_theory", "idx": 433, "formatted_text": "Answer: \\[ \\boxed{0.35625} \\]"}
+{"subject": "algebra", "idx": 183, "formatted_text": "Answer: $\\boxed{7}$"}
+{"subject": "prealgebra", "idx": 49, "formatted_text": "Answer: $\\boxed{83}$"}
+{"subject": "intermediate_algebra", "idx": 194, "formatted_text": "Answer: $\\boxed{\\frac{1}{4}}$"}
+{"subject": "precalculus", "idx": 480, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "intermediate_algebra", "idx": 490, "formatted_text": "Answer: $\\boxed{12}$"}
+{"subject": "algebra", "idx": 172, "formatted_text": "Answer: \\boxed{350}"}
+{"subject": "algebra", "idx": 390, "formatted_text": "Answer: \\boxed{5}"}
+{"subject": "intermediate_algebra", "idx": 110, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "prealgebra", "idx": 79, "formatted_text": "Answer: \\boxed{2}"}
+{"subject": "intermediate_algebra", "idx": 464, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "algebra", "idx": 174, "formatted_text": "Answer: $\\boxed{0}$"}
+{"subject": "precalculus", "idx": 483, "formatted_text": "\\boxed{\\frac{c - a - b}{c + a + b}}"}
+{"subject": "prealgebra", "idx": 357, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "algebra", "idx": 81, "formatted_text": "Answer: \\boxed{6}"}
+{"subject": "intermediate_algebra", "idx": 412, "formatted_text": "Answer: \\[ \\boxed{412} \\]"}
+{"subject": "algebra", "idx": 388, "formatted_text": "Answer: $\\boxed{5.5}$"}
+{"subject": "number_theory", "idx": 3, "formatted_text": "To find the number of positive whole-number divisors of 196, we first need to find its prime factorization. \n\nThe prime factorization of 196 is 2^2 * 7^2.\n\nThe number of divisors of a number can be found by adding 1 to each exponent in the prime factorization and then multiplying these numbers together.\n\nFor 2^2 * 7^2, we have (2 + 1) * (2 + 1) = 3 * 3 = 9.\n\nAnswer: \\boxed{9}"}
+{"subject": "intermediate_algebra", "idx": 445, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "algebra", "idx": 414, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "counting_and_probability", "idx": 142, "formatted_text": "Answer: \\boxed{6 * 4! * 5! * 5!}"}
+{"subject": "prealgebra", "idx": 301, "formatted_text": "Answer: $\\boxed{5.5}$"}
+{"subject": "prealgebra", "idx": 229, "formatted_text": "Answer: \\boxed{90}"}
+{"subject": "algebra", "idx": 112, "formatted_text": "Answer: $\\boxed{13}$"}
+{"subject": "counting_and_probability", "idx": 214, "formatted_text": "Answer: \\boxed{115}"}
+{"subject": "geometry", "idx": 486, "formatted_text": "Answer: \\boxed{27}"}
+{"subject": "intermediate_algebra", "idx": 359, "formatted_text": "Answer: $\\boxed{8}$"}
+{"subject": "intermediate_algebra", "idx": 332, "formatted_text": "\\boxed{1}"}
+{"subject": "number_theory", "idx": 366, "formatted_text": "Answer: $\\boxed{6}$"}
+{"subject": "intermediate_algebra", "idx": 101, "formatted_text": "Answer: $\\boxed{\\frac{13^{10}+1}{13^{10}}}$."}
+{"subject": "number_theory", "idx": 287, "formatted_text": "Answer: \\boxed{1485}"}
+{"subject": "geometry", "idx": 13, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "geometry", "idx": 308, "formatted_text": "Answer: \\boxed{4 + 2 * sqrt(3)}"}
+{"subject": "algebra", "idx": 258, "formatted_text": "Answer: \\boxed{16}"}
+{"subject": "prealgebra", "idx": 119, "formatted_text": "Answer: $\\boxed{-11}$"}
+{"subject": "counting_and_probability", "idx": 111, "formatted_text": "Answer: \\boxed{210}"}
+{"subject": "algebra", "idx": 47, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "precalculus", "idx": 15, "formatted_text": "Answer: $\\boxed{\\frac{\\sqrt{2}}{2}}$"}
+{"subject": "intermediate_algebra", "idx": 16, "formatted_text": "Answer: $\\boxed{-50}$"}
+{"subject": "prealgebra", "idx": 216, "formatted_text": "Answer: \\[ \\boxed{24/7} \\]"}
+{"subject": "prealgebra", "idx": 302, "formatted_text": "Answer: \\boxed{2}"}
+{"subject": "prealgebra", "idx": 44, "formatted_text": "Answer: $\\boxed{1.25}$"}
+{"subject": "prealgebra", "idx": 279, "formatted_text": "Answer: $\\boxed{45\\pi}$"}
+{"subject": "intermediate_algebra", "idx": 456, "formatted_text": "Answer: \\[ \\boxed{-3, 2} \\]"}
+{"subject": "intermediate_algebra", "idx": 496, "formatted_text": "Answer: $\\boxed{\\dfrac{65}{169}}$"}
+{"subject": "algebra", "idx": 346, "formatted_text": "Answer: $\\boxed{66}$"}
+{"subject": "prealgebra", "idx": 52, "formatted_text": "Answer: $\\boxed{12}$"}
+{"subject": "number_theory", "idx": 377, "formatted_text": "Answer: \\boxed{4}"}
+{"subject": "number_theory", "idx": 71, "formatted_text": "Answer: $\\boxed{5232_{8}}$"}
+{"subject": "intermediate_algebra", "idx": 114, "formatted_text": "Answer: $\\boxed{-5}$"}
+{"subject": "algebra", "idx": 125, "formatted_text": "Answer: $\\boxed{-3}$"}
+{"subject": "number_theory", "idx": 140, "formatted_text": "Answer: $\\boxed{7}$"}
+{"subject": "prealgebra", "idx": 379, "formatted_text": "Answer: \\boxed{12}"}
+{"subject": "number_theory", "idx": 12, "formatted_text": "Answer: \\boxed{0}"}
+{"subject": "intermediate_algebra", "idx": 57, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "intermediate_algebra", "idx": 327, "formatted_text": "Answer: $\\boxed{230}$"}
+{"subject": "precalculus", "idx": 164, "formatted_text": "Answer: $\\boxed{4 \\sin 100^\\circ + \\cos^2 100^\\circ}$"}
+{"subject": "algebra", "idx": 383, "formatted_text": "Answer: $\\boxed{(-\\infty, -4] \\cup [5, \\infty)}$"}
+{"subject": "geometry", "idx": 45, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "precalculus", "idx": 156, "formatted_text": "Answer: $\\boxed{90}$"}
+{"subject": "precalculus", "idx": 53, "formatted_text": "Answer: $\\boxed{-\\frac{\\pi}{6}}$"}
+{"subject": "geometry", "idx": 72, "formatted_text": "Let's denote the radius of the sphere as r. The volume of a sphere is given by V = (4/3)\u03c0r\u00b3 and the surface area is given by A = 4\u03c0r\u00b2. We are given that V = A, so we can set up the equation:\n\n(4/3)\u03c0r\u00b3 = 4\u03c0r\u00b2\n\nDividing both sides by \u03c0r\u00b2, we get:\n\n(4/3)r = 4\n\nMultiplying both sides by 3/4, we get:\n\nr = 3"}
+{"subject": "algebra", "idx": 315, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "number_theory", "idx": 209, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "precalculus", "idx": 74, "formatted_text": "Answer: \\[ \\boxed{\\csc x \\sec x \\cos 2x} \\]"}
+{"subject": "intermediate_algebra", "idx": 333, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "number_theory", "idx": 403, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "number_theory", "idx": 415, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "counting_and_probability", "idx": 92, "formatted_text": "Answer: $\\boxed{\\frac{224}{6250}}$"}
+{"subject": "algebra", "idx": 215, "formatted_text": "Answer: $\\boxed{0}$"}
+{"subject": "number_theory", "idx": 479, "formatted_text": "Answer:  \\boxed{14848}"}
+{"subject": "prealgebra", "idx": 59, "formatted_text": "Answer: \\boxed{14}"}
+{"subject": "geometry", "idx": 368, "formatted_text": "Answer: \\boxed{24}"}
+{"subject": "algebra", "idx": 163, "formatted_text": "Answer: $\\boxed{-\\frac{899}{25}}$"}
+{"subject": "prealgebra", "idx": 210, "formatted_text": "Answer: $\\boxed{18}$"}
+{"subject": "counting_and_probability", "idx": 251, "formatted_text": "Answer: \\boxed{216}"}
+{"subject": "algebra", "idx": 443, "formatted_text": "Answer: $\\boxed{45}$"}
+{"subject": "geometry", "idx": 320, "formatted_text": "Answer: $\\boxed{\\frac{24}{25}}$"}
+{"subject": "intermediate_algebra", "idx": 289, "formatted_text": "Answer: $\\boxed{16}$"}
+{"subject": "geometry", "idx": 389, "formatted_text": "Answer: $\\boxed{\\frac{3}{5}}$"}
+{"subject": "precalculus", "idx": 7, "formatted_text": "Answer: $\\boxed{98.3}$"}
+{"subject": "number_theory", "idx": 462, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "number_theory", "idx": 249, "formatted_text": "Answer: $\\boxed{21}$"}
+{"subject": "precalculus", "idx": 228, "formatted_text": "Answer: \\[ \\boxed{an\\ ellipsoid} \\]"}
+{"subject": "intermediate_algebra", "idx": 245, "formatted_text": "Answer: $\\boxed{-6}$"}
+{"subject": "prealgebra", "idx": 211, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "geometry", "idx": 129, "formatted_text": "Answer: \\boxed{480/17}"}
+{"subject": "prealgebra", "idx": 162, "formatted_text": "Answer: $\\boxed{\\frac{49}{100}}$"}

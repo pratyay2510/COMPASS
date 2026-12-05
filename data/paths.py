@@ -65,6 +65,13 @@ VENV_LLAMA = "path to your llama venv (requirements.txt)"
 VENV_QWEN3 = "path to your qwen3 venv (requirements-qwen3.txt)"
 VENV_GEMMA4 = "path to your gemma-4 venv (requirements-gemma4.txt)"
 
+# To keep your values out of git, put the same assignments in
+# data/paths_local.py (git-ignored) instead; they override the ones above.
+_LOCAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "paths_local.py")
+if os.path.exists(_LOCAL):
+    with open(_LOCAL, encoding="utf-8") as _f:
+        exec(_f.read())
+
 # =============================================================================
 # 2. Dataset layout under DATASETS_ROOT (edit only if yours differs; an
 #    absolute path exported under the name wins, e.g. HARP_JSONL=/x/HARP.jsonl)

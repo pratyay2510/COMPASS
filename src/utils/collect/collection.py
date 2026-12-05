@@ -147,7 +147,7 @@ def _print_collection_summary(csv_path: str, max_new_tokens: int) -> None:
     print(f"Total collected: {len(rows)} | truncated at max_new_tokens={max_new_tokens}: "
           f"{int(trunc.sum())} ({trunc.mean():.1%})")
     # the one convention: correct / ALL rows; truncated rows count by their
-    # label (2026-09-01 -- graded on partial text, formatter OR may lift them)
+    # label  (graded on partial text, formatter OR may lift them)
     print(f"Model accuracy (all rows; truncated graded on partial text): "
           f"{correct.mean():.4f}")
 

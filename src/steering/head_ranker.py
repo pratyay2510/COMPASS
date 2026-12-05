@@ -1,73 +1,49 @@
 #!/usr/bin/env python3
-"""Rank heads by how much their steering vector promotes reasoning, in token space.
+"""Rank attention heads by the logit-space attribution score (Eq. 9), and write
+the correctness direction of every head.
 
-Motivation. Probe validation accuracy has failed twice as a selection criterion:
-inside layers 20-27 the top-8 by val_acc produced no more helps than eight
-RANDOM heads (136 vs 141), and two draws of the same collection picked top-8
-sets overlapping in 3 heads while differing by 7.5 pp of steering effect. The
-ranking is noise-dominated -- 1024 heads spread over a range narrower than one
-standard error of the estimate. It needs replacing, not tuning.
+THE SCORE. The target is the first-token contrast between the pool rows the
+model answered correctly and those it answered incorrectly, both under the
+standard prompt (src/steering/elicitation_target.py):
 
-This module ranks by causal effect on the output distribution instead, which is
-possible because the mechanism turned out to be legible. Reading the injected
-vector through the unembedding shows the winning head (L31H26, 28.8% of the
-set's dose) promotes ' To', 'To', ' Since', ' Rather' and suppresses ' $', ' £'
--- the opening tokens of a worked solution against those of a bare numeric
-answer. The steered generations begin "To find the total cost, we need to..."
-verbatim. So the intervention works by promoting one token at one position.
+    delta_p = p(first token | correct) - p(first token | incorrect)     (vocab,)
 
-THE SCORE. Let p_cot and p_direct be the first-token distributions of the
-generations that reasoned (>5 words) and those that answered directly, measured
-from sweeps already on disk -- no hand-picked token list. Their difference is
-the logit shift we want, so pull it back into the residual stream through the
-unembedding,
+Pulled back into the residual stream through the unembedding U,
 
-    u = (p_cot - p_direct) @ U            (d_model,)
+    u = delta_p @ U                                                     (d_model,)
 
-and score head h by the logit shift its injection delivers through the head's
-own output projection,
+and head h is scored by the logit shift its steering vector delivers through
+the head's own output projection:
 
-    delta_h = W_O^h (sigma_h theta_h)     the vector added at alpha=1
-    score_h = <u, delta_h>                signed, dose-weighted
-    cos_h   = score_h / (||u|| ||delta_h||)     dose-free
+    delta_h = W_O^h (sigma_h theta_h)       the vector added at alpha = 1
+    score_h = <u, delta_h>                  signed, dose-weighted
+    cos_h   = score_h / (||u|| ||delta_h||) dose-free
 
-score is what to rank by for steering (a head that points the right way but
-transmits nothing is useless); cos isolates direction from magnitude.
+theta_h is the head's unit correctness direction (mean activation of correct
+rows minus mean of incorrect rows) and sigma_h the std of the pool's
+activations along it, computed exactly as the steering driver computes them.
 
-THE FINAL-NORM GAIN IS DELIBERATELY LEFT OUT (2026-08-27). The exact
-first-order readout is <u, g * delta_h> with g the final RMSNorm gain -- a
-diagonal reweighting of the residual stream. Measured on the four selections
-the pipeline uses (llama gsm8k E30-31, llama MATH-train E29-31, qwen3 gsm8k
-E34-35, qwen3 MATH-calib E34-35), dropping g left three of the four top-8 sets
-identical and moved two rank-7/8 heads on the fourth -- slots a bootstrap over
-the training rows could not pin down with g in place either (P(top-8) =
-0.62/0.95), between heads mutually orthogonal in residual space. The g-free
-score is the simpler statement of the same criterion -- "project the head's
-write onto the unembedded target" -- so it is the one used. Selections made
-before this date were ranked with g; the measurement is docs/gain-ablation.md.
+This is a direct-path measure: it credits a head for the logit shift its
+output produces if nothing downstream changes it. That is nearly exact in the
+last layers and increasingly optimistic earlier, which is why heads are taken
+as the top K inside a late layer band rather than as a global top K. The bands
+are derived from the model's own score profile (src/steering/operating_point.py).
 
-CAVEAT -- this is a DIRECT-PATH measure. It credits a head for the logit shift
-its output produces if nothing downstream touches it. That is nearly exact at
-layer 31 and increasingly optimistic earlier, where the delta still has many
-layers to pass through. Expect the ranking to over-credit early layers, and
-keep the band restriction rather than trusting a raw global top-K. Layers 20-27
-underperformed by a factor of six empirically, which no direct-path score can
-see.
+Outputs: heads.sh (the top-K heads of each band, shell-sourceable),
+directions.npz (the direction of every head) and elicit_scores.npz (score, cos,
+norm, u). CPU only; W_O and the unembedding are read straight from the
+checkpoint shards in the local model cache.
 
-Run (CPU, a few minutes; needs W_O + lm_head from the local model cache):
   python3 -m src.steering.head_ranker \
-      --probe_report <.../outcome_standard> \
-      --exp1_train_collection <.../train_standard> \
-      --gen_dir <.../steering_headsL28_31> \
-      --bands 28-31 26-31 --K 8
+      --exp1_train_collection <pool collection> --target_npz <elicit_target.npz> \
+      --model_name <hub id> --K 8 --bands auto \
+      --heads_out heads.sh --directions_out directions.npz --out_npz elicit_scores.npz
 """
 
 from __future__ import annotations
 
 import argparse
-import collections
 import csv
-import glob
 import json
 import os
 from pathlib import Path
@@ -77,8 +53,6 @@ import numpy as np
 
 from src.core import common, io
 from src.steering import operating_point, resume, steering_driver
-
-COT_MIN_WORDS = 5          # "reasoned" = more than this many words
 
 # --------------------------------------------------------------------------
 # Reading W_O straight out of the checkpoint (no model materialised)
@@ -221,49 +195,6 @@ def load_unembedding(model_name: str) -> Tuple[np.ndarray, np.ndarray]:
     return tensor(key), tensor(f"{prefix}norm.weight")
 
 
-def elicitation_target(gen_dir: str, tokenizer, vocab: int) -> Tuple[np.ndarray, Dict]:
-    """u-space target: first-token distribution of reasoned minus direct answers.
-
-    Measured from every gen_*.jsonl in gen_dir except the control runs -- those
-    steer random heads or random directions, so their generations do not
-    describe what successful elicitation looks like.
-    """
-    cot, direct = collections.Counter(), collections.Counter()
-    for path in sorted(glob.glob(os.path.join(gen_dir, "gen_*.jsonl"))):
-        if "rand" in os.path.basename(path):
-            continue
-        with open(path) as f:
-            for line in f:
-                text = json.loads(line)["generated_text"]
-                if not text.strip():
-                    continue
-                ids = tokenizer(text, add_special_tokens=False)["input_ids"]
-                if not ids:
-                    continue
-                bucket = cot if len(text.split()) > COT_MIN_WORDS else direct
-                bucket[ids[0]] += 1
-    if not cot or not direct:
-        raise SystemExit(f"{gen_dir} has no {'reasoned' if not cot else 'direct'} "
-                         "generations -- point --gen_dir at a finished alpha sweep")
-
-    def dist(counter: collections.Counter) -> np.ndarray:
-        v = np.zeros(vocab, dtype=np.float32)
-        total = sum(counter.values())
-        for tid, n in counter.items():
-            v[tid] = n / total
-        return v
-
-    p_cot, p_direct = dist(cot), dist(direct)
-    info = {
-        "n_cot": sum(cot.values()), "n_direct": sum(direct.values()),
-        "top_cot": [(tokenizer.decode([i]), float(p_cot[i]))
-                    for i in np.argsort(-p_cot)[:6]],
-        "top_direct": [(tokenizer.decode([i]), float(p_direct[i]))
-                       for i in np.argsort(-p_direct)[:6]],
-    }
-    return p_cot - p_direct, info
-
-
 def score_heads(u: np.ndarray, com: np.ndarray, tuning: np.ndarray,
                 model_name: str, num_layers: int, num_heads: int,
                 ) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
@@ -348,24 +279,19 @@ def run(args: argparse.Namespace) -> None:
                             "the elicitation ranking")
 
     # Skip only when these exact inputs already produced these exact outputs.
-    # File existence alone is not evidence: a directions.npz says nothing about
-    # which target, which probe fit or which direction built it.
     outputs = [os.path.basename(p) for p in
                (args.directions_out, args.heads_out, args.out_npz) if p]
     out_dir = (os.path.dirname(os.path.abspath(args.directions_out))
                if args.directions_out else None)
-    # `readout` names the score formula. Stamps written before 2026-08-27 lack
-    # it, so a selection ranked with the final-norm gain is never mistaken for
-    # a current one and gets re-ranked on the next run.
     sig = resume.signature(
-        [p for p in (args.target_npz, args.exclude_rows_file,
+        [p for p in (args.target_npz, args.exclude_rows_file, args.fit_rows_file,
                      os.path.join(args.exp1_train_collection, "ground_truth.csv")) if p],
         model_name=args.model_name, direction_mode="com",
         K=args.K, bands=list(args.bands), elbow_frac=args.elbow_frac,
-        gen_dir=args.gen_dir, readout="u.delta")
+        gen_dir=None, readout="u.delta")
     if out_dir and not args.force and resume.is_current(out_dir, sig, outputs,
                                                         name="elicit_stamp.json"):
-        print(f"elicit is current for this target, probe fit and direction — "
+        print(f"elicit is current for this target and pool — "
               f"skipping ({out_dir})")
         return
 
@@ -375,26 +301,16 @@ def run(args: argparse.Namespace) -> None:
     tokenizer = AutoTokenizer.from_pretrained(args.model_name, use_fast=True,
                                               cache_dir=cache_dir)
 
-    # --- the target: either a prompt-pair npz, or counted from generations ---
-    if args.target_npz:
-        z = np.load(args.target_npz, allow_pickle=True)
-        delta_p = z["delta_p"]
-        print(f"outcome target from {args.target_npz}")
-        print(f"  {int(z['n_prompts'])} prompts, agg={str(z['agg'])}, "
-              f"correct vs incorrect under {str(z['direct_mode'])}")
-        for key, label in (("p_reason", "correct"), ("p_direct", "incorrect")):
-            p = z[key]
-            print(f"  {label:6} opens with: " + ", ".join(
-                f"{tokenizer.decode([int(t)])!r} {p[t]:.3f}" for t in np.argsort(-p)[:6]))
-    elif args.gen_dir:
-        delta_p, info = elicitation_target(args.gen_dir, tokenizer, U.shape[0])
-        print(f"elicitation target from {args.gen_dir}")
-        print(f"  {info['n_cot']} reasoned / {info['n_direct']} direct generations")
-        print("  reasoned opens with:", [(repr(t), round(p, 3)) for t, p in info["top_cot"]])
-        print("  direct   opens with:", [(repr(t), round(p, 3)) for t, p in info["top_direct"]])
-    else:
-        raise SystemExit("need --target_npz (from src.steering.elicitation_target) "
-                         "or --gen_dir (a finished steering sweep)")
+    # --- the target: correct-minus-incorrect first-token contrast ---
+    z = np.load(args.target_npz, allow_pickle=True)
+    delta_p = z["delta_p"]
+    print(f"outcome target from {args.target_npz}")
+    print(f"  {int(z['n_prompts'])} prompts, agg={str(z['agg'])}, "
+          f"correct vs incorrect under {str(z['direct_mode'])}")
+    for key, label in (("p_reason", "correct"), ("p_direct", "incorrect")):
+        p = z[key]
+        print(f"  {label:6} opens with: " + ", ".join(
+            f"{tokenizer.decode([int(t)])!r} {p[t]:.3f}" for t in np.argsort(-p)[:6]))
     u = delta_p @ U
     print(f"  ||u|| = {np.linalg.norm(u):.4f}")
 
@@ -407,14 +323,18 @@ def run(args: argparse.Namespace) -> None:
     if args.exclude_rows_file:
         exclude = {(r["subject"], str(r["idx"]))
                    for r in csv.DictReader(open(args.exclude_rows_file, encoding="utf-8"))}
+    # A pool manifest names the rows of this collection the direction is
+    # fitted on; every other row is left out.
+    if args.fit_rows_file:
+        with open(args.fit_rows_file, encoding="utf-8") as f:
+            keep = {(str(s), str(i)) for s, i in json.load(f)["rows"]}
+        exclude = {(r["subject"], str(r["idx"]))
+                   for r in io.load_ground_truth(args.exp1_train_collection)} - keep
     X, y, _ = io.load_head_collection(args.exp1_train_collection, exp4,
                                       balanced_only=False, drop_truncated=True,
                                       exclude_keys=exclude)
-    # The one direction this run ranks and writes: com, keyed by the name
-    # steering_driver's --direction looks up. com is a difference of two class
-    # means over every labelled row of the pool -- it needs labels, not a
-    # fitted probe, and no class balancing (each class mean is its own
-    # average). The per-head logistic probes were removed on 2026-08-28.
+    # The direction: a difference of two class means over the labelled pool
+    # rows.
     bank: Dict[str, np.ndarray] = {}
     cfg = common.text_config(
         AutoConfig.from_pretrained(args.model_name, cache_dir=cache_dir))
@@ -481,13 +401,8 @@ def run(args: argparse.Namespace) -> None:
 
     if args.directions_out:
         os.makedirs(os.path.dirname(os.path.abspath(args.directions_out)), exist_ok=True)
-        # com under its own key, named exactly as steering_driver's --direction
-        # spells it (get_directions). Written unconditionally: the elicit
-        # stage is gated on this file's existence.
-        #
-        # val_accs is an all-NaN PLACEHOLDER kept only because
-        # build_layer_vectors takes num_layers from its shape; this pipeline
-        # always names its heads explicitly.
+        # val_accs is an all-NaN placeholder: the steering driver takes the
+        # layer count from its shape.
         payload = {f"{name}_directions": vec.reshape(num_layers * num_heads, -1)
                    for name, vec in bank.items()}
         np.savez(args.directions_out,
@@ -534,14 +449,14 @@ def main() -> None:
                    help="(subject, idx) CSV of rows to leave OUT of the com fit: "
                         "the scan hold-out, when the scan rows come from the "
                         "fitting pool itself (run_compass SCAN_ROWS_CSV)")
+    p.add_argument("--fit_rows_file", default=None,
+                   help="a pool manifest (data/<dataset>_<family>calib.json): fit the "
+                        "direction on the rows it names and no others")
     p.add_argument("--exp1_train_collection", required=True)
     p.add_argument("--exp4_train_collection", default=None)
-    p.add_argument("--target_npz", default=None,
-                   help="from src.steering.elicitation_target -- the prompt-pair "
-                        "target. Preferred: needs no generations and no labels.")
-    p.add_argument("--gen_dir", default=None,
-                   help="alternative to --target_npz: a finished steering sweep, "
-                        "whose generations are split into reasoned/direct by length")
+    p.add_argument("--target_npz", required=True,
+                   help="from src.steering.elicitation_target: the first-token "
+                        "contrast between the pool's correct and incorrect rows")
     p.add_argument("--model_name", default="meta-llama/Llama-3.1-8B-Instruct")
     p.add_argument("--K", type=int, default=8)
     p.add_argument("--bands", nargs="+", default=["auto"],

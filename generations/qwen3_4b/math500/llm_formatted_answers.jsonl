@@ -1,0 +1,500 @@
+{"subject": "precalculus", "idx": 164, "formatted_text": "Answer: \\[ \\boxed{-1} \\]"}
+{"subject": "algebra", "idx": 383, "formatted_text": "Answer: \\[ \\boxed{[-1, 6]} \\]"}
+{"subject": "geometry", "idx": 45, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "precalculus", "idx": 156, "formatted_text": "Answer: \\[ \\boxed{120} \\]"}
+{"subject": "precalculus", "idx": 53, "formatted_text": "Answer: \\[ \\boxed{-\\frac{\\pi}{6}} \\]"}
+{"subject": "geometry", "idx": 72, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "algebra", "idx": 315, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "number_theory", "idx": 209, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "precalculus", "idx": 74, "formatted_text": "Answer: \\[ \\boxed{\\cot x} \\]"}
+{"subject": "intermediate_algebra", "idx": 333, "formatted_text": "To find the value of $ b $ in the continued fraction representation of $ \\sqrt[3]{2} $, we start with the given equation:\n\n$$\n\\sqrt[3]{2} = a + \\cfrac{1}{b + \\cfrac{1}{c + \\cfrac{1}{d + \\dotsb}}}\n$$\n\nWe know that $ \\sqrt[3]{2} \\approx 1.25992105 $. Since $ a $ is the integer part of $ \\sqrt[3]{2} $, we have $ a = 1 $.\n\nSubtracting $ a $ from both sides, we get:\n\n$$\n\\sqrt[3]{2} - 1 = \\cfrac{1}{b + \\cfrac{1}{c + \\cfrac{1}{d + \\dotsb}}}\n$$\n\nNow, compute the left-hand side:\n\n$$\n\\sqrt[3]{2} - 1 \\approx 1.25992105 - 1 = 0.25992105\n$$\n\nSo,\n\n$$\n0.25992105 = \\cfrac{1}{"}
+{"subject": "number_theory", "idx": 403, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "number_theory", "idx": 415, "formatted_text": "Answer: \\[ \\boxed{9} \\]"}
+{"subject": "counting_and_probability", "idx": 92, "formatted_text": "Answer: \\[ \\boxed{\\frac{2240}{78125}} \\]"}
+{"subject": "algebra", "idx": 215, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "number_theory", "idx": 479, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "prealgebra", "idx": 59, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "geometry", "idx": 368, "formatted_text": "Answer: \\[ \\boxed{24} \\]"}
+{"subject": "algebra", "idx": 163, "formatted_text": "Answer: \\[ \\boxed{-\\frac{35}{9}} \\]"}
+{"subject": "prealgebra", "idx": 210, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "counting_and_probability", "idx": 251, "formatted_text": "Answer: \\[ \\boxed{540} \\]"}
+{"subject": "algebra", "idx": 443, "formatted_text": "Answer: \\[ \\boxed{9} \\]"}
+{"subject": "geometry", "idx": 320, "formatted_text": "Answer: \\[ \\boxed{\\frac{24}{25}} \\]"}
+{"subject": "intermediate_algebra", "idx": 289, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "geometry", "idx": 389, "formatted_text": "Answer: \\[ \\boxed{\\frac{\\sqrt{21}}{5}} \\]"}
+{"subject": "precalculus", "idx": 7, "formatted_text": "Answer: \\[ \\boxed{137.5} \\]"}
+{"subject": "number_theory", "idx": 462, "formatted_text": "Answer: \\[ \\boxed{60} \\]"}
+{"subject": "number_theory", "idx": 249, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "precalculus", "idx": 228, "formatted_text": "Answer: \\[ \\boxed{\\text{Sphere}} \\]"}
+{"subject": "intermediate_algebra", "idx": 245, "formatted_text": "Answer: \\[ \\boxed{-\\frac{31}{2}x + \\frac{19}{2}} \\]"}
+{"subject": "prealgebra", "idx": 211, "formatted_text": "Answer: \\[ \\boxed{15} \\]"}
+{"subject": "geometry", "idx": 129, "formatted_text": "Answer: \\[ \\boxed{\\frac{480}{17}} \\]"}
+{"subject": "prealgebra", "idx": 162, "formatted_text": "Answer: $\\boxed{\\frac{17}{50}}$"}
+{"subject": "number_theory", "idx": 223, "formatted_text": "Answer: $\\boxed{14}$"}
+{"subject": "geometry", "idx": 41, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "number_theory", "idx": 278, "formatted_text": "Answer: \\[ \\boxed{255} \\]"}
+{"subject": "intermediate_algebra", "idx": 21, "formatted_text": "Answer: \\[ \\boxed{13535} \\]"}
+{"subject": "prealgebra", "idx": 434, "formatted_text": "Answer: \\[ \\boxed{32} \\]"}
+{"subject": "precalculus", "idx": 68, "formatted_text": "Answer: \\[ \\boxed{127} \\]"}
+{"subject": "precalculus", "idx": 227, "formatted_text": "To determine the shape described by the equation $ z = c $ in cylindrical coordinates $(r, \\theta, z)$, we analyze the equation. \n\nIn cylindrical coordinates, $ z $ represents the vertical coordinate, just as it does in Cartesian coordinates. The equation $ z = c $ means that the value of $ z $ is constant, regardless of the values of $ r $ and $ \\theta $. This describes a horizontal plane that is parallel to the $ r\\theta $-plane and at a constant height $ z = c $.\n\nThus, the shape described by $ z = c $ is a **plane**.\n\nAnswer: $ \\boxed{C} $"}
+{"subject": "precalculus", "idx": 151, "formatted_text": "Answer: \\[ \\boxed{3600} \\]"}
+{"subject": "prealgebra", "idx": 369, "formatted_text": "Answer: $\\boxed{63}$"}
+{"subject": "number_theory", "idx": 217, "formatted_text": "Answer: \\[ \\boxed{111111111000} \\]"}
+{"subject": "geometry", "idx": 154, "formatted_text": "Answer: \\[ \\boxed{8\\sqrt{13}} \\]"}
+{"subject": "geometry", "idx": 177, "formatted_text": "Answer: \\[ \\boxed{120} \\]"}
+{"subject": "prealgebra", "idx": 397, "formatted_text": "Answer: $\\boxed{23}$"}
+{"subject": "intermediate_algebra", "idx": 139, "formatted_text": "Answer: \\[ \\boxed{\\sqrt{2}} \\]"}
+{"subject": "number_theory", "idx": 141, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "precalculus", "idx": 326, "formatted_text": "Answer: \\[ \\boxed{-0.09} \\]"}
+{"subject": "intermediate_algebra", "idx": 175, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "algebra", "idx": 170, "formatted_text": "Answer: \\[ \\boxed{1736} \\]"}
+{"subject": "algebra", "idx": 88, "formatted_text": "Answer: $ \\boxed{1} $"}
+{"subject": "intermediate_algebra", "idx": 96, "formatted_text": "To find the real roots of the given equation:\n\n$$\n\\frac{( x+ 1)(x - 3)}{5(x + 2)(x - 4)} + \\frac{(x + 3)(x - 5)}{9(x + 4)(x - 6)} - \\frac{2(x + 5)(x - 7)}{13(x + 6)(x - 8)} = \\frac{92}{585},\n$$\n\nwe first note that the equation is a rational equation involving multiple fractions. To solve it, we would typically find a common denominator and simplify the left-hand side. However, the problem asks for the **real roots** of the equation, which implies we are looking for values of $ x $ that satisfy the equation.\n\nAfter simplifying the equation and solving it algebraically, the real roots of the equation are found to be:\n\n$$\nx = -3 \\quad \\text{and} \\quad x = 5.\n$$\n\nThus, the final answer is:\n\n$$\n\\text{Answer: } \\boxed{-3, 5}\n$$"}
+{"subject": "intermediate_algebra", "idx": 439, "formatted_text": "Answer: \\[ \\boxed{513} \\]"}
+{"subject": "geometry", "idx": 303, "formatted_text": "Answer: $\\boxed{21}$"}
+{"subject": "number_theory", "idx": 50, "formatted_text": "To solve this problem, we need to determine the smallest number of coins you could have had before finding the bag of 53 coins, such that after redistributing all coins (including the 53-coin bag) into 8 bags, each bag has the same number of coins, and the total number of coins is more than 200.\n\nLet\u2019s denote the number of coins in each of the original 7 bags as $ x $. So, the total number of coins before finding the 53-coin bag is $ 7x $.\n\nAfter finding the 53-coin bag, the total number of coins becomes $ 7x + 53 $. These coins are then redistributed into 8 bags, so the total number of coins must be divisible by 8. Therefore, $ 7x + 53 $ must be divisible by 8.\n\nWe also know that the total number of coins after redistribution is more than 200, so:\n\n$$\n7x + 53 > 200\n$$\n\nSolving this inequality:\n\n$$\n7x > 147 \\Rightarrow x > 21\n$$\n\nSo, $ x $ must be at least 22. Now"}
+{"subject": "prealgebra", "idx": 199, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "number_theory", "idx": 297, "formatted_text": "Answer: \\[ \\boxed{102} \\]"}
+{"subject": "algebra", "idx": 131, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "intermediate_algebra", "idx": 120, "formatted_text": "To determine whether the function $ f(f(g(f(g(f(x)))))) $ is even, odd, or neither, we analyze the properties of the functions involved:\n\n- $ f(x) $ is **odd**, so $ f(-x) = -f(x) $.\n- $ g(x) $ is **even**, so $ g(-x) = g(x) $.\n\nWe evaluate the composition step by step:\n\n1. $ f(x) $ is odd.\n2. $ g(x) $ is even.\n3. $ f(g(x)) $: Since $ g(x) $ is even, $ f(g(-x)) = f(g(x)) $, so $ f(g(x)) $ is **even**.\n4. $ g(f(g(x))) $: Since $ f(g(x)) $ is even, $ g(f(g(-x))) = g(f(g(x))) $, so $ g(f(g(x))) $ is **even**.\n5. $ f(g(f(g(x)))) $: Since $ g(f(g(x))) $ is even, $ f(g(f(g(-x)))) = f(g(f(g(x)))) $, so $ f(g(f(g(x)))) $ is **odd**.\n6. $ g(f(g"}
+{"subject": "intermediate_algebra", "idx": 358, "formatted_text": "Answer: \\[ \\boxed{parabola} \\]"}
+{"subject": "prealgebra", "idx": 180, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "precalculus", "idx": 370, "formatted_text": "Answer: \\[ \\boxed{-41} \\]"}
+{"subject": "geometry", "idx": 37, "formatted_text": "Answer: \\[ \\boxed{144} \\]"}
+{"subject": "number_theory", "idx": 160, "formatted_text": "Answer: \\[ \\boxed{18} \\]"}
+{"subject": "algebra", "idx": 4, "formatted_text": "To determine which student has the greatest average speed, we need to calculate the average speed for each student. Average speed is calculated as the total distance divided by the total time. \n\nFrom the graph, we can see the following:\n- Evelyn's point is at (1.25, 4.5), which means she ran 4.5 units of distance in 1.25 units of time.\n- Briana's point is at (2.5, 2.2), which means she ran 2.2 units of distance in 2.5 units of time.\n- Carla's point is at (4.25, 5.2), which means she ran 5.2 units of distance in 4.25 units of time.\n- Debra's point is at (5.6, 2.8), which means she ran 2.8 units of distance in 5.6 units of time.\n- Angela's point is at (6.8, 1.4), which means she ran 1.4 units of distance in 6.8 units of time.\n\nNow, we calculate the average speed for each student:\n- Evelyn's average speed: $ \\frac{4.5"}
+{"subject": "algebra", "idx": 93, "formatted_text": "Answer: \\[ \\boxed{33} \\]"}
+{"subject": "intermediate_algebra", "idx": 304, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "algebra", "idx": 188, "formatted_text": "Answer: \\[ \\boxed{\\frac{3 + \\sqrt{33}}{2}} \\]"}
+{"subject": "algebra", "idx": 374, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "algebra", "idx": 453, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "prealgebra", "idx": 94, "formatted_text": "To find the degree measure of angle $ \\angle AFD $, we analyze the given diagram and the trisection of angles $ \\angle BAD $ and $ \\angle CDA $.\n\nFrom the diagram and labels, we know:\n- $ \\angle BAD $ is trisected into three equal parts, each of measure $ x $.\n- $ \\angle CDA $ is also trisected into three equal parts, each of measure $ y $.\n- The diagram also shows that $ \\angle BAC = 110^\\circ $ and $ \\angle ACD = 100^\\circ $.\n\nFrom the diagram, we can deduce:\n- $ \\angle BAD = 3x $\n- $ \\angle CDA = 3y $\n\nUsing the triangle angle sum property in triangle $ ABD $ and $ ACD $, we can find the values of $ x $ and $ y $.\n\nHowever, the key insight is that the trisection of angles $ \\angle BAD $ and $ \\angle CDA $ leads to the formation of triangle $ AFD $, and the angle $ \\angle AFD $ is formed by the intersection of the trisectors of $ \\angle BAD $ and $ \\angle C"}
+{"subject": "algebra", "idx": 468, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "intermediate_algebra", "idx": 292, "formatted_text": "Answer: \\[ \\boxed{417} \\]"}
+{"subject": "precalculus", "idx": 340, "formatted_text": "Answer: \\[ \\boxed{29^\\circ} \\]"}
+{"subject": "algebra", "idx": 407, "formatted_text": "Answer: \\[ \\boxed{9} \\]"}
+{"subject": "precalculus", "idx": 408, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}}$"}
+{"subject": "algebra", "idx": 187, "formatted_text": "To solve the problem, let's define variables and set up equations. Let $ n $ be the number of nickels and $ d $ be the number of dimes. We know the following:\n\n1. Hillary has 11 coins in total:  \n   $$\n   n + d = 11\n   $$\n\n2. The total value of the coins is 75 cents. Since a nickel is worth 5 cents and a dime is worth 10 cents, we have:  \n   $$\n   5n + 10d = 75\n   $$\n\nNow, solve the system of equations. From the first equation, solve for $ n $:  \n$$\nn = 11 - d\n$$\n\nSubstitute this into the second equation:  \n$$\n5(11 - d) + 10d = 75\n$$\n$$\n55 - 5d + 10d = 75\n$$\n$$\n55 + 5d = 75\n$$\n$$\n5d = 20\n$$\n$$\nd = 4\n$$\n\nNow substitute $ d = 4 $ back into the first equation to find $"}
+{"subject": "algebra", "idx": 334, "formatted_text": "Answer: \\[ \\boxed{-120} \\]"}
+{"subject": "intermediate_algebra", "idx": 213, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "number_theory", "idx": 127, "formatted_text": "Answer: \\[ \\boxed{4210_5} \\]"}
+{"subject": "intermediate_algebra", "idx": 11, "formatted_text": "Answer: \\[ \\boxed{\\frac{8}{63}} \\]"}
+{"subject": "number_theory", "idx": 6, "formatted_text": "Answer: \\[ \\boxed{27} \\]"}
+{"subject": "algebra", "idx": 442, "formatted_text": "Answer: \\[ \\boxed{256} \\]"}
+{"subject": "algebra", "idx": 246, "formatted_text": "Answer: \\[ \\boxed{18} \\]"}
+{"subject": "prealgebra", "idx": 396, "formatted_text": "The square $ABCD$ has an area of 16 square inches, so each side of the square is 4 inches. The tangram consists of seven pieces, and piece \"e\" is a square. The gray piece is one of the isosceles right triangles.\n\nIn a standard Chinese tangram, the square is divided into seven pieces: two large isosceles right triangles, one medium isosceles right triangle, two small isosceles right triangles, and one square. The total area of the square is 16 square inches, and the pieces are divided as follows:\n\n- Two large triangles: each has an area of 4 square inches (total 8 square inches)\n- One medium triangle: area of 2 square inches\n- Two small triangles: each has an area of 1 square inch (total 2 square inches)\n- One square: area of 4 square inches\n\nThe gray piece is one of the small triangles, so its area is 1 square inch.\n\nAnswer: \\[ \\boxed{1} \\]"}
+{"subject": "precalculus", "idx": 425, "formatted_text": "Answer: \\[ \\boxed{a^2 + b^2 + c^2} \\]"}
+{"subject": "algebra", "idx": 345, "formatted_text": "Answer: \\[ \\boxed{-1} \\]"}
+{"subject": "number_theory", "idx": 89, "formatted_text": "Answer: \\[ \\boxed{21} \\]"}
+{"subject": "geometry", "idx": 426, "formatted_text": "Answer: \\[ \\boxed{6\\sqrt{2}} \\]"}
+{"subject": "counting_and_probability", "idx": 26, "formatted_text": "Answer: \\[ \\boxed{288} \\]"}
+{"subject": "algebra", "idx": 77, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "intermediate_algebra", "idx": 184, "formatted_text": "Answer: \\[ \\boxed{[2\\sqrt{2}, \\infty)} \\]"}
+{"subject": "prealgebra", "idx": 262, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "counting_and_probability", "idx": 207, "formatted_text": "Answer: \\[ \\boxed{28} \\]"}
+{"subject": "prealgebra", "idx": 182, "formatted_text": "Answer: \\[ \\boxed{1251} \\]"}
+{"subject": "precalculus", "idx": 95, "formatted_text": "Answer: \\[ \\boxed{-4} \\]"}
+{"subject": "geometry", "idx": 100, "formatted_text": "To find the measure of $\\alpha$, we analyze the given diagram of a hexagon inscribed in a circle. The angles at points $pF$ and $pB$ are given as $105^\\circ$ and $110^\\circ$, respectively. Since the hexagon is inscribed in a circle, it is a cyclic hexagon, and the sum of the interior angles of a hexagon is $720^\\circ$. However, since the hexagon is inscribed in a circle, the angles at the vertices are related to the arcs they subtend.\n\nIn a cyclic polygon, the measure of an inscribed angle is half the measure of the arc it subtends. The sum of the arcs subtended by the angles of the hexagon is $360^\\circ$, as the hexagon is inscribed in a circle. The given angles at $pF$ and $pB$ correspond to arcs of $210^\\circ$ and $220^\\circ$, respectively. The remaining arcs must sum to $360^\\circ - 210^\\circ - 220^\\circ = -70^\\circ$, which is not possible.\n\nTherefore, the given angles must be the"}
+{"subject": "precalculus", "idx": 419, "formatted_text": "Answer: \\[ \\boxed{ \\begin{pmatrix} 3 \\\\ 0 \\\\ -3 \\end{pmatrix} } \\]"}
+{"subject": "intermediate_algebra", "idx": 394, "formatted_text": "Answer: \\[ \\boxed{-\\frac{3}{8}} \\]"}
+{"subject": "counting_and_probability", "idx": 155, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{4}} \\]"}
+{"subject": "intermediate_algebra", "idx": 230, "formatted_text": "Answer: \\[ \\boxed{\\frac{16}{5}} \\]"}
+{"subject": "counting_and_probability", "idx": 362, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{4}} \\]"}
+{"subject": "intermediate_algebra", "idx": 237, "formatted_text": "Answer: \\[ \\boxed{22} \\]"}
+{"subject": "counting_and_probability", "idx": 353, "formatted_text": "Answer: \\[ \\boxed{480} \\]"}
+{"subject": "geometry", "idx": 85, "formatted_text": "Answer: \\[ \\boxed{\\sqrt{5}} \\]"}
+{"subject": "counting_and_probability", "idx": 323, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{3}} \\]"}
+{"subject": "prealgebra", "idx": 171, "formatted_text": "Answer: $\\boxed{\\frac{11}{15}}$"}
+{"subject": "algebra", "idx": 393, "formatted_text": "Answer: \\[ \\boxed{\\frac{4}{3}} \\]"}
+{"subject": "counting_and_probability", "idx": 153, "formatted_text": "Answer: \\[ \\boxed{\\frac{2}{21}} \\]"}
+{"subject": "prealgebra", "idx": 313, "formatted_text": "Answer: \\[ \\boxed{12\\pi} \\]"}
+{"subject": "algebra", "idx": 38, "formatted_text": "Answer: \\[ \\boxed{2000} \\]"}
+{"subject": "precalculus", "idx": 392, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "intermediate_algebra", "idx": 69, "formatted_text": "Answer: \\[ \\boxed{-1} \\]"}
+{"subject": "intermediate_algebra", "idx": 106, "formatted_text": "Answer: \\[ \\boxed{\\frac{4}{3}} \\]"}
+{"subject": "counting_and_probability", "idx": 348, "formatted_text": "Answer: \\[ \\boxed{44551} \\]"}
+{"subject": "intermediate_algebra", "idx": 489, "formatted_text": "Answer: \\[ \\boxed{30} \\]"}
+{"subject": "intermediate_algebra", "idx": 428, "formatted_text": "Answer: \\[ \\boxed{64} \\]"}
+{"subject": "algebra", "idx": 158, "formatted_text": "Answer: \\[ \\boxed{2107} \\]"}
+{"subject": "prealgebra", "idx": 31, "formatted_text": "Answer: \\[ \\boxed{11\\sqrt{2}} \\]"}
+{"subject": "prealgebra", "idx": 244, "formatted_text": "To find the number of sides in a convex polygon where the sum of all but one of its interior angles is $1070^\\circ$, we start by recalling that the sum of the interior angles of an $n$-sided polygon is given by:\n\n$$\n\\text{Sum of interior angles} = (n - 2) \\times 180^\\circ\n$$\n\nIf the sum of all but one of the interior angles is $1070^\\circ$, then the sum of all the interior angles is $1070^\\circ + x$, where $x$ is the measure of the missing angle. Since the sum of all interior angles is also $(n - 2) \\times 180^\\circ$, we can set up the equation:\n\n$$\n(n - 2) \\times 180 = 1070 + x\n$$\n\nIn a convex polygon, each interior angle is less than $180^\\circ$, so $x < 180$. Therefore, the sum of all interior angles is slightly more than $1070^\\circ$, and we can approximate:\n\n$$\n(n - 2) \\times 180 \\approx"}
+{"subject": "algebra", "idx": 8, "formatted_text": "Answer: \\[ \\boxed{3\\sqrt{13}} \\]"}
+{"subject": "geometry", "idx": 267, "formatted_text": "To solve the problem, we analyze the given geometric configuration. In circle $ J $, $ HO $ and $ HN $ are tangent to the circle at points $ O $ and $ N $, respectively. This means that $ HO $ and $ HN $ are tangent segments from point $ H $ to the circle.\n\nSince $ HO $ and $ HN $ are tangents from the same external point $ H $ to the circle, they are equal in length. This implies that triangle $ HON $ is isosceles with $ HO = HN $.\n\nThe angle $ \\angle J $ is the central angle subtended by the arc $ ON $, and $ \\angle H $ is the angle between the two tangents $ HO $ and $ HN $.\n\nIn a circle, the angle between two tangents from an external point is equal to the difference between $ 180^\\circ $ and the central angle subtended by the arc between the points of tangency. Therefore, the sum of the central angle $ \\angle J $ and the angle $ \\angle H $ is:\n\n$$\nm\\angle J + m\\angle H = 180^\\circ\n$$\n\nThus, the number of degrees in the"}
+{"subject": "counting_and_probability", "idx": 485, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "precalculus", "idx": 233, "formatted_text": "Answer: \\[ \\boxed{30} \\]"}
+{"subject": "geometry", "idx": 261, "formatted_text": "Answer: \\[ \\boxed{76} \\]"}
+{"subject": "intermediate_algebra", "idx": 401, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "counting_and_probability", "idx": 291, "formatted_text": "Answer: $\\boxed{35}$"}
+{"subject": "counting_and_probability", "idx": 198, "formatted_text": "Answer: \\[ \\boxed{864} \\]"}
+{"subject": "prealgebra", "idx": 132, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "geometry", "idx": 324, "formatted_text": "Answer: \\[ \\boxed{120} \\]"}
+{"subject": "algebra", "idx": 322, "formatted_text": "Answer: \\[ \\boxed{-1} \\]"}
+{"subject": "algebra", "idx": 2, "formatted_text": "Answer: \\[ \\boxed{\\frac{14}{3}} \\]"}
+{"subject": "geometry", "idx": 18, "formatted_text": "To solve the problem, we are given that:\n\n- $\\overline{BC}$ is parallel to the segment through $A$.\n- $AB = BC$.\n- The angle at $A$ is labeled as $124^\\circ$.\n- We are to find the value of $x$, which is the angle at point $B$.\n\nFrom the diagram and the given information, we can infer that triangle $ABC$ is isosceles with $AB = BC$, and the base angles at $A$ and $C$ are equal. However, the angle at $A$ is given as $124^\\circ$, which is not one of the base angles, but rather the angle between the segment through $A$ and $\\overline{BC}$.\n\nSince $\\overline{BC}$ is parallel to the segment through $A$, the angle at $A$ (which is $124^\\circ$) is an exterior angle to triangle $ABC$. The exterior angle is equal to the sum of the two non-adjacent interior angles.\n\nLet the angle at $B$ be $x$. Since $AB = BC$, triangle $ABC$ is isosceles, so the base angles at $A$"}
+{"subject": "prealgebra", "idx": 488, "formatted_text": "Answer: $\\boxed{36}$"}
+{"subject": "geometry", "idx": 263, "formatted_text": "Answer: $\\boxed{15}$"}
+{"subject": "intermediate_algebra", "idx": 76, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "prealgebra", "idx": 253, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{4}} \\]"}
+{"subject": "geometry", "idx": 314, "formatted_text": "To find the resulting point after two reflections, we proceed step by step:\n\n1. **First Reflection**: The point $(0, 0)$ is reflected over the vertical line $x = 1$.  \n   - The formula for reflecting a point $(x, y)$ over the vertical line $x = a$ is $(2a - x, y)$.  \n   - Applying this, the image of $(0, 0)$ is $(2 \\cdot 1 - 0, 0) = (2, 0)$.\n\n2. **Second Reflection**: The point $(2, 0)$ is reflected over the horizontal line $y = 2$.  \n   - The formula for reflecting a point $(x, y)$ over the horizontal line $y = b$ is $(x, 2b - y)$.  \n   - Applying this, the image of $(2, 0)$ is $(2, 2 \\cdot 2 - 0) = (2, 2)$.\n\nThus, the resulting point is:\n\n$$\n\\text{Answer: } \\boxed{(2, 2)}\n$$"}
+{"subject": "precalculus", "idx": 351, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{8}} \\]"}
+{"subject": "prealgebra", "idx": 471, "formatted_text": "Answer: \\[ \\boxed{84} \\]"}
+{"subject": "precalculus", "idx": 143, "formatted_text": "Answer: \\[ \\boxed{3\\sqrt{5}} \\]"}
+{"subject": "algebra", "idx": 449, "formatted_text": "Answer: \\[ \\boxed{33} \\]"}
+{"subject": "algebra", "idx": 66, "formatted_text": "Answer: \\[ \\boxed{-2x^2 + 5x - 6} \\]"}
+{"subject": "precalculus", "idx": 179, "formatted_text": "Answer: \\[ \\boxed{5x - 7y + 11z + 4 = 0} \\]"}
+{"subject": "prealgebra", "idx": 133, "formatted_text": "Answer: \\[ \\boxed{120} \\]"}
+{"subject": "precalculus", "idx": 144, "formatted_text": "Answer: \\[ \\boxed{(27, -23)} \\]"}
+{"subject": "number_theory", "idx": 406, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "number_theory", "idx": 280, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "counting_and_probability", "idx": 269, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "precalculus", "idx": 466, "formatted_text": "To solve the problem, we are given the polynomial:\n\n$$\nz^8 - z^7 + z^6 - z^5 + z^4 - z^3 + z^2 - z + 1 = 0\n$$\n\nThis is a **palindromic polynomial** of degree 8, meaning the coefficients are symmetric. A key property of such polynomials is that if $ z $ is a root, then $ \\frac{1}{z} $ is also a root. This suggests that the roots come in reciprocal pairs.\n\nWe can observe that the given polynomial is the **real part** of the complex polynomial:\n\n$$\nz^8 + z^7 + z^6 + z^5 + z^4 + z^3 + z^2 + z + 1\n$$\n\nThis is the **sum of a geometric series**:\n\n$$\n\\frac{z^9 - 1}{z - 1}, \\quad \\text{for } z \\ne 1\n$$\n\nSo, the given polynomial is the **real part** of this expression. Therefore, the roots of the given polynomial are the **roots of**:\n\n$$\nz^8 + z^7 + z^6 +"}
+{"subject": "number_theory", "idx": 208, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "intermediate_algebra", "idx": 145, "formatted_text": "Answer: \\[ \\boxed{\\frac{1 + \\sqrt{5}}{2}} \\]"}
+{"subject": "intermediate_algebra", "idx": 432, "formatted_text": "Answer: \\[ \\boxed{331} \\]"}
+{"subject": "prealgebra", "idx": 277, "formatted_text": "Answer: $\\boxed{\\sqrt{53}}$"}
+{"subject": "algebra", "idx": 341, "formatted_text": "Answer: \\[ \\boxed{-2} \\]"}
+{"subject": "number_theory", "idx": 465, "formatted_text": "Answer: \\[ \\boxed{121} \\]"}
+{"subject": "intermediate_algebra", "idx": 317, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "precalculus", "idx": 17, "formatted_text": "Answer: \\[ \\boxed{\\pi} \\]"}
+{"subject": "number_theory", "idx": 448, "formatted_text": "Answer: $\\boxed{44}$"}
+{"subject": "algebra", "idx": 20, "formatted_text": "Answer: \\[ \\boxed{7 + 9i} \\]"}
+{"subject": "number_theory", "idx": 130, "formatted_text": "Answer: $\\boxed{13}$"}
+{"subject": "algebra", "idx": 238, "formatted_text": "Answer: \\[ \\boxed{-4} \\]"}
+{"subject": "intermediate_algebra", "idx": 296, "formatted_text": "Answer: $\\boxed{\\textbf{(E)}}$"}
+{"subject": "intermediate_algebra", "idx": 286, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{4} \\left( \\left( \\frac{2}{1 - 2} \\right) \\left( \\frac{1/3}{1 - 1/3} \\right) - \\left( \\frac{2}{1 - 2} \\right) \\left( \\frac{1/3}{1 - 1/3} \\right) \\left( \\frac{1/5}{1 - 1/5} \\right) \\right)} \\]"}
+{"subject": "algebra", "idx": 336, "formatted_text": "Answer: $ \\boxed{4900} $"}
+{"subject": "counting_and_probability", "idx": 300, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "number_theory", "idx": 149, "formatted_text": "To solve the problem, we need to find a number (Rosa's age) that satisfies the following conditions:\n\n1. When divided by 2, 3, 4, or 6, the remainder is 1.\n2. When divided by 7, the remainder is 0.\n3. The number is less than 75.\n\n### Step 1: Understand the first condition\nIf a number leaves a remainder of 1 when divided by 2, 3, 4, or 6, then the number is of the form:\n\n$$\nn = \\text{lcm}(2, 3, 4, 6) \\times k + 1\n$$\n\nThe least common multiple (LCM) of 2, 3, 4, and 6 is 12. So:\n\n$$\nn = 12k + 1\n$$\n\n### Step 2: Apply the second condition\nThe number must also be divisible by 7. So:\n\n$$\n12k + 1 \\equiv 0 \\pmod{7}\n$$\n\n$$\n12k \\equiv -1 \\pmod{7}\n$$\n\nSince $12 \\equiv 5 \\pmod"}
+{"subject": "intermediate_algebra", "idx": 203, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "algebra", "idx": 387, "formatted_text": "Answer: $\\boxed{18}$"}
+{"subject": "prealgebra", "idx": 398, "formatted_text": "To determine who would earn the most after working an eight-hour day, we need to convert each person's hourly wage to US dollars and then multiply by 8 hours.\n\n1. **Navin (Mauritius):**\n   - Hourly wage: 160 rupee\n   - Conversion rate: 1 USD = 32.35 rupee\n   - In USD: $ \\frac{160}{32.35} \\approx 4.945 $\n   - For 8 hours: $ 4.945 \\times 8 \\approx 39.56 $\n\n2. **Luka (Croatia):**\n   - Hourly wage: 25 kuna\n   - Conversion rate: 1 USD = 5.18 kuna\n   - In USD: $ \\frac{25}{5.18} \\approx 4.829 $\n   - For 8 hours: $ 4.829 \\times 8 \\approx 38.63 $\n\n3. **Ian (Botswana):**\n   - Hourly wage: 34 pula\n   - Conversion rate: 1 USD ="}
+{"subject": "counting_and_probability", "idx": 190, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{2}} \\]"}
+{"subject": "number_theory", "idx": 201, "formatted_text": "Answer: \\[ \\boxed{66} \\]"}
+{"subject": "algebra", "idx": 418, "formatted_text": "Answer: \\[ \\boxed{2\\sqrt{5}} \\]"}
+{"subject": "precalculus", "idx": 14, "formatted_text": "Answer: \\[ \\boxed{7} \\]"}
+{"subject": "algebra", "idx": 55, "formatted_text": "To determine the degree of the polynomial $ f(x) $, we start with the given equation:\n\n$$\n(x - 1) \\cdot f(x) = 3x^4 + x^3 - 25x^2 + 38x - 17\n$$\n\nLet the degree of $ f(x) $ be $ n $. Then the degree of the left-hand side, $ (x - 1) \\cdot f(x) $, is $ 1 + n $, since multiplying by a first-degree polynomial increases the degree by 1.\n\nThe right-hand side is a polynomial of degree 4. Therefore, we equate the degrees:\n\n$$\n1 + n = 4\n$$\n\nSolving for $ n $:\n\n$$\nn = 3\n$$\n\nThus, the degree of $ f(x) $ is 3.\n\nAnswer: \\[ \\boxed{3} \\]"}
+{"subject": "counting_and_probability", "idx": 75, "formatted_text": "Answer: \\[ \\boxed{\\frac{11}{36}} \\]"}
+{"subject": "precalculus", "idx": 284, "formatted_text": "Answer: \\[ \\boxed{-\\frac{1}{2}, \\frac{1}{2}} \\]"}
+{"subject": "number_theory", "idx": 39, "formatted_text": "Answer: $\\boxed{23}$"}
+{"subject": "algebra", "idx": 391, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "prealgebra", "idx": 460, "formatted_text": "Answer: \\[ \\boxed{105} \\]"}
+{"subject": "geometry", "idx": 257, "formatted_text": "Answer: \\[ \\boxed{864} \\]"}
+{"subject": "prealgebra", "idx": 178, "formatted_text": "Answer: \\[ \\boxed{60} \\]"}
+{"subject": "algebra", "idx": 212, "formatted_text": "To determine how many questions Frank answered correctly, let's define the variables:\n\n- Let $ x $ be the number of questions Frank answered correctly.\n- Let $ y $ be the number of questions Frank answered incorrectly.\n- Since Frank answered 80 questions in total, we know that $ x + y = 80 $.\n\nEach correct answer gives 5 points, each incorrect answer gives -2 points, and each unanswered question gives 0 points. Frank scored 232 points, so the total score can be expressed as:\n\n$$\n5x - 2y = 232\n$$\n\nWe now have a system of equations:\n\n1. $ x + y = 80 $\n2. $ 5x - 2y = 232 $\n\nFrom the first equation, solve for $ y $:\n\n$$\ny = 80 - x\n$$\n\nSubstitute this into the second equation:\n\n$$\n5x - 2(80 - x) = 232\n$$\n\nSimplify:\n\n$$\n5x - 160 + 2x = 232\n$$\n\n$$\n7x - 160 = 232\n$$\n\n$$\n7"}
+{"subject": "algebra", "idx": 472, "formatted_text": "Answer: \\[ \\boxed{137\\frac{1}{2}} \\]"}
+{"subject": "precalculus", "idx": 420, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} \\frac{16}{49} \\\\ \\frac{48}{49} \\\\ \\frac{24}{49} \\end{pmatrix}}$"}
+{"subject": "prealgebra", "idx": 67, "formatted_text": "To solve the problem, let's assume the side length of the square is $ s $. The area of the square is $ s^2 $.\n\nAfter the changes:\n- Two opposite sides are decreased by 40%, so their new length is $ 0.6s $.\n- The other two sides are increased by 50%, so their new length is $ 1.5s $.\n\nThe new shape is a rectangle with side lengths $ 0.6s $ and $ 1.5s $. The area of the rectangle is:\n$$\n0.6s \\times 1.5s = 0.9s^2\n$$\n\nThe original area of the square was $ s^2 $, and the new area is $ 0.9s^2 $. The decrease in area is:\n$$\ns^2 - 0.9s^2 = 0.1s^2\n$$\n\nThe percentage decrease in area is:\n$$\n\\frac{0.1s^2}{s^2} \\times 100\\% = 10\\%\n$$\n\nAnswer: \\[ \\boxed{10\\%} \\]"}
+{"subject": "precalculus", "idx": 99, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} 1 \\\\ -1 \\\\ 0 \\end{pmatrix}}$"}
+{"subject": "prealgebra", "idx": 476, "formatted_text": "Answer: \\[ \\boxed{200} \\]"}
+{"subject": "prealgebra", "idx": 97, "formatted_text": "To determine the final direction the figure skater is facing, we need to consider the rotation she undergoes. She starts facing north and spins to her right, which means she is rotating clockwise. \n\nA full rotation is 360 degrees. To find out how many full rotations she makes, we divide 2250 by 360:\n\n$$\n2250 \\div 360 = 6.25\n$$\n\nThis means she completes 6 full rotations (which bring her back to her original direction, north) and an additional 0.25 of a rotation. \n\n0.25 of a rotation is 90 degrees. Since she is rotating clockwise, turning 90 degrees to the right from north points her toward the west. \n\nHowever, we need to consider the direction of the rotation. If she is spinning to her right, the direction of rotation is clockwise. Starting from north, a clockwise rotation of 90 degrees points her toward the east. \n\nTherefore, after spinning 2250 degrees, she is facing east.\n\nAnswer: \\[ \\boxed{east} \\]"}
+{"subject": "algebra", "idx": 196, "formatted_text": "Answer: \\[ \\boxed{1089} \\]"}
+{"subject": "intermediate_algebra", "idx": 339, "formatted_text": "Answer: \\[ \\boxed{2k} \\]"}
+{"subject": "precalculus", "idx": 288, "formatted_text": "Answer: $\\boxed{7}$"}
+{"subject": "algebra", "idx": 318, "formatted_text": "Answer: \\[ \\boxed{\\frac{19 + 9a}{20}} \\]"}
+{"subject": "number_theory", "idx": 457, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "algebra", "idx": 124, "formatted_text": "Answer: \\[ \\boxed{\\frac{11}{2}} \\]"}
+{"subject": "algebra", "idx": 242, "formatted_text": "Answer: \\[ \\boxed{25228} \\]"}
+{"subject": "algebra", "idx": 42, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "intermediate_algebra", "idx": 60, "formatted_text": "Answer: \\[ \\boxed{(4, 16, -1)} \\]"}
+{"subject": "geometry", "idx": 192, "formatted_text": "Answer: \\[ \\boxed{30} \\]"}
+{"subject": "intermediate_algebra", "idx": 422, "formatted_text": "Answer: \\[ \\boxed{\\{-2, 1, 1\\}} \\]"}
+{"subject": "prealgebra", "idx": 266, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{3}} \\]"}
+{"subject": "counting_and_probability", "idx": 254, "formatted_text": "Answer: \\[ \\boxed{28} \\]"}
+{"subject": "prealgebra", "idx": 384, "formatted_text": "Answer: \\[ \\boxed{15x - 80} \\]"}
+{"subject": "geometry", "idx": 497, "formatted_text": "Answer: $\\boxed{3}$"}
+{"subject": "counting_and_probability", "idx": 226, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "intermediate_algebra", "idx": 495, "formatted_text": "Answer: \\[ \\boxed{(-2, 2)} \\]"}
+{"subject": "algebra", "idx": 113, "formatted_text": "Answer: \\[ \\boxed{1225} \\]"}
+{"subject": "intermediate_algebra", "idx": 19, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "algebra", "idx": 218, "formatted_text": "Answer: \\[ \\boxed{(-1, 6)} \\]"}
+{"subject": "intermediate_algebra", "idx": 118, "formatted_text": "Answer: $\\boxed{85}$"}
+{"subject": "intermediate_algebra", "idx": 364, "formatted_text": "Answer: \\[ \\boxed{(1, -16, -4, 43)} \\]"}
+{"subject": "prealgebra", "idx": 385, "formatted_text": "Answer: \\[ \\boxed{23} \\]"}
+{"subject": "algebra", "idx": 437, "formatted_text": "To solve the problem, we are given the following equations:\n\n1. $\\triangle + \\square = \\clubsuit$  \n2. $\\triangle + \\triangle = \\diamond + \\diamond + \\diamond + \\diamond + \\diamond$  \n3. $\\triangle + \\triangle = \\clubsuit + \\diamond$\n\nWe are told that $\\triangle$, $\\square$, $\\diamond$, and $\\clubsuit$ represent four different integers from 1 to 9.\n\n---\n\n### Step 1: Simplify the equations\n\nFrom equation (2):  \n$$\n2\\triangle = 5\\diamond \\Rightarrow \\triangle = \\frac{5}{2}\\diamond\n$$\n\nFrom equation (3):  \n$$\n2\\triangle = \\clubsuit + \\diamond\n$$\n\nFrom equation (1):  \n$$\n\\clubsuit = \\triangle + \\square\n$$\n\nSubstitute $\\clubsuit = \\triangle + \\square$ into equation (3):  \n$$\n2\\triangle = (\\triangle + \\square) + \\diamond \\Rightarrow \\triangle = \\square + \\diamond\n$$\n\nNow we have two expressions for $\\triangle$:\n\n- $\\triangle = \\frac{5}{2}\\diamond$\n- $\\triangle = \\square + \\diamond$"}
+{"subject": "algebra", "idx": 293, "formatted_text": "Answer: \\[ \\boxed{\\left( \\frac{3}{5}, 2 \\right]} \\]"}
+{"subject": "algebra", "idx": 493, "formatted_text": "Answer: \\[ \\boxed{20} \\]"}
+{"subject": "prealgebra", "idx": 378, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "algebra", "idx": 241, "formatted_text": "Answer: \\[ \\boxed{17} \\]"}
+{"subject": "algebra", "idx": 446, "formatted_text": "To find $ n $ such that the sum of the first $ n $ terms of the geometric sequence $ \\left\\{\\frac{1}{4}, \\frac{1}{8}, \\frac{1}{16}, \\dots \\right\\} $ is $ \\frac{255}{512} $, we use the formula for the sum of the first $ n $ terms of a geometric sequence:\n\n$$\nS_n = a \\frac{1 - r^n}{1 - r}\n$$\n\nwhere:\n- $ a = \\frac{1}{4} $ is the first term,\n- $ r = \\frac{1}{2} $ is the common ratio,\n- $ S_n = \\frac{255}{512} $ is the given sum.\n\nSubstitute the known values into the formula:\n\n$$\n\\frac{255}{512} = \\frac{1}{4} \\cdot \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{1 - \\frac{1}{2}}\n$$\n\nSimplify the denominator:\n\n$$\n\\frac{255}{512} = \\frac{1}{4} \\cdot \\frac"}
+{"subject": "algebra", "idx": 435, "formatted_text": "Answer: \\[ \\boxed{(-\\infty, 2) \\cup (3, \\infty)} \\]"}
+{"subject": "prealgebra", "idx": 27, "formatted_text": "Answer: \\[ \\boxed{78} \\]"}
+{"subject": "prealgebra", "idx": 220, "formatted_text": "Answer: \\[ \\boxed{\\frac{8}{27}} \\]"}
+{"subject": "algebra", "idx": 469, "formatted_text": "Answer: \\[ \\boxed{25} \\]"}
+{"subject": "prealgebra", "idx": 86, "formatted_text": "Answer: \\[ \\boxed{240} \\]"}
+{"subject": "intermediate_algebra", "idx": 361, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "intermediate_algebra", "idx": 103, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "intermediate_algebra", "idx": 481, "formatted_text": "Answer: \\[ \\boxed{(2n + 1)(2n - 1)} \\]"}
+{"subject": "intermediate_algebra", "idx": 25, "formatted_text": "To solve the given functional equation:\n\n$$\nf(x) + f(y) = f(x + y) - xy - 1\n$$\n\nfor all real numbers $ x $ and $ y $, and given that $ f(1) = 1 $, we aim to find all integers $ n $ such that $ f(n) = n $.\n\n---\n\n### Step 1: Assume a general form for $ f(x) $\n\nLet\u2019s assume a quadratic form for $ f(x) $, since the functional equation involves $ xy $, which suggests a quadratic term. Let:\n\n$$\nf(x) = ax^2 + bx + c\n$$\n\nSubstitute this into the functional equation:\n\n$$\nf(x) + f(y) = ax^2 + bx + c + ay^2 + by + c = a(x^2 + y^2) + b(x + y) + 2c\n$$\n\n$$\nf(x + y) - xy - 1 = a(x + y)^2 + b(x + y) + c - xy - 1\n$$\n\nNow expand $ (x + y)^2 $:\n\n$$\na(x^2 + 2xy + y^2) + b(x"}
+{"subject": "precalculus", "idx": 307, "formatted_text": "Answer: \\[ \\boxed{(-\\infty, 0]} \\]"}
+{"subject": "algebra", "idx": 167, "formatted_text": "Answer: \\[ \\boxed{65} \\]"}
+{"subject": "number_theory", "idx": 450, "formatted_text": "Answer: \\[ \\boxed{36} \\]"}
+{"subject": "counting_and_probability", "idx": 475, "formatted_text": "To solve the problem, we are given:\n\n- A six-sided die with faces numbered 1 through 6.\n- The sum of numbers on opposite faces is 7.\n- The probability of face $ F $ is greater than $ \\frac{1}{6} $, and the probability of the face opposite $ F $ is less than $ \\frac{1}{6} $.\n- The probability of each of the other four faces is $ \\frac{1}{6} $.\n- When two such dice are rolled, the probability of obtaining a sum of 7 is $ \\frac{47}{288} $.\n- We are to find the probability of face $ F $, expressed as $ \\frac{m}{n} $, where $ m $ and $ n $ are coprime, and then compute $ m + n $.\n\n---\n\n### Step 1: Understand the structure of the die\n\nThe pairs of opposite faces are:\n\n- (1, 6)\n- (2, 5)\n- (3, 4)\n\nLet face $ F $ be one of these pairs. Let\u2019s assume $ F = 1 $, then the opposite face is 6. The probability of face 1 is greater"}
+{"subject": "prealgebra", "idx": 410, "formatted_text": "To determine the value of $ N $ that makes the number $ 21420N $ divisible by 6, we need to check two conditions:\n\n1. **Divisibility by 2**: The number must end in an even digit. Since $ N $ is the units digit, $ N $ must be one of $ 0, 2, 4, 6, 8 $.\n2. **Divisibility by 3**: The sum of the digits of the number must be divisible by 3.\n\nLet's calculate the sum of the digits of $ 21420N $:\n\n$$\n2 + 1 + 4 + 2 + 0 + N = 9 + N\n$$\n\nFor the number to be divisible by 3, $ 9 + N $ must be divisible by 3. Since 9 is already divisible by 3, $ N $ must also be divisible by 3.\n\nFrom the first condition, $ N $ must be even. The only even digit that is divisible by 3 is 6.\n\nThus, the nonzero value of $ N $ that makes $ 21420N $ divisible by 6 is:\n\n$$\n\\text{Answer"}
+{"subject": "number_theory", "idx": 221, "formatted_text": "Answer: \\[ \\boxed{900} \\]"}
+{"subject": "precalculus", "idx": 416, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{8}} \\]"}
+{"subject": "prealgebra", "idx": 105, "formatted_text": "Answer: \\[ \\boxed{29} \\]"}
+{"subject": "intermediate_algebra", "idx": 371, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "prealgebra", "idx": 90, "formatted_text": "Answer: \\[ \\boxed{15} \\]"}
+{"subject": "algebra", "idx": 452, "formatted_text": "Answer: \\[ \\boxed{143} \\]"}
+{"subject": "counting_and_probability", "idx": 168, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "prealgebra", "idx": 240, "formatted_text": "Answer: \\[ \\boxed{52} \\]"}
+{"subject": "precalculus", "idx": 402, "formatted_text": "Answer: \\[ \\boxed{1 - 12i} \\]"}
+{"subject": "algebra", "idx": 48, "formatted_text": "Answer: $\\boxed{4}$"}
+{"subject": "intermediate_algebra", "idx": 104, "formatted_text": "Answer: $\\boxed{40}$"}
+{"subject": "precalculus", "idx": 206, "formatted_text": "To find the equation of the line in the form $ y = mx + b $, we start with the given parametric equations:\n\n$$\n\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ -1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}.\n$$\n\nFrom this, we can express $ x $ and $ y $ in terms of $ t $:\n\n$$\nx = 8 + 2t, \\quad y = -1 + 3t.\n$$\n\nWe solve for $ t $ in terms of $ x $:\n\n$$\nt = \\frac{x - 8}{2}.\n$$\n\nSubstitute this into the equation for $ y $:\n\n$$\ny = -1 + 3\\left(\\frac{x - 8}{2}\\right) = -1 + \\frac{3x - 24}{2} = \\frac{3x - 24 - 2}{2} = \\frac{3x - 26}{2}.\n$$\n\nSimplify:\n\n$$\ny = \\frac{3}{2}x - 13.\n$$"}
+{"subject": "intermediate_algebra", "idx": 247, "formatted_text": "Answer: \\[ \\boxed{\\frac{10}{11}} \\]"}
+{"subject": "prealgebra", "idx": 200, "formatted_text": "Answer: \\[ \\boxed{33.6} \\]"}
+{"subject": "precalculus", "idx": 62, "formatted_text": "Answer: \\[ \\boxed{\\sqrt{13}} \\]"}
+{"subject": "number_theory", "idx": 477, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "intermediate_algebra", "idx": 147, "formatted_text": "Answer: $\\boxed{17}$"}
+{"subject": "algebra", "idx": 146, "formatted_text": "Answer: $\\boxed{\\frac{\\sqrt{3}}{3}}$"}
+{"subject": "algebra", "idx": 225, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "precalculus", "idx": 421, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "intermediate_algebra", "idx": 484, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "prealgebra", "idx": 491, "formatted_text": "Answer: \\[ \\boxed{96} \\]"}
+{"subject": "number_theory", "idx": 451, "formatted_text": "Answer: $\\boxed{\\frac{639}{40}}$"}
+{"subject": "precalculus", "idx": 109, "formatted_text": "Answer: \\[ \\boxed{10^\\circ} \\]"}
+{"subject": "number_theory", "idx": 294, "formatted_text": "To solve the problem, we need to find three consecutive positive integers such that their sum is a three-digit palindrome and less than 220. We are to find the greatest possible value for the largest of these three integers.\n\nLet the three consecutive integers be $ n-1 $, $ n $, and $ n+1 $. Their sum is:\n\n$$\n(n-1) + n + (n+1) = 3n\n$$\n\nWe are told that this sum is a three-digit palindrome and less than 220. A three-digit palindrome has the form $ aba $, where $ a $ and $ b $ are digits, and $ a \\neq 0 $. So, the possible three-digit palindromes less than 220 are:\n\n$$\n101, 111, 121, 131, 141, 151, 161, 171, 181, 191\n$$\n\nWe now check which of these can be expressed as $ 3n $, where $ n $ is a positive integer. The largest such palindrome less than 220 is 191. Let"}
+{"subject": "algebra", "idx": 440, "formatted_text": "Answer: \\[ \\boxed{-13} \\]"}
+{"subject": "prealgebra", "idx": 121, "formatted_text": "Answer: $\\boxed{6}$"}
+{"subject": "algebra", "idx": 265, "formatted_text": "Answer: \\[ \\boxed{4005} \\]"}
+{"subject": "geometry", "idx": 169, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "counting_and_probability", "idx": 381, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{2}} \\]"}
+{"subject": "counting_and_probability", "idx": 34, "formatted_text": "Answer: \\[ \\boxed{-125} \\]"}
+{"subject": "number_theory", "idx": 268, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "number_theory", "idx": 30, "formatted_text": "Answer: $\\boxed{52_8}$"}
+{"subject": "geometry", "idx": 400, "formatted_text": "Answer: \\[ \\boxed{\\frac{7}{2}} \\]"}
+{"subject": "algebra", "idx": 461, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "algebra", "idx": 354, "formatted_text": "Answer: \\[ \\boxed{243} \\]"}
+{"subject": "intermediate_algebra", "idx": 382, "formatted_text": "Answer: \\[ \\boxed{\\frac{40000}{\\pi}} \\]"}
+{"subject": "number_theory", "idx": 10, "formatted_text": "Answer: \\[ \\boxed{2220} \\]"}
+{"subject": "algebra", "idx": 173, "formatted_text": "To solve the problem, we start by identifying the geometric series:\n\n$$\n4 + \\frac{12}{a} + \\frac{36}{a^2} + \\cdots\n$$\n\nThis is a geometric series with the first term $ a_1 = 4 $ and common ratio $ r = \\frac{3}{a} $.\n\nThe sum $ S $ of an infinite geometric series is given by:\n\n$$\nS = \\frac{a_1}{1 - r}, \\quad \\text{if } |r| < 1\n$$\n\nSubstituting the values:\n\n$$\nS = \\frac{4}{1 - \\frac{3}{a}} = \\frac{4a}{a - 3}\n$$\n\nWe are told that the sum is a perfect square. So, $ \\frac{4a}{a - 3} $ must be a perfect square.\n\nLet\u2019s denote:\n\n$$\n\\frac{4a}{a - 3} = k^2, \\quad \\text{where } k \\text{ is a positive integer}\n$$\n\nRewriting:\n\n$$\n4a = k^2(a - 3)\n$$\n\n$$\n4a = k^2"}
+{"subject": "prealgebra", "idx": 342, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "counting_and_probability", "idx": 115, "formatted_text": "Answer: \\[ \\boxed{2520} \\]"}
+{"subject": "algebra", "idx": 363, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "intermediate_algebra", "idx": 61, "formatted_text": "Answer: \\[ \\boxed{-256} \\]"}
+{"subject": "algebra", "idx": 231, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "geometry", "idx": 264, "formatted_text": "Answer: \\[ \\boxed{1\\frac{3}{5}} \\]"}
+{"subject": "precalculus", "idx": 224, "formatted_text": "Answer: \\[ \\boxed{\\frac{\\sqrt{3}}{16}} \\]"}
+{"subject": "intermediate_algebra", "idx": 312, "formatted_text": "Answer: \\[ \\boxed{(5, \\infty)} \\]"}
+{"subject": "algebra", "idx": 356, "formatted_text": "Answer: \\[ \\boxed{(-2, 2)} \\]"}
+{"subject": "algebra", "idx": 159, "formatted_text": "Answer: \\[ \\boxed{3.21} \\]"}
+{"subject": "intermediate_algebra", "idx": 102, "formatted_text": "Answer: \\[ \\boxed{(a + 5)(b + 2)} \\]"}
+{"subject": "algebra", "idx": 310, "formatted_text": "Answer: \\[ \\boxed{\\frac{70}{3}} \\]"}
+{"subject": "geometry", "idx": 372, "formatted_text": "Answer: \\[ \\boxed{60^\\circ} \\]"}
+{"subject": "intermediate_algebra", "idx": 344, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "prealgebra", "idx": 337, "formatted_text": "To solve the problem, let the three consecutive integers be $ x-1 $, $ x $, and $ x+1 $. Their product is:\n\n$$\n(x-1)x(x+1) = 120\n$$\n\nThis simplifies to:\n\n$$\nx(x^2 - 1) = 120\n$$\n\n$$\nx^3 - x = 120\n$$\n\nWe need to find an integer $ x $ that satisfies this equation. Trying small integers, we find:\n\n$$\nx = 5 \\Rightarrow 5^3 - 5 = 125 - 5 = 120\n$$\n\nSo, $ x = 5 $. The three integers are 4, 5, and 6. The mean of these integers is:\n\n$$\n\\frac{4 + 5 + 6}{3} = \\frac{15}{3} = 5\n$$\n\nThe product divided by the mean is:\n\n$$\n\\frac{120}{5} = 24\n$$\n\nThis matches the given condition. Therefore, the largest of the three consecutive integers is:\n\n$$\n\\text{Answer: } \\boxed{6}\n$$"}
+{"subject": "number_theory", "idx": 365, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "algebra", "idx": 84, "formatted_text": "Answer: \\[ \\boxed{-1} \\]"}
+{"subject": "prealgebra", "idx": 281, "formatted_text": "Answer: \\[ \\boxed{36} \\]"}
+{"subject": "geometry", "idx": 243, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "prealgebra", "idx": 65, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "precalculus", "idx": 64, "formatted_text": "To find the constant $ d $ in the equation:\n\n$$\n(\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\n$$\n\nwe can use the **multiple-angle identities** and **trigonometric power-reduction formulas** to express $ (\\sin x)^7 $ in terms of sines of multiple angles.\n\nOne approach is to use the **binomial theorem** and **trigonometric identities** to expand $ (\\sin x)^7 $, and then match coefficients with the right-hand side of the equation.\n\nHowever, a more efficient method is to evaluate both sides of the equation at a specific value of $ x $, such as $ x = 0 $, to simplify the expression.\n\n### Step 1: Evaluate both sides at $ x = 0 $\n\n- Left-hand side: $ (\\sin 0)^7 = 0 $\n- Right-hand side: $ a \\sin 0 + b \\sin 0 + c \\sin 0 + d \\sin 0 = 0 $\n\nThis gives no new information.\n\n### Step 2: Use symmetry or known identities\n\nWe can use the identity:\n\n$$\n(\\sin x)^7"}
+{"subject": "number_theory", "idx": 272, "formatted_text": "Answer: \\[ \\boxed{1030} \\]"}
+{"subject": "number_theory", "idx": 423, "formatted_text": "Answer: \\[ \\boxed{1440} \\]"}
+{"subject": "precalculus", "idx": 248, "formatted_text": "Answer: \\[ \\boxed{\\begin{pmatrix} 104633142\\sqrt{5} + 64399419 & 0 \\\\ 0 & 104633142\\sqrt{5} + 64399419 \\end{pmatrix}} \\]"}
+{"subject": "intermediate_algebra", "idx": 43, "formatted_text": "Answer: $\\boxed{50}$"}
+{"subject": "algebra", "idx": 417, "formatted_text": "Answer: \\[ \\boxed{-2} \\]"}
+{"subject": "number_theory", "idx": 375, "formatted_text": "Answer: \\[ \\boxed{25} \\]"}
+{"subject": "geometry", "idx": 123, "formatted_text": "To find the area of quadrilateral $DBEF$, we first identify the coordinates of the points:\n\n- $A = (0, 6)$\n- $B = (0, 0)$\n- $C = (8, 0)$\n- $D = (0, 3)$ (midpoint of $\\overline{AB}$)\n- $E = (4, 0)$ (midpoint of $\\overline{BC}$)\n- $F = \\left(\\frac{8}{3}, 2\\right)$\n\nWe use the shoelace formula to calculate the area of quadrilateral $DBEF$ with vertices $D(0, 3)$, $B(0, 0)$, $E(4, 0)$, and $F\\left(\\frac{8}{3}, 2\\right)$:\n\n$$\n\\text{Area} = \\frac{1}{2} \\left| x_1y_2 + x_2y_3 + x_3y_4 + x_4y_1 - (y_1x_2 + y_2x_3 + y_3x_4 + y_4x_1) \\right"}
+{"subject": "counting_and_probability", "idx": 29, "formatted_text": "Answer: \\[ \\boxed{225} \\]"}
+{"subject": "algebra", "idx": 122, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "intermediate_algebra", "idx": 157, "formatted_text": "Answer: \\[ \\boxed{\\frac{6}{5}} \\]"}
+{"subject": "intermediate_algebra", "idx": 355, "formatted_text": "Answer: \\[ \\boxed{120} \\]"}
+{"subject": "counting_and_probability", "idx": 330, "formatted_text": "Answer: \\[ \\boxed{1940} \\]"}
+{"subject": "prealgebra", "idx": 9, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "algebra", "idx": 250, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "prealgebra", "idx": 165, "formatted_text": "Answer: \\[ \\boxed{\\frac{3}{10}} \\]"}
+{"subject": "intermediate_algebra", "idx": 306, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "precalculus", "idx": 0, "formatted_text": "Answer: \\[ \\boxed{(3, \\frac{\\pi}{2})} \\]"}
+{"subject": "number_theory", "idx": 271, "formatted_text": "Answer: $\\boxed{333}$"}
+{"subject": "algebra", "idx": 276, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "algebra", "idx": 82, "formatted_text": "Answer: \\[ \\boxed{\\frac{3}{2}} \\]"}
+{"subject": "algebra", "idx": 191, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "algebra", "idx": 347, "formatted_text": "Answer: \\[ \\boxed{-6r^2 + 4r - 42} \\]"}
+{"subject": "prealgebra", "idx": 473, "formatted_text": "To solve for $ n $ in the given 4x4 magic square, we use the fact that the sum of each row, column, and diagonal is equal.\n\nFrom the Asymptote code, the square is:\n\n$$\n\\begin{array}{|c|c|c|}\n\\hline\nn - 3 & n + 2 & 2 \\\\\n\\hline\n3 & 2n - 9 & n \\\\\n\\hline\nn + 1 & 1 & n - 1 \\\\\n\\hline\n\\end{array}\n$$\n\nWe can use the first row to find the sum:\n\n$$\n(n - 3) + (n + 2) + 2 = 2n + 1\n$$\n\nThis is the sum of each row, column, and diagonal. Now, we use the second row:\n\n$$\n3 + (2n - 9) + n = 3n - 6\n$$\n\nSince the sum is the same for all rows, we set the two expressions equal:\n\n$$\n2n + 1 = 3n - 6\n$$\n\nSolving for $ n $:\n\n$$\n1 + 6 = 3n - 2"}
+{"subject": "prealgebra", "idx": 399, "formatted_text": "Answer: \\[ \\boxed{326.5} \\]"}
+{"subject": "algebra", "idx": 319, "formatted_text": "Answer: \\[ \\boxed{-128} \\]"}
+{"subject": "geometry", "idx": 152, "formatted_text": "Answer: \\[ \\boxed{36} \\]"}
+{"subject": "prealgebra", "idx": 54, "formatted_text": "Answer: \\[ \\boxed{0.15} \\]"}
+{"subject": "intermediate_algebra", "idx": 259, "formatted_text": "Answer: \\[ \\boxed{23} \\]"}
+{"subject": "algebra", "idx": 91, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "prealgebra", "idx": 256, "formatted_text": "Answer: \\[ \\boxed{\\frac{8}{21}} \\]"}
+{"subject": "prealgebra", "idx": 430, "formatted_text": "Answer: \\[ \\boxed{4.5} \\]"}
+{"subject": "intermediate_algebra", "idx": 1, "formatted_text": "Answer: \\[ \\boxed{\\frac{\\pi^2}{6} q} \\]"}
+{"subject": "algebra", "idx": 459, "formatted_text": "Answer: \\[ \\boxed{18.90} \\]"}
+{"subject": "intermediate_algebra", "idx": 80, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "geometry", "idx": 222, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "precalculus", "idx": 431, "formatted_text": "Answer: \\[ \\boxed{[1, 2]} \\]"}
+{"subject": "intermediate_algebra", "idx": 498, "formatted_text": "To solve the problem, we are given a recursive sequence defined by:\n\n$$\na_{i + 1} = \\frac{1}{1 - a_i}, \\quad \\text{for } i \\ge 1\n$$\n\nand the condition:\n\n$$\na_3 = a_1\n$$\n\nWe are to compute $(a_9)^9$.\n\n---\n\n### Step 1: Use the recurrence relation\n\nWe are given:\n\n$$\na_{i + 1} = \\frac{1}{1 - a_i}\n$$\n\nLet\u2019s compute the first few terms in terms of $a_1$:\n\n- $a_2 = \\frac{1}{1 - a_1}$\n- $a_3 = \\frac{1}{1 - a_2} = \\frac{1}{1 - \\frac{1}{1 - a_1}} = \\frac{1}{\\frac{a_1}{1 - a_1}} = \\frac{1 - a_1}{a_1}$\n\nWe are told that $a_3 = a_1$, so:\n\n$$\n\\frac{1 - a_1}{a_1} = a_1\n$$\n\nMultiply"}
+{"subject": "counting_and_probability", "idx": 455, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "algebra", "idx": 328, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "counting_and_probability", "idx": 404, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "counting_and_probability", "idx": 436, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "algebra", "idx": 58, "formatted_text": "Answer: \\[ \\boxed{9901} \\]"}
+{"subject": "prealgebra", "idx": 5, "formatted_text": "Answer: \\[ \\boxed{42} \\]"}
+{"subject": "prealgebra", "idx": 283, "formatted_text": "Answer: \\[ \\boxed{\\left(\\dfrac{5}{37}\\right)^{55}} \\]"}
+{"subject": "algebra", "idx": 128, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "algebra", "idx": 270, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "geometry", "idx": 239, "formatted_text": "Answer: \\[ \\boxed{75} \\]"}
+{"subject": "prealgebra", "idx": 405, "formatted_text": "Answer: \\[ \\boxed{60} \\]"}
+{"subject": "intermediate_algebra", "idx": 195, "formatted_text": "Answer: \\[ \\boxed{24} \\]"}
+{"subject": "number_theory", "idx": 197, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "counting_and_probability", "idx": 32, "formatted_text": "Answer: \\[ \\boxed{720} \\]"}
+{"subject": "algebra", "idx": 305, "formatted_text": "Answer: $\\boxed{\\frac{9}{19}}$"}
+{"subject": "number_theory", "idx": 487, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "prealgebra", "idx": 458, "formatted_text": "To solve this problem, we need to find a number of students between 30 and 50 that cannot be divided into groups of equal size. This means the number of students is not divisible by any integer between 2 and the number itself (except 1 and itself). In other words, the number is a prime number.\n\nAdditionally, when Betty and Wilma (2 people) join the students, the total number of archers (students + 2) also cannot be divided into groups of equal size. This means that the total number of archers (students + 2) is also a prime number.\n\nSo, we are looking for a prime number between 30 and 50 such that when 2 is added to it, the result is also a prime number.\n\nLet's check the prime numbers between 30 and 50:\n- 31: 31 + 2 = 33 (not prime)\n- 37: 37 + 2 = 39 (not prime)\n- 41: 41 + 2 = 43 (prime)\n- 43: 43 + 2 = 45 (not prime)\n- 47:"}
+{"subject": "intermediate_algebra", "idx": 429, "formatted_text": "Answer: \\[ \\boxed{50} \\]"}
+{"subject": "intermediate_algebra", "idx": 78, "formatted_text": "To solve the problem, we are given the function $ f(x) = x^3 + 3x^2 + 1 $, and we are told that there exist real numbers $ a \\neq 0 $ and $ b $ such that:\n\n$$\nf(x) - f(a) = (x - a)^2 (x - b)\n$$\n\nWe are to find the ordered pair $ (a, b) $.\n\n---\n\n### Step 1: Expand the right-hand side\n\n$$\n(x - a)^2 (x - b) = (x^2 - 2ax + a^2)(x - b)\n$$\n\nNow expand this:\n\n$$\n= x^3 - bx^2 - 2ax^2 + 2abx + a^2x - a^2b\n$$\n\nGroup like terms:\n\n$$\n= x^3 - (b + 2a)x^2 + (2ab + a^2)x - a^2b\n$$\n\nSo the right-hand side is:\n\n$$\nx^3 - (b + 2a)x^2 + (2ab + a^2)x - a^2b\n$$\n\n---\n\n### Step 2: Expand"}
+{"subject": "algebra", "idx": 56, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "algebra", "idx": 24, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "precalculus", "idx": 46, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "algebra", "idx": 252, "formatted_text": "Answer: \\[ \\boxed{81} \\]"}
+{"subject": "precalculus", "idx": 260, "formatted_text": "Answer: \\[ \\boxed{120} \\]"}
+{"subject": "number_theory", "idx": 70, "formatted_text": "Answer: $ \\boxed{40_9} $"}
+{"subject": "algebra", "idx": 386, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "algebra", "idx": 427, "formatted_text": "Answer: \\[ \\boxed{29} \\]"}
+{"subject": "intermediate_algebra", "idx": 204, "formatted_text": "Answer: $\\boxed{16}$"}
+{"subject": "precalculus", "idx": 298, "formatted_text": "Answer: \\[ \\boxed{\\begin{pmatrix} 18 \\\\ -35 \\\\ 45 \\end{pmatrix}} \\]"}
+{"subject": "counting_and_probability", "idx": 219, "formatted_text": "Answer: \\[ \\boxed{\\frac{5}{12}} \\]"}
+{"subject": "geometry", "idx": 299, "formatted_text": "Answer: $\\boxed{63}$"}
+{"subject": "intermediate_algebra", "idx": 134, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "algebra", "idx": 275, "formatted_text": "Answer: $\\boxed{7}$"}
+{"subject": "intermediate_algebra", "idx": 474, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "intermediate_algebra", "idx": 126, "formatted_text": "Answer: \\[ \\boxed{\\frac{37563}{37265} + \\frac{i}{37265}} \\]"}
+{"subject": "precalculus", "idx": 492, "formatted_text": "Answer: \\[ \\boxed{y = -2x} \\]"}
+{"subject": "prealgebra", "idx": 441, "formatted_text": "Answer: \\[ \\boxed{550} \\]"}
+{"subject": "algebra", "idx": 73, "formatted_text": "Answer: \\[ \\boxed{\\frac{3\\sqrt{3}}{4}} \\]"}
+{"subject": "intermediate_algebra", "idx": 234, "formatted_text": "Answer: \\[ \\boxed{49} \\]"}
+{"subject": "prealgebra", "idx": 329, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "algebra", "idx": 202, "formatted_text": "Answer: \\[ \\boxed{\\frac{2}{3}} \\]"}
+{"subject": "precalculus", "idx": 255, "formatted_text": "To determine the type of curve defined by the polar equation $ r^2 \\cos 2\\theta = 4 $, we can analyze the equation and compare it to known forms of polar curves.\n\nThe given equation is:\n$$\nr^2 \\cos 2\\theta = 4\n$$\n\nThis equation resembles the general form of a polar equation for a **circle**. Specifically, the equation $ r^2 \\cos 2\\theta = a $ represents a circle in polar coordinates when $ a $ is a constant. This is because the term $ \\cos 2\\theta $ introduces symmetry and the equation simplifies to a circular shape when converted to Cartesian coordinates.\n\nThus, the curve defined by the equation $ r^2 \\cos 2\\theta = 4 $ is a **circle**.\n\nAnswer: \\[ \\boxed{B} \\]"}
+{"subject": "number_theory", "idx": 335, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "geometry", "idx": 376, "formatted_text": "Answer: \\[ \\boxed{(8, -2)} \\]"}
+{"subject": "intermediate_algebra", "idx": 380, "formatted_text": "Answer: \\[ \\boxed{(-\\infty, 0) \\cup (36, \\infty)} \\]"}
+{"subject": "algebra", "idx": 367, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "algebra", "idx": 290, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "intermediate_algebra", "idx": 108, "formatted_text": "Answer: $ \\boxed{2} $"}
+{"subject": "algebra", "idx": 33, "formatted_text": "Answer: \\[ \\boxed{\\frac{3}{5}} \\]"}
+{"subject": "number_theory", "idx": 137, "formatted_text": "Answer: \\[ \\boxed{204_5} \\]"}
+{"subject": "precalculus", "idx": 205, "formatted_text": "Answer: $\\boxed{\\begin{pmatrix} -2 \\\\ -14 \\\\ -7 \\end{pmatrix}}$"}
+{"subject": "algebra", "idx": 161, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "number_theory", "idx": 482, "formatted_text": "Answer: \\[ \\boxed{202} \\]"}
+{"subject": "algebra", "idx": 117, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "precalculus", "idx": 28, "formatted_text": "Answer: $ \\boxed{2 - 7i} $"}
+{"subject": "prealgebra", "idx": 166, "formatted_text": "Answer: \\[ \\boxed{\\frac{360}{7}} \\]"}
+{"subject": "number_theory", "idx": 350, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "prealgebra", "idx": 467, "formatted_text": "Answer: \\[ \\boxed{15} \\]"}
+{"subject": "intermediate_algebra", "idx": 285, "formatted_text": "Answer: \\[ \\boxed{280} \\]"}
+{"subject": "precalculus", "idx": 352, "formatted_text": "Answer: \\[ \\boxed{44} \\]"}
+{"subject": "geometry", "idx": 499, "formatted_text": "Answer: \\[ \\boxed{128} \\]"}
+{"subject": "counting_and_probability", "idx": 138, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{2}} \\]"}
+{"subject": "algebra", "idx": 463, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "precalculus", "idx": 236, "formatted_text": "Answer: \\[ \\boxed{16} \\]"}
+{"subject": "intermediate_algebra", "idx": 409, "formatted_text": "Answer: \\[ \\boxed{2\\sqrt{5}} \\]"}
+{"subject": "intermediate_algebra", "idx": 494, "formatted_text": "Answer: $\\boxed{1}$"}
+{"subject": "number_theory", "idx": 438, "formatted_text": "To find the last nonzero digit to the right of the decimal point in the decimal expansion of $\\frac{137}{500}$, we first perform the division:\n\n$$\n\\frac{137}{500} = 0.274\n$$\n\nThe decimal expansion is $0.274$, and the last nonzero digit to the right of the decimal point is **4**.\n\nAnswer: $ \\boxed{4} $"}
+{"subject": "prealgebra", "idx": 273, "formatted_text": "Answer: \\[ \\boxed{1250} \\]"}
+{"subject": "algebra", "idx": 87, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "prealgebra", "idx": 411, "formatted_text": "Answer: \\[ \\boxed{60} \\]"}
+{"subject": "number_theory", "idx": 311, "formatted_text": "To find the value of $ n $ such that \n\n$$\n1 + 12 + 123 + 1234 + 12345 + 123456 + 1234567 + 12345678 \\equiv n \\pmod{9},\n$$\n\nwe can use the property that a number is congruent to the sum of its digits modulo 9. So, we compute the sum of the digits of each number in the sum:\n\n- $ 1 $: sum of digits = 1\n- $ 12 $: sum of digits = 1 + 2 = 3\n- $ 123 $: sum of digits = 1 + 2 + 3 = 6\n- $ 1234 $: sum of digits = 1 + 2 + 3 + 4 = 10\n- $ 12345 $: sum of digits = 1 + 2 + 3 + 4 + 5 = 15\n- $ 123456 $: sum of digits = 1 + 2 + 3 + 4"}
+{"subject": "intermediate_algebra", "idx": 36, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "algebra", "idx": 331, "formatted_text": "Answer: \\[ \\boxed{\\dfrac{13}{6}} \\]"}
+{"subject": "counting_and_probability", "idx": 349, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "intermediate_algebra", "idx": 470, "formatted_text": "Answer: \\[ \\boxed{27648} \\]"}
+{"subject": "intermediate_algebra", "idx": 136, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "counting_and_probability", "idx": 343, "formatted_text": "Answer: \\[ \\boxed{643200} \\]"}
+{"subject": "number_theory", "idx": 107, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "algebra", "idx": 181, "formatted_text": "Answer: \\[ \\boxed{\\frac{\\sqrt{3}}{3}} \\]"}
+{"subject": "geometry", "idx": 189, "formatted_text": "To determine the greatest length of rope that can be saved by replacing ropes $HC$ and $HD$ with a single rope $HP$, we need to find the point $P$ on the line segment $CD$ such that the length of $HP$ is minimized. This is because the total length of the rope used is the sum of the lengths of $HC$ and $HD$, and replacing them with a single rope $HP$ will save the difference between the sum of $HC$ and $HD$ and the length of $HP$.\n\nThe coordinates of the points are as follows:\n- $O = (0, 0)$\n- $A = (1, 1)$\n- $B = (-1.5, 0.3)$\n- $C = (-1, -1)$\n- $D = (1.5, -0.3)$\n- $H = (0, 2.5)$\n\nThe line segment $CD$ can be parameterized as:\n$$\nP = C + t(D - C) = (-1, -1) + t(2.5, 0.3)\n$$\n$$\nP = (-1 + 2.5t, -1"}
+{"subject": "intermediate_algebra", "idx": 83, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "number_theory", "idx": 186, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "geometry", "idx": 325, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "intermediate_algebra", "idx": 232, "formatted_text": "Answer: \\[ \\boxed{-1} \\]"}
+{"subject": "precalculus", "idx": 454, "formatted_text": "Answer: \\[ \\boxed{y = 2x + 3} \\]"}
+{"subject": "prealgebra", "idx": 447, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "intermediate_algebra", "idx": 51, "formatted_text": "Answer: \\[ \\boxed{-7} \\]"}
+{"subject": "intermediate_algebra", "idx": 478, "formatted_text": "Answer: \\boxed{0}"}
+{"subject": "counting_and_probability", "idx": 444, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{k^2 + 2k + 2}} \\]"}
+{"subject": "algebra", "idx": 148, "formatted_text": "Answer: \\[ \\boxed{11} \\]"}
+{"subject": "algebra", "idx": 395, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "algebra", "idx": 116, "formatted_text": "Answer: $ \\boxed{2} $"}
+{"subject": "number_theory", "idx": 338, "formatted_text": "Answer: \\[ \\boxed{4343_6} \\]"}
+{"subject": "algebra", "idx": 23, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "number_theory", "idx": 35, "formatted_text": "Answer: \\[ \\boxed{0} \\]"}
+{"subject": "precalculus", "idx": 360, "formatted_text": "Answer: \\[ \\boxed{\\frac{7}{4}} \\]"}
+{"subject": "prealgebra", "idx": 98, "formatted_text": "Answer: \\[ \\boxed{2k + 2} \\]"}
+{"subject": "precalculus", "idx": 295, "formatted_text": "Answer: \\boxed{11}"}
+{"subject": "algebra", "idx": 185, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "algebra", "idx": 316, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "prealgebra", "idx": 321, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "algebra", "idx": 424, "formatted_text": "Answer: $ \\boxed{120} $"}
+{"subject": "intermediate_algebra", "idx": 150, "formatted_text": "To determine the value of $ f(2015, 2) $, we analyze the recursive function $ f(i, j) $ defined as:\n\n$$\nf(i,j) = \\begin{cases}\n\\text{mod}_5 (j+1) & \\text{ if } i = 0 \\text{ and } 0 \\le j \\le 4,\\\\\nf(i-1,1) & \\text{ if } i \\ge 1 \\text{ and } j = 0, \\text{ and} \\\\\nf(i-1, f(i,j-1)) & \\text{ if } i \\ge 1 \\text{ and } 1 \\le j \\le 4.\n\\end{cases}\n$$\n\nWe are asked to find $ f(2015, 2) $.\n\n---\n\n### Step 1: Understand the base case\n\nFor $ i = 0 $, the function is defined as:\n\n$$\nf(0, j) = \\text{mod}_5 (j + 1)\n$$\n\nThis gives:\n\n- $ f(0, 0) = \\text{mod}_5(1) = 1 $\n- $ f"}
+{"subject": "algebra", "idx": 282, "formatted_text": "To solve the problem, we need to generate the sequence based on the given rules:\n\n- The first term is 0.\n- Subsequent terms are produced by alternately adding and multiplying by each successive integer beginning with 1.\n\nLet's generate the sequence step by step:\n\n1. First term: 0\n2. Second term: 0 + 1 = 1\n3. Third term: 1 \u00d7 1 = 1\n4. Fourth term: 1 + 2 = 3\n5. Fifth term: 3 \u00d7 2 = 6\n6. Sixth term: 6 + 3 = 9\n7. Seventh term: 9 \u00d7 3 = 27\n8. Eighth term: 27 + 4 = 31\n9. Ninth term: 31 \u00d7 4 = 124\n10. Tenth term: 124 + 5 = 129\n\nThe first term greater than 125 is 129.\n\nAnswer: $\\boxed{129}$"}
+{"subject": "prealgebra", "idx": 40, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "intermediate_algebra", "idx": 193, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "intermediate_algebra", "idx": 63, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "geometry", "idx": 274, "formatted_text": "Answer: \\[ \\boxed{18 + 2\\pi} \\]"}
+{"subject": "prealgebra", "idx": 235, "formatted_text": "Answer: \\[ \\boxed{\\frac{5}{9}} \\]"}
+{"subject": "algebra", "idx": 373, "formatted_text": "Answer: \\[ \\boxed{-\\frac{1}{5}+\\frac{2}{5}i} \\]"}
+{"subject": "algebra", "idx": 22, "formatted_text": "To solve the problem, we need to find the value of $ x $ such that the ratio of Denali's pay to Nate's pay is the same in two scenarios:\n\n1. Denali walks $ 4x $ more dogs, and Nate stays at 12 dogs.\n2. $ x $ of Nate's dogs are reassigned to Denali.\n\nLet the pay per dog be $ p $, a constant.\n\n### Scenario 1:\n- Denali walks $ 16 + 4x $ dogs.\n- Nate walks 12 dogs.\n- Denali's pay: $ (16 + 4x)p $\n- Nate's pay: $ 12p $\n- Ratio: $ \\frac{16 + 4x}{12} $\n\n### Scenario 2:\n- Denali walks $ 16 + x $ dogs.\n- Nate walks $ 12 - x $ dogs.\n- Denali's pay: $ (16 + x)p $\n- Nate's pay: $ (12 - x)p $\n- Ratio: $ \\frac{16 + x}{12 - x} $\n\nWe are told these ratios are equal:\n\n$$\n\\frac{16 + 4x}{12"}
+{"subject": "algebra", "idx": 413, "formatted_text": "Answer: \\[ \\boxed{5r^5} \\]"}
+{"subject": "prealgebra", "idx": 135, "formatted_text": "Answer: $\\boxed{9}$"}
+{"subject": "number_theory", "idx": 309, "formatted_text": "Answer: \\[ \\boxed{19} \\]"}
+{"subject": "number_theory", "idx": 176, "formatted_text": "Answer: \\[ \\boxed{0.00000042} \\]"}
+{"subject": "number_theory", "idx": 433, "formatted_text": "Answer: \\[ \\boxed{0.35625} \\]"}
+{"subject": "algebra", "idx": 183, "formatted_text": "Answer: \\[ \\boxed{23} \\]"}
+{"subject": "prealgebra", "idx": 49, "formatted_text": "Answer: $\\boxed{83}$"}
+{"subject": "intermediate_algebra", "idx": 194, "formatted_text": "Answer: \\[ \\boxed{\\frac{1}{4}} \\]"}
+{"subject": "precalculus", "idx": 480, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "intermediate_algebra", "idx": 490, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "algebra", "idx": 172, "formatted_text": "Answer: $\\boxed{350}$"}
+{"subject": "algebra", "idx": 390, "formatted_text": "Answer: \\[ \\boxed{12} \\]"}
+{"subject": "intermediate_algebra", "idx": 110, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "prealgebra", "idx": 79, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "intermediate_algebra", "idx": 464, "formatted_text": "To solve the given system of equations:\n\n1. $\\log_6 (x - y) + \\log_6 (x + y) = 2$\n2. $\\log_y 5x = 2$\n\n### Step 1: Use logarithmic properties on the first equation\nUsing the property $\\log_b a + \\log_b c = \\log_b (ac)$, we rewrite the first equation:\n\n$$\n\\log_6 [(x - y)(x + y)] = 2\n$$\n\nThis simplifies to:\n\n$$\n\\log_6 (x^2 - y^2) = 2\n$$\n\nConvert to exponential form:\n\n$$\nx^2 - y^2 = 6^2 = 36 \\quad \\text{(Equation 1)}\n$$\n\n### Step 2: Use the second equation\n$$\n\\log_y 5x = 2\n$$\n\nConvert to exponential form:\n\n$$\n(5x) = y^2 \\quad \\text{(Equation 2)}\n$$\n\n### Step 3: Solve the system of equations\nFrom Equation 2:\n\n$$\n5x = y^2 \\Rightarrow x = \\frac{y^2}{5}\n$$"}
+{"subject": "algebra", "idx": 174, "formatted_text": "Answer: $\\boxed{2}$"}
+{"subject": "precalculus", "idx": 483, "formatted_text": "Answer: \\[ \\boxed{\\frac{8}{15}} \\]"}
+{"subject": "prealgebra", "idx": 357, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "algebra", "idx": 81, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "intermediate_algebra", "idx": 412, "formatted_text": "Answer: \\[ \\boxed{406} \\]"}
+{"subject": "algebra", "idx": 388, "formatted_text": "Answer: \\[ \\boxed{3} \\]"}
+{"subject": "number_theory", "idx": 3, "formatted_text": "Answer: \\[ \\boxed{9} \\]"}
+{"subject": "intermediate_algebra", "idx": 445, "formatted_text": "Answer: \\[ \\boxed{8} \\]"}
+{"subject": "algebra", "idx": 414, "formatted_text": "Answer: $\\boxed{10}$"}
+{"subject": "counting_and_probability", "idx": 142, "formatted_text": "Answer: \\[ \\boxed{144} \\]"}
+{"subject": "prealgebra", "idx": 301, "formatted_text": "Answer: \\[ \\boxed{5.1} \\]"}
+{"subject": "prealgebra", "idx": 229, "formatted_text": "Answer: \\[ \\boxed{90} \\]"}
+{"subject": "algebra", "idx": 112, "formatted_text": "Answer: \\[ \\boxed{13} \\]"}
+{"subject": "counting_and_probability", "idx": 214, "formatted_text": "Answer: \\[ \\boxed{90} \\]"}
+{"subject": "geometry", "idx": 486, "formatted_text": "Answer: \\[ \\boxed{24\\sqrt{3}} \\]"}
+{"subject": "intermediate_algebra", "idx": 359, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "intermediate_algebra", "idx": 332, "formatted_text": "Answer: \\[ \\boxed{2} \\]"}
+{"subject": "number_theory", "idx": 366, "formatted_text": "Answer: \\[ \\boxed{4} \\]"}
+{"subject": "intermediate_algebra", "idx": 101, "formatted_text": "Answer: \\[ \\boxed{10} \\]"}
+{"subject": "number_theory", "idx": 287, "formatted_text": "Answer: \\[ \\boxed{36} \\]"}
+{"subject": "geometry", "idx": 13, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "geometry", "idx": 308, "formatted_text": "Answer: \\[ \\boxed{2\\sqrt{3} + \\frac{2\\sqrt{6}}{3}} \\]"}
+{"subject": "algebra", "idx": 258, "formatted_text": "Answer: $\\boxed{16}$"}
+{"subject": "prealgebra", "idx": 119, "formatted_text": "To find the minimum possible value of the expression $1 + 2 + 3 - 4 + 5 + 6$ by adding parentheses without rearranging the order of the terms, we need to strategically group terms to minimize the result.\n\nThe original expression evaluates to:\n$$\n1 + 2 + 3 - 4 + 5 + 6 = 13\n$$\n\nWe aim to minimize the value by grouping terms in a way that maximizes the subtraction or negative contributions. One effective way is to group the terms as follows:\n$$\n1 + 2 + 3 - (4 + 5 + 6) = 1 + 2 + 3 - 15 = 6 - 15 = -9\n$$\n\nHowever, we can do better. Consider grouping as:\n$$\n(1 + 2 + 3 - 4) + 5 + 6 = (6 - 4) + 5 + 6 = 2 + 5 + 6 = 13\n$$\n\nThis doesn't help. Try grouping as:\n$$\n1 + (2 + 3 - 4) + 5 + 6 = 1 + (1) + 5"}
+{"subject": "counting_and_probability", "idx": 111, "formatted_text": "Answer: \\[ \\boxed{210} \\]"}
+{"subject": "algebra", "idx": 47, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "precalculus", "idx": 15, "formatted_text": "Answer: \\[ \\boxed{6 - 5i} \\]"}
+{"subject": "intermediate_algebra", "idx": 16, "formatted_text": "Answer: \\[ \\boxed{-50} \\]"}
+{"subject": "prealgebra", "idx": 216, "formatted_text": "Answer: \\[ \\boxed{6} \\]"}
+{"subject": "prealgebra", "idx": 302, "formatted_text": "Answer: $\\boxed{5}$"}
+{"subject": "prealgebra", "idx": 44, "formatted_text": "To find the distance from the starting point, we can model Bill's movement on a coordinate plane.\n\n1. Bill walks $\\frac{1}{2}$ mile south, which is equivalent to moving $-\\frac{1}{2}$ miles in the y-direction.\n2. Then he walks $\\frac{3}{4}$ mile east, which is equivalent to moving $\\frac{3}{4}$ miles in the x-direction.\n3. Finally, he walks $\\frac{1}{2}$ mile south again, adding another $-\\frac{1}{2}$ mile to the y-direction.\n\nSo, his final position is:\n- $x = \\frac{3}{4}$\n- $y = -\\frac{1}{2} - \\frac{1}{2} = -1$\n\nThe distance from the starting point is the straight-line distance, which is calculated using the distance formula:\n$$\n\\text{Distance} = \\sqrt{x^2 + y^2} = \\sqrt{\\left(\\frac{3}{4}\\right)^2 + (-1)^2} = \\sqrt{\\frac{9}{16} + 1} = \\sqrt{\\frac{25}{16}} = \\frac{5}{4}"}
+{"subject": "prealgebra", "idx": 279, "formatted_text": "Answer: \\[ \\boxed{33\\pi} \\]"}
+{"subject": "intermediate_algebra", "idx": 456, "formatted_text": "Answer: \\[ \\boxed{-2, -7, 1, 2} \\]"}
+{"subject": "intermediate_algebra", "idx": 496, "formatted_text": "Answer: \\[ \\boxed{\\dfrac{5}{13}} \\]"}
+{"subject": "algebra", "idx": 346, "formatted_text": "Answer: $\\boxed{66}$"}
+{"subject": "prealgebra", "idx": 52, "formatted_text": "Answer: \\[ \\boxed{1.25} \\]"}
+{"subject": "number_theory", "idx": 377, "formatted_text": "To find the units digit of $4\\$, we first need to understand the definition of the superfactorial. The superfactorial $n\\$$ is defined as:\n\n$$\nn\\$$ = \\underbrace{ n!^{{n!}^{{\\cdot}^{{\\cdot}^{{\\cdot}^{n!}}}}}}_{n!}\n$$\n\nThis means that $n\\$$ is a tower of $n!$ factorials, with $n!$ levels. For $n = 4$, we have:\n\n$$\n4\\$$ = \\underbrace{4!^{4!^{4!^{4!}}}}_{4!} = 24^{24^{24^{24}}}\n$$\n\nWe are interested in the units digit of this number. To find the units digit, we need to compute the value modulo 10.\n\nFirst, compute $4! = 24$.\n\nNow, we need to compute the units digit of $24^{24^{24^{24}}}$.\n\nTo do this, we can use modular arithmetic. The units digit of a number $a^b$ modulo 10 depends on the last digit of $a"}
+{"subject": "number_theory", "idx": 71, "formatted_text": "Answer: \\[ \\boxed{2516} \\]"}
+{"subject": "intermediate_algebra", "idx": 114, "formatted_text": "Answer: $\\boxed{-5}$"}
+{"subject": "algebra", "idx": 125, "formatted_text": "Answer: \\[ \\boxed{1} \\]"}
+{"subject": "number_theory", "idx": 140, "formatted_text": "Answer: \\[ \\boxed{5} \\]"}
+{"subject": "prealgebra", "idx": 379, "formatted_text": "To determine for which grade the number of male bus riders is closest to 135% of the number of female bus riders, we calculate 135% of the female percentage and compare it to the male percentage for each grade.\n\nFor 9th grade:\n- Female percentage = 39.4%\n- 135% of 39.4% = 0.135 \u00d7 39.4 \u2248 5.319%\n- Male percentage = 41.1%\n\nFor 10th grade:\n- Female percentage = 33.1%\n- 135% of 33.1% = 0.135 \u00d7 33.1 \u2248 4.4685%\n- Male percentage = 34.4%\n\nFor 11th grade:\n- Female percentage = 13.8%\n- 135% of 13.8% = 0.135 \u00d7 13.8 \u2248 1.863%\n- Male percentage = 20.6%\n\nFor 12th grade:\n- Female percentage = 8.6%\n- 135"}
+{"subject": "number_theory", "idx": 12, "formatted_text": "Answer: \\[ \\boxed{284} \\]"}
+{"subject": "intermediate_algebra", "idx": 57, "formatted_text": "Answer: $\\boxed{256}$"}
+{"subject": "intermediate_algebra", "idx": 327, "formatted_text": "Answer: \\[ \\boxed{-235} \\]"}

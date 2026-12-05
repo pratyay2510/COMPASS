@@ -19,13 +19,7 @@ argmax of each row's distribution IS the first token the generation opened
 with, so the target is exactly the contrast the smoke's logit-lens check
 (src.utils.diagnostics.first_token_delta) previews on a few dozen rows.
 
-HISTORY. Until 2026-08-28 this module also offered `--head_selection elicit`,
-a prompt-pair contrast (cot prompt minus qa prompt). With the single
-per-family prompt its two sides were the same prompt, its target identically
-zero, and it cost two redundant forward passes to find that out; it was
-removed. Head selection is the outcome contrast only. The npz keeps the
-key names its consumers read: delta_p, p_reason (= correct), p_direct
-(= incorrect).
+The npz keys are delta_p, p_reason (= correct) and p_direct (= incorrect).
 
 Cost: one prompt-only forward per sampled row, a few hundred rows, well
 under a minute.

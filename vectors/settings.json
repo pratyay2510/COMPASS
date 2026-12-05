@@ -1,0 +1,431 @@
+{
+  "llama/gsm8k": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "dataset": "gsm8k",
+    "fit_dataset": "gsm8k",
+    "pool": "data/gsm8k_llamacalib.json",
+    "vectors": "vectors/llama/gsm8k.npz",
+    "standard": "generations/llama/gsm8k",
+    "band": "31-31",
+    "heads": [
+      "L31H26",
+      "L31H24",
+      "L31H3",
+      "L31H14",
+      "L31H1",
+      "L31H7",
+      "L31H28",
+      "L31H15"
+    ],
+    "alpha": 16.88,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 66.8,
+      "compass": 83.7
+    },
+    "reference": {
+      "standard": 66.79,
+      "compass": 83.78
+    }
+  },
+  "llama/svamp": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "dataset": "svamp",
+    "fit_dataset": "svamp",
+    "pool": "data/svamp_llamacalib.json",
+    "vectors": "vectors/llama/svamp.npz",
+    "standard": "generations/llama/svamp",
+    "band": "31-31",
+    "heads": [
+      "L31H26",
+      "L31H24",
+      "L31H12",
+      "L31H14",
+      "L31H3",
+      "L31H7",
+      "L31H20",
+      "L31H6"
+    ],
+    "alpha": 24.06,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 81.0,
+      "compass": 85.7
+    },
+    "reference": {
+      "standard": 81.0,
+      "compass": 85.67
+    }
+  },
+  "llama/math500": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "dataset": "math500",
+    "fit_dataset": "math",
+    "pool": "data/math_llamacalib.json",
+    "vectors": "vectors/llama/math.npz",
+    "standard": "generations/llama/math500",
+    "band": "30-31",
+    "heads": [
+      "L30H27",
+      "L31H26",
+      "L31H3",
+      "L30H26",
+      "L30H1",
+      "L30H6",
+      "L31H24",
+      "L30H15"
+    ],
+    "alpha": 14.56,
+    "max_new_tokens": 2048,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 42.4,
+      "compass": 45.2
+    },
+    "reference": {
+      "standard": 42.4,
+      "compass": 46.6
+    }
+  },
+  "llama/gsm_plus": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "dataset": "gsm_plus",
+    "fit_dataset": "gsm8k",
+    "pool": "data/gsm8k_llamacalib.json",
+    "vectors": "vectors/llama/gsm8k.npz",
+    "standard": "generations/llama/gsm_plus",
+    "band": "31-31",
+    "heads": [
+      "L31H26",
+      "L31H24",
+      "L31H3",
+      "L31H14",
+      "L31H1",
+      "L31H7",
+      "L31H28",
+      "L31H15"
+    ],
+    "alpha": 16.88,
+    "max_new_tokens": 2048,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 60.4,
+      "compass": 71.1
+    },
+    "reference": {
+      "standard": 61.87,
+      "compass": null
+    }
+  },
+  "llama/harp": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "dataset": "harp",
+    "fit_dataset": "math",
+    "pool": "data/math_llamacalib.json",
+    "vectors": "vectors/llama/math.npz",
+    "standard": "generations/llama/harp",
+    "band": "30-31",
+    "heads": [
+      "L30H27",
+      "L31H26",
+      "L31H3",
+      "L30H26",
+      "L30H1",
+      "L30H6",
+      "L31H24",
+      "L30H15"
+    ],
+    "alpha": 14.56,
+    "max_new_tokens": 2048,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 21.5,
+      "compass": 22.7
+    },
+    "reference": {
+      "standard": 24.81,
+      "compass": null
+    }
+  },
+  "qwen3_4b/gsm8k": {
+    "model": "Qwen/Qwen3-4B",
+    "dataset": "gsm8k",
+    "fit_dataset": "gsm8k",
+    "pool": "data/gsm8k_qwencalib.json",
+    "vectors": "vectors/qwen3_4b/gsm8k.npz",
+    "standard": "generations/qwen3_4b/gsm8k",
+    "band": "32-35",
+    "heads": [
+      "L32H10",
+      "L34H19",
+      "L35H25",
+      "L34H28",
+      "L35H2",
+      "L34H7",
+      "L32H15",
+      "L34H17"
+    ],
+    "alpha": 11.05,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 76.2,
+      "compass": 89.8
+    },
+    "reference": {
+      "standard": 76.19,
+      "compass": 89.76
+    }
+  },
+  "qwen3_4b/svamp": {
+    "model": "Qwen/Qwen3-4B",
+    "dataset": "svamp",
+    "fit_dataset": "svamp",
+    "pool": "data/svamp_qwencalib.json",
+    "vectors": "vectors/qwen3_4b/svamp.npz",
+    "standard": "generations/qwen3_4b/svamp",
+    "band": "35-35",
+    "heads": [
+      "L35H19",
+      "L35H13",
+      "L35H27",
+      "L35H15",
+      "L35H22",
+      "L35H5",
+      "L35H30",
+      "L35H9"
+    ],
+    "alpha": 45.25,
+    "max_new_tokens": 512,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 81.0,
+      "compass": 90.7
+    },
+    "reference": {
+      "standard": 81.0,
+      "compass": 90.67
+    }
+  },
+  "qwen3_4b/math500": {
+    "model": "Qwen/Qwen3-4B",
+    "dataset": "math500",
+    "fit_dataset": "math",
+    "pool": "data/math_qwencalib.json",
+    "vectors": "vectors/qwen3_4b/math.npz",
+    "standard": "generations/qwen3_4b/math500",
+    "band": "35-35",
+    "heads": [
+      "L35H2",
+      "L35H25",
+      "L35H5",
+      "L35H18",
+      "L35H23",
+      "L35H1",
+      "L35H10",
+      "L35H29"
+    ],
+    "alpha": 20.44,
+    "max_new_tokens": 2048,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 55.2,
+      "compass": 77.8
+    },
+    "reference": {
+      "standard": 55.2,
+      "compass": 78.2
+    }
+  },
+  "qwen3_4b/gsm_plus": {
+    "model": "Qwen/Qwen3-4B",
+    "dataset": "gsm_plus",
+    "fit_dataset": "gsm8k",
+    "pool": "data/gsm8k_qwencalib.json",
+    "vectors": "vectors/qwen3_4b/gsm8k.npz",
+    "standard": "generations/qwen3_4b/gsm_plus",
+    "band": "32-35",
+    "heads": [
+      "L32H10",
+      "L34H19",
+      "L35H25",
+      "L34H28",
+      "L35H2",
+      "L34H7",
+      "L32H15",
+      "L34H17"
+    ],
+    "alpha": 11.05,
+    "max_new_tokens": 2048,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 65.6,
+      "compass": 80.4
+    },
+    "reference": {
+      "standard": 66.18,
+      "compass": null
+    }
+  },
+  "qwen3_4b/harp": {
+    "model": "Qwen/Qwen3-4B",
+    "dataset": "harp",
+    "fit_dataset": "math",
+    "pool": "data/math_qwencalib.json",
+    "vectors": "vectors/qwen3_4b/math.npz",
+    "standard": "generations/qwen3_4b/harp",
+    "band": "35-35",
+    "heads": [
+      "L35H2",
+      "L35H25",
+      "L35H5",
+      "L35H18",
+      "L35H23",
+      "L35H1",
+      "L35H10",
+      "L35H29"
+    ],
+    "alpha": 20.44,
+    "max_new_tokens": 2048,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 35.4,
+      "compass": 49.1
+    },
+    "reference": {
+      "standard": 38.26,
+      "compass": null
+    }
+  },
+  "gemma4_12b/gsm8k": {
+    "model": "google/gemma-4-12B-it",
+    "dataset": "gsm8k",
+    "fit_dataset": "gsm8k",
+    "pool": "data/gsm8k_gemmacalib.json",
+    "vectors": "vectors/gemma4_12b/gsm8k.npz",
+    "standard": "generations/gemma4_12b/gsm8k",
+    "band": "47-47",
+    "heads": [
+      "L47H3",
+      "L47H2",
+      "L47H31",
+      "L47H30",
+      "L47H12",
+      "L47H18",
+      "L47H19",
+      "L47H20"
+    ],
+    "alpha": 8.0,
+    "max_new_tokens": 1024,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 49.4,
+      "compass": 88.0
+    },
+    "reference": {
+      "standard": 49.43,
+      "compass": 88.25
+    }
+  },
+  "gemma4_12b/svamp": {
+    "model": "google/gemma-4-12B-it",
+    "dataset": "svamp",
+    "fit_dataset": "svamp",
+    "pool": "data/svamp_gemmacalib.json",
+    "vectors": "vectors/gemma4_12b/svamp.npz",
+    "standard": "generations/gemma4_12b/svamp",
+    "band": "46-47",
+    "heads": [
+      "L46H4",
+      "L47H3",
+      "L47H2",
+      "L46H8",
+      "L47H12",
+      "L46H7",
+      "L47H30",
+      "L46H11"
+    ],
+    "alpha": 21.0,
+    "max_new_tokens": 1024,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 74.7,
+      "compass": 79.3
+    },
+    "reference": {
+      "standard": 74.67,
+      "compass": 83.0
+    }
+  },
+  "gemma4_12b/math500": {
+    "model": "google/gemma-4-12B-it",
+    "dataset": "math500",
+    "fit_dataset": "math",
+    "pool": "data/math_gemmacalib.json",
+    "vectors": "vectors/gemma4_12b/math.npz",
+    "standard": "generations/gemma4_12b/math500",
+    "band": "47-47",
+    "heads": [
+      "L47H3",
+      "L47H19",
+      "L47H2",
+      "L47H31",
+      "L47H15",
+      "L47H18",
+      "L47H30",
+      "L47H24"
+    ],
+    "alpha": 5.0,
+    "max_new_tokens": 2048,
+    "max_prompt_tokens": 2048,
+    "batch_size": 32,
+    "seed": 42,
+    "dtype": "bf16",
+    "paper": {
+      "standard": 68.4,
+      "compass": 79.8
+    },
+    "reference": {
+      "standard": 70.0,
+      "compass": 80.0
+    }
+  }
+}

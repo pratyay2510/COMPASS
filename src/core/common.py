@@ -1,25 +1,14 @@
 #!/usr/bin/env python3
-"""Shared utilities for COMPASS procedures.
+"""Shared utilities: everything common to collection, fitting and steering.
 
-Everything that is common to collection, probing, and steering lives here:
-
-- Reproducibility (seeding).
-- Loading Llama-style causal LMs and tokenizers from Hugging Face.
-- Prompt construction for "direct" (answer-only) and "cot" (chain-of-thought)
-  inference modes, with a plain-text fallback when no chat template exists.
-- Loading examples from the EleutherAI/hendrycks_math (MATH), openai/gsm8k
-  (GSM8K) and the eval-only transfer sets (MATH-500, GSM-Plus, HARP, SVAMP),
-  behind one `load_examples(dataset, ...)` entry point.
-- MATH answer extraction (\\boxed{...}, \\fbox{...}, textual fallbacks),
-  LaTeX-aware normalization, and approximate answer equality (including
-  percent handling and numeric/fraction comparison).
-- Prompt-only hidden-state extraction (one vector per layer, including the
-  embedding layer at index 0).
-- Single-prompt greedy/sampled generation.
+- Seeding and model / tokenizer loading from the local model cache.
+- The standard prompt, one per model family (STANDARD_PROMPT_BUILDERS).
+- Dataset loaders behind one `load_examples(dataset, ...)` entry point: MATH,
+  GSM8K, SVAMP, and the evaluation-only sets MATH-500, GSM-Plus and HARP.
+- The fitting pools (data/<dataset>_<family>calib.json).
+- Prompt-only activation capture (per-layer residual states and per-head
+  attention outputs at the last prompt token) and batched greedy generation.
 - JSONL record loading.
-
-The answer matcher here is a heuristic exact/numeric matcher, good enough for
-diagnostic probes but not a full MATH benchmark evaluator.
 """
 
 from __future__ import annotations
@@ -82,9 +71,9 @@ GSM8K_SUBJECTS = ["gsm8k"]
 # rows are UNANSWERABLE by design (the perturbation deletes a premise and the
 # gold answer is the literal "None"), so a `correct` label on them measures
 # refusal style, not problem solving -- one polluted label class would leak
-# into every probe fit and steering delta downstream. The loader stamps each
+# into every fit and steering delta downstream. The loader stamps each
 # row `use=0/1` from this set and DROPS the use=0 rows before returning, so an
-# excluded row can never reach a collection, a probe, or a scan; they are not
+# excluded row can never reach a collection or a scan; they are not
 # in GSM_PLUS_SUBJECTS, so --subject cannot name them back in either.
 GSM_PLUS_EXCLUDED_SUBJECTS = {"critical_thinking"}
 
@@ -92,22 +81,14 @@ GSM_PLUS_EXCLUDED_SUBJECTS = {"critical_thinking"}
 DATASETS = ("math", "gsm8k", "gsm_plus", "math500", "harp", "svamp")
 
 
-# Root of the pre-downloaded MATH cache, one subdir per subject, matching the
-# per-subject cache_dir convention used across the repo (see ICL/ICL-demo.py).
-# Override with the HENDRYCKS_MATH_ROOT env var. If a subject is not cached
-# there, load_dataset falls back to downloading it from the Hugging Face Hub.
-# THE FIXED FITTING POOLS (2026-08-30). A `<family>calib` split is 1,600 rows
-# of a dataset's train split -- 800 correct + 800 incorrect under THAT
-# family's single-pass labels, each class restricted to rows whose first
-# generated token is more likely under its own class (opener LLR), so the
-# first-token outcome target is well separated (TV = 1.0 by construction).
-# FROZEN as data/<dataset>_<split>.json ((subject, idx) into the dataset's
-# *train*); the repo carries no code that (re)defines them. The loaders serve
-# exactly those rows to EVERY model, so a qwen run on `llamacalib` fits on
-# the identical problems.
-#   llamacalib  chosen on Llama-3.1-8B's labels 
-#   qwencalib   chosen on Qwen3-4B's labels
-#   gemmacalib  chosen on gemma-4-12B's labels
+# THE FITTING POOLS. A `<family>calib` split is a fixed set of rows of a
+# dataset's train split, with correct and incorrect answers under that
+# family's own standard-prompt generations. Each is a manifest
+# data/<dataset>_<split>.json of (subject, idx) pairs into the dataset's train
+# split, and the loaders serve exactly those rows.
+#   llamacalib  Llama-3.1-8B       qwencalib  Qwen3-4B       gemmacalib  Gemma-4-12B
+# (For SVAMP the whole train split is collected and the manifest names which
+# of its rows the direction is fitted on; see run_compass.sh.)
 CALIB_SPLITS = ("llamacalib", "qwencalib", "gemmacalib")
 CALIB_DATASETS = ("math", "gsm8k")
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
@@ -230,37 +211,19 @@ def load_model_and_tokenizer(model_name: str, dtype: str) -> Tuple[Any, Any]:
 # -----------------------------------------------------------------------------
 
 
-PROMPT_MODES = ("standard", "cot")
+PROMPT_MODES = ("standard",)
 
 
 # -----------------------------------------------------------------------------
-# The per-family `standard` prompt
+# The standard prompt, per model family
 # -----------------------------------------------------------------------------
-# ONE prompt per model family: the finalized baseline that every collection,
-# probe and steering run uses. The old prompt-mode grid (direct / cot /
-# cot_budget / qa / qa_brief) was removed on 2026-08-20 once each family's
-# variant was settled; the winner was promoted to "standard" and the rest
-# deleted. One string cannot serve every family -- families differ in how they
-# read the same instruction (llama volunteers ~30 words of reasoning, qwen
-# collapses to a bare number) -- so the prompt is per FAMILY, resolved from
-# the tokenizer's model id.
-#
-# Where each family's string comes from, character for character (do not
-# "tidy" any of them -- they must keep matching their stored collections):
-#   llama    the original shared `qa` prompt. Every llama collection tagged
-#            _qa was generated from exactly this string.
-#   qwen     the finalized qwen `qa_brief` prompt (deliberately LEAKY terse
-#            instruction). Existing _qabrief qwen collections match it.
-#   gemma    the gemma-4 builder (2026-08-31), see _standard_prompt_gemma.
-#   other    falls back to STANDARD_PROMPT_DEFAULT (llama's string).
+# One prompt per model family, used by every collection and every steering
+# run. Families read the same instruction differently, so the string is
+# resolved from the tokenizer's model id. The strings must stay character for
+# character what the released generations were produced with.
 #
 # Adding a family: write a builder taking the problem text and returning
 # (system, user), and register it in STANDARD_PROMPT_BUILDERS.
-#
-# WARNING: existing collection directories keep the historical tag of the mode
-# their prompt was finalized under (_qa, _qabrief -- io.MODE_TAG); NEW
-# collections are tagged _standard. A family whose builder changes must be
-# re-collected, never resumed.
 
 _MODEL_FAMILY_PATTERNS = (
     ("llama", ("llama",)),
@@ -308,7 +271,6 @@ def _standard_prompt_qwen(problem: str) -> Tuple[str, str]:
 def _standard_prompt_gemma(problem: str) -> Tuple[str, str]:
     return "", (
         f"Answer the following question directly.\n\n"
-        # f"Reply in the form 'Final answer: <answer>'.\n\n"
         f"Question: {problem}"
     )
 
@@ -322,70 +284,17 @@ STANDARD_PROMPT_DEFAULT = _standard_prompt_default
 
 
 # -----------------------------------------------------------------------------
-# The `cot` prompt : For the CoT ceiling. 
-# -----------------------------------------------------------------------------
-
-
-def _cot_prompt_llama(problem: str) -> Tuple[str, str]:
-    return "", (
-        "Solve the following math problem efficiently and clearly:\n\n"
-        "- For simple problems (2 steps or fewer):\n"
-        "Provide a concise solution with minimal explanation.\n\n"
-        "- For complex problems (3 steps or more):\n"
-        "Use this step-by-step format:\n\n"
-        "## Step 1: [Concise description]\n"
-        "[Brief explanation and calculations]\n\n"
-        "## Step 2: [Concise description]\n"
-        "[Brief explanation and calculations]\n\n"
-        "...\n\n"
-        "Regardless of the approach, always conclude with:\n\n"
-        "Therefore, the final answer is: $\\boxed{answer}$. I hope it is correct.\n\n"
-        "Where [answer] is just the final number or expression that solves the problem.\n\n"
-        f"Problem: {problem}"
-    )
-
-
-def _cot_prompt_qwen(problem: str) -> Tuple[str, str]:
-    return "", (
-        f"{problem}\n\n"
-        "Please reason step by step, and put your final answer within \\boxed{}."
-    )
-
-
-def _cot_prompt_gemma(problem: str) -> Tuple[str, str]:
-    return _cot_prompt_qwen(problem)
-
-
-COT_PROMPT_BUILDERS: Dict[str, Any] = {
-    "llama": _cot_prompt_llama,
-    "qwen": _cot_prompt_qwen,
-    "gemma": _cot_prompt_gemma,
-}
-
-
-# -----------------------------------------------------------------------------
 # Per-(family, dataset) prompt overrides
 # -----------------------------------------------------------------------------
-# The narrowest prompt knob: one builder for one family on one dataset,
-# resolved BEFORE the family fallback chain. Exists because a family's
-# standard prompt can be calibrated right on one dataset and wrong on
-# another, and re-tuning the family string would invalidate every finished
-# run.
-#
-# WARNING: registering an override obsoletes every existing collection of
-# that (family, dataset) pair -- re-collect from an empty dir, never resume.
+# One builder for one family on one dataset, resolved before the family
+# prompt. Registering one obsoletes every existing collection of that
+# (family, dataset) pair: re-collect from an empty directory.
 
 
 def _gemma_standard_math(problem: str) -> Tuple[str, str]:
-    # gemma-standard-math (2026-09-01). The family baseline carries no
-    # prohibition and on MATH gemma-4 reasons on every row, so there is no
-    # terse mode for the com to contrast against; this override tightens the
-    # prompt ON MATH ONLY (every other dataset keeps the family baseline).
-    # Ladder (qwencalib smokes, 100 rows):
-    #   m1 "directly without explanation" -- worked somewhat (user verdict).
-    #   m2 (PROMOTED 2026-09-01) "with only the final answer" -- swaps the
-    #      prohibition for a positive ask; the gemma MATH standard prompt.
-    # Empty system for the usual gemma reason.
+    # On MATH the gemma family prompt elicits a worked solution on every row,
+    # leaving no direct answers to contrast against; this asks for the final
+    # answer only. Every other dataset keeps the family prompt.
     return "", (
         f"Answer the following question with only the final answer.\n\n"
         f"Question: {problem}"
@@ -395,8 +304,7 @@ def _gemma_standard_math(problem: str) -> Tuple[str, str]:
 # (family, dataset) -> builder. Missing key = no override, family chain rules.
 DATASET_PROMPT_BUILDERS: Dict[Tuple[str, str], Any] = {
     ("gemma", "math"): _gemma_standard_math,
-    # math500 is MATH test rows; the eval must run under the prompt the
-    # gemmacalib fit was collected with.
+    # MATH-500 is MATH test rows: evaluated under the prompt the fit used.
     ("gemma", "math500"): _gemma_standard_math,
 }
 
@@ -404,31 +312,12 @@ DATASET_PROMPT_BUILDERS: Dict[Tuple[str, str], Any] = {
 # -----------------------------------------------------------------------------
 # Thinking mode
 # -----------------------------------------------------------------------------
-# Hybrid reasoning models (Qwen3) open EVERY generation with a `<think>` block.
-# The block's contents are controllable -- Qwen3's `/no_think` soft switch
-# empties it -- but the opening `<think>` token is emitted either way, and that
-# breaks the elicitation target at its root:
-#
-#   The target is p(first token | cot prompt) - p(first token | qa prompt). On
-#   Qwen3-4B/GSM8K both distributions are a point mass on '<think>' (measured:
-#   1.000 and 1.000, total variation 0.000), because the model has no freedom at
-#   that position. The whole prompt effect has moved one token later, to the
-#   first token after `</think>`.
-#
-# Qwen3's chat template takes `enable_thinking=False`, which appends an EMPTY
-# `<think></think>` pair to the generation prompt instead of leaving the model
-# to open one. The next token the model produces is then its first content
-# token, which is the position the target was always defined at, and generations
-# stop carrying a `<think>\n\n</think>` prefix that inflates every word count.
-#
-# Applied to EVERY mode, deliberately. Enabling thinking for `cot` and disabling
-# it for `qa` would give a large total variation instantly, but the target would
-# then be "promote `<think>`" -- a template artifact -- and the head ranking
-# would be selecting for one special token rather than for reasoning. It would
-# also be steering a switch the template already exposes for free.
-#
-# Set THINKING = True to let such a model think (and expect the first-token
-# target to go to zero on any model that gates reasoning behind a block).
+# Hybrid reasoning models (Qwen3) open every generation with a `<think>` block,
+# so the first generated token is always `<think>` and the first-token target
+# the head ranking is built on carries no signal. Their chat template takes
+# `enable_thinking=False`, which appends an empty `<think></think>` pair to
+# the generation prompt; the next token the model produces is then its first
+# content token. Thinking is therefore off for every prompt.
 THINKING = False
 
 
@@ -454,49 +343,24 @@ def make_chat_prompt(
     use_chat_template: bool = True,
     dataset: str = "",
 ) -> str:
-    """Build THE prompt for a problem, PER MODEL FAMILY.
+    """Build the standard prompt for a problem, per model family.
 
-    There is one BASELINE prompt per family (STANDARD_PROMPT_BUILDERS,
-    resolved from the tokenizer's model id). `mode` selects between it
-    ("standard") and the
-    vendor CoT reference prompt ("cot", COT_PROMPT_BUILDERS -- the ceiling
-    collected as test_cot, never fitted on). Every family's baseline shares
-    what defines it: no
-    \\boxed{} instruction, so the answer is graded through
-    extract_final_answer's fallback (marker phrase, then last number), and a
-    single user turn.
-
-    `dataset` (the collection's dataset slug, e.g. "math") is checked FIRST:
-    a (family, dataset) entry in DATASET_PROMPT_BUILDERS overrides the whole
-    family chain -- currently gemma/math and gemma/math500. Omitting it (or
-    any pair with no entry) changes nothing, so every existing caller and
-    collection stays byte-identical.
+    The family's builder comes from STANDARD_PROMPT_BUILDERS (resolved from
+    the tokenizer's model id); a (family, dataset) entry in
+    DATASET_PROMPT_BUILDERS takes precedence. No prompt asks for a boxed
+    answer, so answers are graded through the extractor's fallbacks (marker
+    phrase, then last number).
 
     Uses the tokenizer's chat template when available (and requested);
-    otherwise falls back to a plain instruction-style prompt. A family whose
-    builder returns an empty `system` is sent as a lone user turn, not as an
-    empty system turn, since an empty system message is not the same prompt as
-    no system message.
+    otherwise falls back to a plain instruction-style prompt. A builder that
+    returns an empty `system` is sent as a lone user turn.
     """
     if mode not in PROMPT_MODES:
-        raise ValueError(
-            f"Unknown mode: {mode!r} (the prompt-mode grid was removed on "
-            f"2026-08-20; modes are {PROMPT_MODES} -- see "
-            f"STANDARD_PROMPT_BUILDERS)")
+        raise ValueError(f"Unknown mode: {mode!r} (modes are {PROMPT_MODES})")
     family = model_family(tokenizer)
-    if mode == "cot":
-        # The vendor's CoT eval prompt, as published: no dataset override
-        # (see COT_PROMPT_BUILDERS).
-        builder = COT_PROMPT_BUILDERS.get(family)
-        if builder is None:
-            raise ValueError(
-                f"cot is registered only for {sorted(COT_PROMPT_BUILDERS)} "
-                f"(got family {family!r}); add the family's vendor CoT prompt "
-                f"to COT_PROMPT_BUILDERS")
-    else:
-        builder = DATASET_PROMPT_BUILDERS.get((family, dataset or ""))
-        if builder is None:
-            builder = STANDARD_PROMPT_BUILDERS.get(family) or STANDARD_PROMPT_DEFAULT
+    builder = DATASET_PROMPT_BUILDERS.get((family, dataset or ""))
+    if builder is None:
+        builder = STANDARD_PROMPT_BUILDERS.get(family) or STANDARD_PROMPT_DEFAULT
     system, user = builder(problem)
 
     if use_chat_template and getattr(tokenizer, "chat_template", None):
@@ -585,15 +449,10 @@ def load_math_examples(
     sparse). That makes (subject, idx) traceable straight back to MATH test
     instead of naming a different row in each split.
 
-    `calib` (2026-08-28) is the FITTING POOL for every model on MATH: a
-    fixed 1,600-row subset of `train` (800 correct + 800 incorrect under
-    Llama-3.1-8B single-pass labels, each class restricted to rows whose
-    first generated token is more likely under that class than the other,
-    stratified by subject), listed by (subject, idx) in the frozen
-    data/math_<split>.json manifest. The same rows are collected for
-    every model, so fits are compared on identical problems; `idx` is the
-    row's position in MATH `train`. Band and dose are tuned on `calibration`
-    rows (MATH test minus MATH-500), never on `calib`.
+    A `<family>calib` split is that family's fitting pool on MATH: a fixed
+    subset of `train`, listed by (subject, idx) in data/math_<split>.json;
+    `idx` is the row's position in MATH `train`. Band and alpha are tuned on
+    `calibration` rows (MATH test minus MATH-500), never on the pool.
     """
     if list(subjects) == ["all"]:
         subjects = MATH_SUBJECTS
@@ -1044,7 +903,7 @@ def decoder_layers(model: Any) -> Any:
     before a single activation is captured.
 
     Resolving it in one place keeps HeadCatcher, the head collector and the
-    steering hooks pointed at the same modules — the probes and the intervention
+    steering hooks pointed at the same modules — the fit and the intervention
     must index the SAME layers or the steering vectors land on the wrong ones.
     """
     for path in (("model", "layers"),
@@ -1164,8 +1023,7 @@ class HeadCatcher:
     current forward pass: the input to `self_attn.o_proj`, which is the
     concatenated `(num_heads, head_dim)` block before the output projection.
 
-    This is the tensor ITI intervenes on (honest_llama/interveners.py:19-24) and
-    the one the head probes use. It is head-separable and GQA-safe, because the o_proj
+    This is the tensor the steering shift is added to. It is head-separable and GQA-safe, because the o_proj
     input is already post-KV-repeat.
 
     Attach it around a prompt-only forward pass and call collect() immediately
@@ -1195,7 +1053,7 @@ class HeadCatcher:
     def collect(self) -> np.ndarray:
         """(batch, num_layers, max_width) float16 for the last pass.
 
-        HETEROGENEOUS WIDTHS (gemma-4, 2026-08-31): not every layer's o_proj
+        HETEROGENEOUS WIDTHS (gemma-4): not every layer's o_proj
         input has the same width -- gemma-4-12B's 8 full-attention layers
         (every 6th) run head_dim 512 (16 x 512 = 8192) while its 40 sliding
         layers run 256 (16 x 256 = 4096). Narrow layers are ZERO-PADDED on
